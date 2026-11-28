@@ -30,6 +30,170 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "tiem-prp-huyet-tuong-giau-tieu-cau-khop-goi-co-hieu-qua-khong": [
+    {
+      "type": "para",
+      "content": "“Bác sĩ ơi, hàng xóm tôi đi tiêm máu tự thân vào đầu gối, nghe nói tái tạo được sụn, không phải mổ. Tôi có nên tiêm không?” Đây là câu hỏi tôi nhận được gần như mỗi tuần ở phòng khám, nhất là từ các cô, các bác trên 50 tuổi đang khổ sở vì đau khớp gối. Quảng cáo về “tiêm PRP”, “tiêm huyết tương giàu tiểu cầu”, “liệu pháp tái tạo” xuất hiện khắp nơi, và chi phí mỗi đợt tiêm thường không hề nhỏ."
+    },
+    {
+      "type": "para",
+      "content": "Tôi hiểu mong muốn của người bệnh: ai cũng muốn có một mũi tiêm giúp hết đau, khỏi phải uống thuốc lâu dài, khỏi phải mổ. Nhưng với vai trò là bác sĩ của bạn, tôi muốn nói thật những gì y học đang biết – cả điều đáng hy vọng lẫn điều chưa chắc chắn – để bạn quyết định một cách tỉnh táo, không chạy theo lời quảng cáo."
+    },
+    {
+      "type": "highlight",
+      "content": "Ý chính: (1) PRP là phần huyết tương lấy từ chính máu của bạn, được quay ly tâm để cô đặc tiểu cầu rồi tiêm vào khớp. (2) Thử nghiệm RESTORE (JAMA 2021) trên 288 người thoái hóa khớp gối nhẹ – vừa: sau 12 tháng, PRP không giảm đau hơn và không giữ thể tích sụn tốt hơn so với tiêm nước muối sinh lý. (3) Một số phân tích gộp thấy PRP có lợi, nhưng chính các tác giả đánh giá độ tin cậy bằng chứng là rất thấp; Hội Thấp khớp học Hoa Kỳ (ACR 2019) khuyến cáo không nên dùng PRP cho thoái hóa khớp. (4) PRP không “mọc lại sụn”. Tập luyện, giảm cân vẫn là nền tảng điều trị quan trọng nhất."
+    },
+    {
+      "type": "heading",
+      "content": "PRP là gì? Vì sao gọi là “tiêm máu tự thân”?"
+    },
+    {
+      "type": "para",
+      "content": "PRP là viết tắt của Platelet-Rich Plasma – huyết tương giàu tiểu cầu. Bác sĩ lấy một ít máu tĩnh mạch của chính người bệnh (thường vài chục mililit), cho vào máy quay ly tâm để tách các thành phần. Phần huyết tương chứa nhiều tiểu cầu được thu lại và tiêm vào khớp gối, thường làm một đến vài lần, cách nhau vài tuần."
+    },
+    {
+      "type": "para",
+      "content": "Ý tưởng đằng sau rất hấp dẫn: tiểu cầu chứa nhiều “yếu tố tăng trưởng” – những chất tham gia vào quá trình lành vết thương. Người ta hy vọng khi đưa chúng vào khớp, môi trường viêm sẽ dịu đi, cơn đau giảm, và có thể sụn khớp được bảo vệ. Vì dùng máu của chính mình nên PRP được xem là khá an toàn, ít nguy cơ dị ứng."
+    },
+    {
+      "type": "para",
+      "content": "Có một điều ít người biết: “PRP” không phải là một loại thuốc duy nhất. Mỗi cơ sở dùng máy, bộ kit và quy trình khác nhau, nên nồng độ tiểu cầu, lượng bạch cầu, cách hoạt hóa, số mũi tiêm… rất khác nhau. Hai người cùng “tiêm PRP” nhưng thực chất có thể nhận hai sản phẩm khác hẳn nhau. Đây cũng là một lý do khiến kết quả nghiên cứu về PRP rất không đồng nhất."
+    },
+    {
+      "type": "heading",
+      "content": "Thoái hóa khớp gối – hiểu đúng trước khi chọn điều trị"
+    },
+    {
+      "type": "para",
+      "content": "Thoái hóa khớp gối không đơn giản là “mòn sụn” hay “khô dịch khớp” như nhiều người vẫn nói. Đây là bệnh của cả khớp: sụn, xương dưới sụn, bao hoạt dịch, dây chằng và cơ quanh khớp đều thay đổi. Cơn đau của bạn không chỉ phụ thuộc vào mức độ hẹp khe khớp trên phim, mà còn vào sức mạnh cơ đùi, cân nặng, mức độ vận động, giấc ngủ và cả tâm lý."
+    },
+    {
+      "type": "para",
+      "content": "Vì vậy, rất nhiều người có phim X-quang thoái hóa nặng nhưng đau ít, trong khi có người phim chỉ thoái hóa nhẹ mà đau nhiều. Và cũng vì thế, không có mũi tiêm nào “sửa” được toàn bộ khớp gối – điều trị hiệu quả luôn phải nhắm vào nhiều yếu tố cùng lúc."
+    },
+    {
+      "type": "heading",
+      "content": "Nghiên cứu chất lượng cao nói gì về PRP?"
+    },
+    {
+      "type": "para",
+      "content": "Để biết một phương pháp có hiệu quả thật hay không, cách đáng tin nhất là so sánh với giả dược: một nhóm được tiêm PRP, một nhóm được tiêm nước muối sinh lý, và cả người bệnh lẫn người đánh giá đều không biết ai được tiêm gì. Bởi vì với đau khớp, chỉ riêng việc được tiêm một mũi vào khớp cũng đã có thể làm người bệnh thấy đỡ – đó là hiệu ứng giả dược rất mạnh."
+    },
+    {
+      "type": "para",
+      "content": "Thử nghiệm RESTORE của nhóm Bennell và cộng sự tại Úc, đăng trên tạp chí JAMA năm 2021, được thiết kế đúng như vậy. 288 người từ 50 tuổi trở lên bị thoái hóa khớp gối mức độ nhẹ đến vừa được tiêm 3 mũi, mỗi tuần một mũi, hoặc PRP, hoặc nước muối sinh lý. Sau 12 tháng, mức giảm đau ở hai nhóm gần như tương đương: điểm đau giảm trung bình 2,1 điểm ở nhóm PRP và 1,8 điểm ở nhóm nước muối (trên thang 10 điểm) – khác biệt không có ý nghĩa thống kê. Thể tích sụn đo trên MRI cũng giảm như nhau ở hai nhóm. Trong 31 tiêu chí phụ, 29 tiêu chí không có khác biệt. Các tác giả kết luận kết quả không ủng hộ dùng PRP để điều trị thoái hóa khớp gối."
+    },
+    {
+      "type": "para",
+      "content": "Bạn để ý một điều thú vị: nhóm tiêm nước muối cũng giảm gần 2 điểm đau. Điều đó cho thấy khi người bệnh “cảm thấy đỡ sau tiêm”, chưa chắc là nhờ thứ được tiêm vào – mà có thể nhờ hiệu ứng giả dược, nhờ diễn tiến tự nhiên của bệnh vốn có lúc nặng lúc nhẹ, hoặc nhờ người bệnh đồng thời thay đổi lối sống."
+    },
+    {
+      "type": "heading",
+      "content": "Vậy sao vẫn có nghiên cứu nói PRP hiệu quả?"
+    },
+    {
+      "type": "para",
+      "content": "Đúng là có nhiều nghiên cứu và phân tích gộp cho kết quả tích cực. Ví dụ, một phân tích gộp năm 2026 của Delgado và cộng sự gom 20 thử nghiệm có đối chứng giả dược, thấy nhóm PRP cải thiện đau và chức năng gối tốt hơn ở thời điểm 6 và 12 tháng. Tuy nhiên, chính các tác giả xếp độ tin cậy của bằng chứng là “rất thấp”, và nhấn mạnh kết quả mới chỉ mang tính gợi ý, chưa phải bằng chứng chắc chắn. Nhiều thử nghiệm trong đó có cỡ mẫu nhỏ, cách pha chế PRP khác nhau, thời gian theo dõi ngắn."
+    },
+    {
+      "type": "para",
+      "content": "Khi các nghiên cứu nhỏ cho kết quả tốt nhưng một thử nghiệm lớn, thiết kế chặt chẽ lại không thấy khác biệt, giới y khoa thường thận trọng. Vì thế, hướng dẫn điều trị thoái hóa khớp của Hội Thấp khớp học Hoa Kỳ và Quỹ Viêm khớp (ACR/AF 2019) khuyến cáo không nên dùng PRP, với lý do các chế phẩm không đồng nhất và lợi ích chưa được chứng minh rõ. Nói một cách công bằng: PRP chưa bị “kết án” là vô dụng, nhưng cũng chưa đủ bằng chứng để coi là phương pháp điều trị chuẩn."
+    },
+    {
+      "type": "heading",
+      "content": "PRP có “tái tạo sụn”, “mọc lại sụn” không?"
+    },
+    {
+      "type": "para",
+      "content": "Đây là lời quảng cáo tôi muốn bạn đặc biệt cảnh giác. Cho tới nay, chưa có bằng chứng thuyết phục nào cho thấy tiêm PRP làm sụn khớp gối mọc lại ở người. Trong thử nghiệm RESTORE nói trên, thể tích sụn đo bằng MRI sau 12 tháng ở nhóm PRP giảm tương tự nhóm tiêm nước muối. Nếu ai đó hứa với bạn “tiêm vài mũi là sụn mọc lại, khỏi phải thay khớp” – đó là lời hứa vượt quá những gì khoa học đang có."
+    },
+    {
+      "type": "heading",
+      "content": "Tiêm PRP có an toàn không?"
+    },
+    {
+      "type": "para",
+      "content": "Vì dùng máu của chính mình nên PRP ít gây dị ứng. Tác dụng phụ thường gặp là đau, căng tức, sưng nhẹ ở khớp trong một vài ngày sau tiêm. Tuy nhiên, bất kỳ thủ thuật nào đưa kim vào khớp cũng có một nguy cơ nhỏ nhưng nghiêm trọng: nhiễm trùng khớp. Vì thế tiêm khớp phải được thực hiện bởi bác sĩ chuyên khoa, ở cơ sở y tế đủ điều kiện vô khuẩn."
+    },
+    {
+      "type": "warning",
+      "content": "Sau bất kỳ mũi tiêm nào vào khớp gối, hãy đi khám ngay nếu: khớp sưng to, nóng, đỏ, đau tăng dần thay vì giảm sau 1–2 ngày; sốt, ớn lạnh; không thể co duỗi gối hoặc không đứng lên được. Đây có thể là dấu hiệu nhiễm trùng khớp – một cấp cứu cần điều trị sớm. Ngoài ra, đau gối kèm sưng nóng đỏ đột ngột, đau sau chấn thương mà không chịu lực được, hoặc gối kẹt không duỗi thẳng được cũng cần đi khám sớm, không nên tự tìm chỗ tiêm."
+    },
+    {
+      "type": "heading",
+      "content": "Điều trị thoái hóa khớp gối theo bậc thang"
+    },
+    {
+      "type": "para",
+      "content": "Thay vì bắt đầu bằng một mũi tiêm đắt tiền, điều trị thoái hóa khớp gối nên đi từng bước. Các hướng dẫn quốc tế, trong đó có ACR 2019, đều đặt tập luyện và kiểm soát cân nặng ở vị trí trung tâm:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bậc 1 – Nền tảng cho tất cả mọi người: tập luyện tăng sức mạnh cơ đùi, cơ mông; vận động đều đặn như đi bộ, đạp xe, bơi; giảm cân nếu thừa cân; học cách điều chỉnh hoạt động hằng ngày cho vừa sức. Đây là những biện pháp có bằng chứng tốt nhất và gần như không có tác dụng phụ.",
+        "Bậc 2 – Thuốc giảm đau, chống viêm theo đơn của bác sĩ, ưu tiên dạng bôi ngoài da khi phù hợp; dùng gậy hoặc nẹp hỗ trợ khi cần. Không tự mua thuốc không rõ nguồn gốc vì nhiều loại có trộn corticoid gây hại lâu dài.",
+        "Bậc 3 – Tiêm khớp: tiêm corticoid vào khớp có thể giảm đau ngắn hạn trong đợt đau nhiều. Các loại tiêm khác như acid hyaluronic hay PRP có bằng chứng còn chưa thống nhất, cần bác sĩ chuyên khoa cân nhắc từng trường hợp, giải thích rõ lợi ích – giới hạn – chi phí.",
+        "Bậc 4 – Phẫu thuật: khi khớp đã thoái hóa nặng, đau nhiều, ảnh hưởng rõ sinh hoạt dù đã điều trị bảo tồn đúng cách, phẫu thuật thay khớp gối là lựa chọn đã được chứng minh hiệu quả lâu dài. Một số trường hợp chọn lọc có thể cân nhắc phẫu thuật chỉnh trục xương."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Nếu vẫn muốn tiêm PRP, bạn nên hỏi bác sĩ những gì?"
+    },
+    {
+      "type": "para",
+      "content": "Có những người bệnh, sau khi đã hiểu rõ bằng chứng, vẫn muốn thử PRP – đó là quyền của bạn. Khi đó, hãy là một người bệnh thông thái và hỏi rõ:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tình trạng khớp của tôi ở mức độ nào? Tôi đã thực sự tập luyện, giảm cân đúng cách đủ lâu chưa?",
+        "Loại PRP được dùng là gì, tiêm mấy mũi, tổng chi phí cả đợt là bao nhiêu?",
+        "Tôi có thể kỳ vọng điều gì một cách thực tế? Nếu sau vài tháng không đỡ thì bước tiếp theo là gì?",
+        "Ai là người tiêm, tiêm ở đâu, có đảm bảo vô khuẩn không? Nếu có biến chứng thì xử trí thế nào?",
+        "Tôi có bệnh lý nào cần thận trọng (rối loạn đông máu, dùng thuốc chống đông, nhiễm trùng da quanh gối…) không?"
+      ]
+    },
+    {
+      "type": "note",
+      "content": "Hãy dè dặt với những nơi: hứa “mọc lại sụn”, “khỏi hẳn không cần mổ”; bán gói tiêm nhiều mũi trả trước; khuyên bỏ tập luyện hay bỏ điều trị khác; hoặc tiêm ở nơi không phải cơ sở y tế. Một mũi tiêm không bao giờ thay thế được việc giữ cho cơ đùi khỏe và cân nặng hợp lý."
+    },
+    {
+      "type": "heading",
+      "content": "Bài tập đơn giản cho người thoái hóa khớp gối tại nhà"
+    },
+    {
+      "type": "para",
+      "content": "Dù bạn có tiêm hay không, tập luyện vẫn là “liều thuốc” tốt nhất cho khớp gối. Một số bài cơ bản (tập chậm, không gây đau nhói; nếu có bệnh nền hãy hỏi bác sĩ trước):"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Siết cơ đùi: ngồi duỗi thẳng chân, đặt một khăn cuộn dưới gối, ấn gối xuống khăn để siết cơ đùi trước, giữ vài giây rồi thả. Làm nhiều lần trong ngày.",
+        "Nâng chân thẳng: nằm ngửa, một chân co, chân kia duỗi thẳng và từ từ nâng lên cao khoảng một gang tay, giữ vài giây rồi hạ xuống chậm.",
+        "Ngồi duỗi gối: ngồi ghế, từ từ duỗi thẳng một chân ra trước, giữ vài giây, hạ xuống. Đổi bên.",
+        "Ngồi xuống – đứng lên khỏi ghế cao vừa phải, có thể vịn nhẹ tay lúc đầu, tăng dần số lần.",
+        "Đi bộ, đạp xe tại chỗ hoặc bơi, đi bộ dưới nước: các hình thức vận động nhẹ nhàng với khớp gối, nên duy trì đều đặn hằng tuần.",
+        "Hạn chế ngồi xổm lâu, quỳ gối, leo nhiều bậc thang khi gối đang đau; không có nghĩa là phải nằm im – mà là chọn vận động vừa sức."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Kết quả của tập luyện không đến sau một tuần, mà sau vài tháng kiên trì. Nhưng khác với một mũi tiêm, lợi ích của tập luyện thì bạn mang theo mãi, và còn tốt cho tim mạch, cân nặng, xương và tinh thần."
+    },
+    {
+      "type": "heading",
+      "content": "Kết luận"
+    },
+    {
+      "type": "para",
+      "content": "PRP – huyết tương giàu tiểu cầu – là một hướng nghiên cứu có cơ sở sinh học hấp dẫn, nhưng hiện tại bằng chứng về hiệu quả trong thoái hóa khớp gối còn chưa thống nhất. Thử nghiệm lớn, thiết kế chặt chẽ nhất cho thấy PRP không tốt hơn tiêm nước muối sau 12 tháng, cả về giảm đau lẫn giữ sụn. Vì vậy, PRP không nên được xem là “thần dược tái tạo sụn”, càng không thể thay thế tập luyện, giảm cân và điều trị theo bậc thang."
+    },
+    {
+      "type": "para",
+      "content": "Nếu bạn đang đau khớp gối, hãy đi khám bác sĩ chuyên khoa cơ xương khớp để được đánh giá đúng mức độ bệnh, và cùng bác sĩ chọn hướng điều trị phù hợp với chính mình – dựa trên bằng chứng, không dựa trên lời quảng cáo."
+    }
+  ],
   "uong-canxi-co-gay-soi-than-khong": [
       {
           "type": "para",
