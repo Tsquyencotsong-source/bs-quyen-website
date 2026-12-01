@@ -30,6 +30,189 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "dau-lung-co-nen-tap-pilates-khong": [
+  {
+    "type": "para",
+    "content": "“Bác sĩ ơi, con gái tôi rủ đi tập Pilates, nhưng tôi đang đau lưng, tập có sao không?” – “Tôi bị thoát vị đĩa đệm, người ta bảo tập Pilates là hết đau, có thật không?” Mấy năm gần đây, phòng tập Pilates mọc lên khắp nơi, và câu hỏi về Pilates xuất hiện ngày càng nhiều trong buổi khám của tôi. Có người tập xong thấy lưng nhẹ hẳn, có người lại đau tăng vì tập sai bài, tập quá sức ngay từ đầu."
+  },
+  {
+    "type": "para",
+    "content": "Trong bài này, tôi sẽ nói rõ những gì khoa học đã biết về Pilates cho người đau lưng: nó giúp được gì, không giúp được gì, ai nên tập, ai cần hỏi bác sĩ trước, và cách bắt đầu an toàn. Điều quan trọng nhất tôi muốn bạn mang về: với đau lưng mạn tính, vận động đúng cách gần như luôn tốt hơn nằm yên, và bài tập tốt nhất là bài tập bạn có thể duy trì đều đặn."
+  },
+  {
+    "type": "highlight",
+    "content": "Ý chính: (1) Pilates là một hình thức tập kết hợp sức mạnh, ổn định thân mình, độ linh hoạt, tư thế và hơi thở. (2) Các tổng quan nghiên cứu lớn cho thấy Pilates giúp giảm đau và cải thiện vận động ở người đau thắt lưng mạn tính, nhưng chất lượng bằng chứng mới ở mức thấp đến trung bình. (3) Pilates chưa được chứng minh là vượt trội hẳn so với các kiểu tập khác như tập sức mạnh, tập ổn định cột sống, yoga hay thái cực quyền – chọn bài bạn thích và theo được lâu dài là quan trọng nhất. (4) Người đau lan xuống chân dữ dội, yếu chân, rối loạn tiểu tiện, loãng xương nặng hay vừa mổ cột sống cần được bác sĩ khám trước khi tập."
+  },
+  {
+    "type": "heading",
+    "content": "Pilates là gì?"
+  },
+  {
+    "type": "para",
+    "content": "Pilates là phương pháp tập luyện được ông Joseph Pilates xây dựng từ đầu thế kỷ 20. Một tổng quan hệ thống tổng hợp 119 bài báo khoa học đã mô tả Pilates là một hình thức tập “thân – tâm”, tập trung vào sức mạnh cơ, sự ổn định của vùng thân mình (thường gọi là “cơ lõi”), độ linh hoạt, khả năng kiểm soát cơ, tư thế và nhịp thở. Bài tập có thể thực hiện trên thảm, hoặc trên các dụng cụ chuyên dụng như giường tập có lò xo."
+  },
+  {
+    "type": "para",
+    "content": "Khác với tập tạ nặng hay chạy bộ, Pilates thường có động tác chậm, có kiểm soát, chú trọng giữ cột sống ở tư thế trung tính và phối hợp với hơi thở. Chính vì vậy, nhiều nhà vật lý trị liệu dùng các bài tập theo kiểu Pilates (đã được điều chỉnh) để phục hồi cho người đau lưng."
+  },
+  {
+    "type": "para",
+    "content": "Cần phân biệt: Pilates trị liệu cho người đau lưng khác với các lớp Pilates thể hình nâng cao trên mạng xã hội. Nhiều động tác “đẹp mắt” như cuộn người lăn tròn, gập bụng sâu, vặn xoắn mạnh hoàn toàn không phù hợp với người đang đau lưng hay người loãng xương."
+  },
+  {
+    "type": "heading",
+    "content": "Nghiên cứu nói gì về Pilates và đau lưng?"
+  },
+  {
+    "type": "para",
+    "content": "Đau thắt lưng mạn tính (kéo dài trên 3 tháng) mà không tìm thấy nguyên nhân cụ thể như khối u, nhiễm trùng hay gãy xương được gọi là đau thắt lưng không đặc hiệu. Đây là nhóm chiếm phần lớn người đau lưng tôi gặp ở phòng khám, và cũng là nhóm được nghiên cứu nhiều nhất về tập luyện."
+  },
+  {
+    "type": "list",
+    "items": [
+      "Tổng quan Cochrane năm 2015 gộp 10 thử nghiệm với 510 người bệnh: có bằng chứng chất lượng thấp đến trung bình rằng Pilates giảm đau và giảm hạn chế vận động tốt hơn so với can thiệp tối thiểu (chỉ phát tài liệu, không tập). Nhưng chưa có bằng chứng chắc chắn rằng Pilates tốt hơn các kiểu tập khác. Các tác giả kết luận việc chọn Pilates có thể dựa trên sở thích của người bệnh và chi phí.",
+      "Phân tích gộp mạng lưới đăng trên tạp chí Y học Thể thao Anh (BJSM) năm 2020, gồm 89 nghiên cứu với hơn 5.500 người bệnh: Pilates có khả năng cao nhất là phương pháp giảm đau tốt nhất; tập sức mạnh và tập ổn định – kiểm soát vận động tốt cho chức năng; tập sức mạnh và tập aerobic tốt cho tinh thần. Tuy vậy, chất lượng bằng chứng được đánh giá là thấp.",
+      "Phân tích gộp mạng lưới trên tạp chí JOSPT năm 2022, gồm 118 thử nghiệm với gần 9.700 người: hầu như mọi kiểu tập đều giúp giảm đau và giảm hạn chế vận động so với không tập. Pilates xếp hạng cao nhất về khả năng giảm đau và giảm hạn chế vận động. Các chương trình có lợi nhất thường là 1–2 buổi mỗi tuần, mỗi buổi dưới 60 phút, kéo dài vài tuần đến vài tháng.",
+      "Phân tích lớn nhất của nhóm Hayden năm 2021 gồm 217 thử nghiệm với gần 21.000 người: Pilates, phương pháp McKenzie và chương trình phục hồi chức năng có hiệu quả hơn các kiểu tập khác. Nhưng chính các tác giả khuyên: người đau lưng nên được khuyến khích tập kiểu mà mình thích, để duy trì được lâu dài."
+    ]
+  },
+  {
+    "type": "note",
+    "content": "Một điểm cần nói thật: các nghiên cứu chưa thống nhất hoàn toàn. Ví dụ, phương pháp McKenzie được đánh giá tốt trong phân tích của Hayden, nhưng lại không khác biệt rõ so với nhóm chứng trong một số phân tích khác. Một phân tích năm 2023 lại thấy thái cực quyền và yoga cũng giảm đau tốt không kém. Vì vậy, đừng tin những lời quảng cáo kiểu “Pilates chữa khỏi đau lưng” hay “chỉ Pilates mới hiệu quả”."
+  },
+  {
+    "type": "heading",
+    "content": "Vì sao Pilates có thể giúp lưng đỡ đau?"
+  },
+  {
+    "type": "para",
+    "content": "Các nhà khoa học chưa biết chắc chắn cơ chế, nhưng có một số lý do hợp lý giải thích vì sao Pilates và các bài tập tương tự giúp ích cho người đau lưng:"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Tăng sức mạnh và sức bền của các cơ quanh cột sống, cơ bụng sâu, cơ mông – những cơ giúp “đỡ” cột sống khi bạn đứng, ngồi, bê đồ.",
+      "Cải thiện khả năng kiểm soát động tác: nhiều người đau lưng lâu ngày có xu hướng gồng cứng, cử động vụng về vì sợ đau. Tập chậm, có kiểm soát giúp cơ thể “học lại” cách vận động nhẹ nhàng.",
+      "Tăng độ linh hoạt của khớp háng, cột sống và các cơ đùi sau.",
+      "Phối hợp với nhịp thở, giúp thư giãn và giảm căng thẳng – yếu tố làm cảm giác đau nặng thêm.",
+      "Giảm nỗi sợ vận động: khi thấy mình tập được mà lưng không đau thêm, người bệnh tự tin hơn trong sinh hoạt hằng ngày."
+    ]
+  },
+  {
+    "type": "heading",
+    "content": "Những dấu hiệu đau lưng phải đi khám ngay, chưa được tập"
+  },
+  {
+    "type": "warning",
+    "content": "Hãy đi khám bác sĩ chuyên khoa ngay, KHÔNG tự tập, nếu bạn có một trong các dấu hiệu sau: tê vùng quanh hậu môn, bộ phận sinh dục hoặc mặt trong đùi; bí tiểu, tiểu không tự chủ, đại tiện không tự chủ; yếu chân tăng dần, bàn chân rũ, đi lại vấp ngã; đau lưng kèm sốt, sụt cân không rõ lý do; có tiền sử ung thư mà nay xuất hiện đau lưng; đau lưng sau ngã, tai nạn, nhất là ở người loãng xương; đau dữ dội cả khi nằm nghỉ, đau tăng về đêm. Đây có thể là dấu hiệu chèn ép thần kinh nặng, nhiễm trùng, khối u hoặc gãy xương – cần được chẩn đoán và xử trí sớm."
+  },
+  {
+    "type": "heading",
+    "content": "Ai nên hỏi bác sĩ trước khi tập Pilates?"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Người đang có đợt đau thần kinh tọa cấp: đau lan từ thắt lưng xuống mông, đùi, cẳng chân, tê bì chân. Một số động tác gập người có thể làm đau tăng; nên được hướng dẫn bài tập phù hợp với từng giai đoạn.",
+      "Người loãng xương, nhất là đã từng gãy xẹp đốt sống: các hướng dẫn tập luyện cho người loãng xương thường khuyên tránh các động tác gập người sâu, cuộn tròn cột sống, vặn xoắn mạnh. Pilates vẫn có thể tập, nhưng phải chọn bài phù hợp.",
+      "Người vừa mổ cột sống: thời điểm bắt đầu và bài tập cụ thể cần theo chỉ định của bác sĩ phẫu thuật và chuyên viên phục hồi chức năng.",
+      "Người trượt đốt sống, hẹp ống sống: cần tránh một số tư thế ưỡn lưng quá mức.",
+      "Phụ nữ mang thai và sau sinh: có những bài tập Pilates riêng, cần người hướng dẫn có kinh nghiệm.",
+      "Người có bệnh tim mạch, tăng huyết áp chưa kiểm soát, chóng mặt khi đổi tư thế."
+    ]
+  },
+  {
+    "type": "heading",
+    "content": "Điều trị đau lưng theo bậc thang: tập luyện nằm ở đâu?"
+  },
+  {
+    "type": "para",
+    "content": "Với phần lớn người đau thắt lưng, điều trị đi theo từng bậc, từ nhẹ đến nặng. Tập luyện, trong đó có Pilates, là nền tảng của bậc đầu tiên – và vẫn tiếp tục cần thiết ở mọi bậc sau."
+  },
+  {
+    "type": "list",
+    "items": [
+      "Bậc 1 – Điều trị bảo tồn: hiểu đúng về bệnh, duy trì sinh hoạt, tránh nằm bất động; tập luyện có hướng dẫn (Pilates, tập sức mạnh, tập ổn định cột sống, yoga, đi bộ…); vật lý trị liệu; thuốc giảm đau, giãn cơ theo đơn của bác sĩ trong đợt đau. Đa số người bệnh cải thiện ở bậc này.",
+      "Bậc 2 – Can thiệp ít xâm lấn: khi đau rễ thần kinh kéo dài, không đáp ứng điều trị bảo tồn, bác sĩ có thể cân nhắc tiêm ngoài màng cứng, phong bế rễ thần kinh hoặc các thủ thuật khác tùy nguyên nhân.",
+      "Bậc 3 – Phẫu thuật: dành cho trường hợp chèn ép thần kinh gây yếu liệt, hội chứng đuôi ngựa, hẹp ống sống hay trượt đốt sống nặng ảnh hưởng nhiều đến sinh hoạt mà điều trị bảo tồn không hiệu quả. Ngay cả sau mổ, tập luyện phục hồi vẫn là chìa khóa để lưng khỏe lâu dài."
+    ]
+  },
+  {
+    "type": "heading",
+    "content": "Bắt đầu tập Pilates thế nào cho an toàn?"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Nếu có thể, hãy tập những buổi đầu với chuyên viên vật lý trị liệu hoặc huấn luyện viên có kinh nghiệm với người đau lưng. Hãy nói rõ cho họ biết bệnh của bạn.",
+      "Bắt đầu từ các bài trên thảm, cơ bản, động tác nhỏ; tăng dần độ khó sau vài tuần.",
+      "Tập đều đặn quan trọng hơn tập nặng: theo các nghiên cứu, 1–2 buổi mỗi tuần, mỗi buổi dưới 60 phút, duy trì trong nhiều tuần đã có lợi.",
+      "Hơi mỏi cơ, hơi khó chịu nhẹ khi mới tập là bình thường. Nhưng nếu đau tăng rõ, đau lan xuống chân, tê bì tăng lên thì dừng bài đó và hỏi lại bác sĩ.",
+      "Tránh các động tác cuộn tròn cột sống, gập bụng sâu, vặn xoắn mạnh khi đang đau hoặc khi bị loãng xương.",
+      "Không nín thở khi gắng sức; thở đều theo nhịp động tác."
+    ]
+  },
+  {
+    "type": "heading",
+    "content": "Sáu bài tập kiểu Pilates cơ bản có thể tập tại nhà"
+  },
+  {
+    "type": "para",
+    "content": "Các bài dưới đây là những bài nền tảng, nhẹ nhàng, thường được dùng trong phục hồi chức năng cột sống. Hãy tập trên thảm, chậm rãi, mỗi bài khoảng 8–10 lần, nghỉ khi cần. Nếu bài nào làm đau tăng rõ hay lan xuống chân, hãy bỏ bài đó."
+  },
+  {
+    "type": "list",
+    "items": [
+      "Thở bụng và siết cơ bụng sâu: nằm ngửa, co hai gối, bàn chân đặt trên sàn. Hít vào bằng mũi cho bụng phồng nhẹ, thở ra chậm bằng miệng đồng thời hóp nhẹ bụng dưới vào phía cột sống như đang kéo khóa quần. Giữ vài giây, thả lỏng.",
+      "Nghiêng khung chậu: cùng tư thế nằm ngửa, thở ra và ép nhẹ thắt lưng xuống sàn, xương mu hướng lên; hít vào trở về tư thế trung tính. Động tác nhỏ, không dùng sức mông đẩy mạnh.",
+      "Cầu mông: nằm ngửa co gối, siết nhẹ bụng dưới, nâng mông lên đến khi thân người thành một đường thẳng từ vai đến gối, giữ 3–5 giây rồi hạ từ từ. Không ưỡn lưng quá mức.",
+      "Tư thế bò duỗi tay chân đối bên: chống hai tay, hai gối dưới sàn, lưng thẳng như mặt bàn. Duỗi thẳng tay phải ra trước và chân trái ra sau, giữ thân không lắc, giữ vài giây rồi đổi bên.",
+      "Nằm ngửa duỗi chân luân phiên: nằm ngửa, co gối, siết nhẹ bụng dưới, từ từ trượt một gót chân ra xa rồi kéo về, đổi chân. Giữ thắt lưng không cong vồng lên khỏi sàn.",
+      "Nằm nghiêng mở gối: nằm nghiêng, hai gối co, hai gót chân chạm nhau. Giữ gót chạm nhau, mở gối trên lên như vỏ sò rồi hạ xuống. Bài này giúp khỏe cơ mông – nhóm cơ rất quan trọng để đỡ thắt lưng."
+    ]
+  },
+  {
+    "type": "note",
+    "content": "Đây là những bài tập tham khảo chung. Mỗi người đau lưng có nguyên nhân, mức độ và bệnh kèm theo khác nhau, nên chương trình tập phù hợp nhất cần được bác sĩ hoặc chuyên viên phục hồi chức năng thiết kế sau khi khám."
+  },
+  {
+    "type": "heading",
+    "content": "Không thích Pilates thì sao?"
+  },
+  {
+    "type": "para",
+    "content": "Không sao cả. Như các nghiên cứu đã cho thấy, rất nhiều kiểu tập khác cũng có lợi cho người đau lưng mạn tính: tập sức mạnh với dây kháng lực hay tạ nhẹ, tập ổn định cột sống, yoga, thái cực quyền, đi bộ, bơi lội. Điều quyết định thành công không phải là tên gọi của môn tập, mà là bạn có tập đều đặn, đúng kỹ thuật và tăng dần mức độ hay không."
+  },
+  {
+    "type": "para",
+    "content": "Tôi thường khuyên người bệnh: hãy chọn môn mà bạn thấy vui, thuận tiện, chi phí phù hợp. Một lớp Pilates đắt tiền mà chỉ đi được hai tuần rồi bỏ sẽ không tốt bằng 30 phút đi bộ và vài bài tập trên thảm mỗi ngày tại nhà, duy trì suốt nhiều tháng."
+  },
+  {
+    "type": "heading",
+    "content": "Những hiểu lầm thường gặp"
+  },
+  {
+    "type": "list",
+    "items": [
+      "“Pilates chữa khỏi thoát vị đĩa đệm”: Không đúng. Tập luyện giúp giảm đau, cải thiện vận động, nhưng không “đẩy” được nhân nhầy thoát vị về chỗ cũ. Nhiều khối thoát vị tự nhỏ đi theo thời gian, và tập luyện giúp bạn vượt qua giai đoạn đó dễ dàng hơn.",
+      "“Đau lưng thì phải nằm nghỉ hoàn toàn”: Với đa số đau lưng không có dấu hiệu nguy hiểm, nằm lâu làm cơ yếu đi, khớp cứng lại và đau kéo dài hơn. Nên vận động nhẹ nhàng trong giới hạn chịu đựng.",
+      "“Cơ bụng càng cứng càng tốt cho lưng”: Mục tiêu không phải là gồng cứng suốt ngày, mà là cơ thể biết phối hợp, biết siết vừa đủ khi cần và thả lỏng khi nghỉ.",
+      "“Tập càng nhiều càng nhanh khỏi”: Tập quá sức ngay từ đầu dễ gây đau tăng và bỏ cuộc. Tăng dần từng chút là cách an toàn nhất."
+    ]
+  },
+  {
+    "type": "heading",
+    "content": "Kết luận"
+  },
+  {
+    "type": "para",
+    "content": "Pilates là một lựa chọn tốt, có bằng chứng khoa học hỗ trợ, cho người đau thắt lưng mạn tính muốn giảm đau và vận động tốt hơn. Nhưng nó không phải là phép màu, cũng không phải lựa chọn duy nhất. Tập luyện nói chung – miễn là đúng cách, đều đặn và phù hợp với tình trạng của bạn – mới là nền tảng điều trị đau lưng lâu dài."
+  },
+  {
+    "type": "para",
+    "content": "Nếu bạn đang đau lưng và muốn bắt đầu tập, hãy đi khám bác sĩ chuyên khoa cột sống hoặc phục hồi chức năng để được loại trừ những nguyên nhân nguy hiểm và được hướng dẫn bài tập phù hợp. Và hãy nhớ: chiếc lưng khỏe được xây dựng từ những buổi tập nhỏ mỗi ngày, chứ không phải từ một buổi tập thật nặng."
+  }
+],
   "do-loang-xuong-bao-lau-mot-lan": [
     {"type": "para", "content": "“Bác sĩ ơi, năm ngoái tôi đã đo loãng xương rồi, năm nay có cần đo lại không?” – “Tôi đang tiêm thuốc loãng xương, cứ sáu tháng tôi lại đi đo một lần cho yên tâm, như vậy có đúng không?” Đây là những câu hỏi tôi gặp gần như mỗi buổi khám. Có người đo quá dày, tốn tiền, tốn công mà kết quả không thay đổi được gì. Có người đo một lần rồi bỏ quên cả chục năm, đến khi gãy xương mới đi khám lại."},
     {"type": "para", "content": "Đo mật độ xương không giống đo huyết áp hay thử đường máu, nghĩa là không phải cứ đo càng nhiều càng tốt. Xương thay đổi rất chậm, và máy đo cũng có sai số riêng của nó. Trong bài này, tôi sẽ giải thích dễ hiểu: ai nên đo, đo lại sau bao lâu, và những trường hợp nào không nên chờ đến lịch hẹn."},
