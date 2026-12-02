@@ -30,6 +30,183 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "dau-than-kinh-toa-co-nen-uong-thuoc-giam-dau-than-kinh-khong": [
+  {
+    "type": "para",
+    "content": "“Bác sĩ ơi, tôi đau từ mông xuống bắp chân hai tháng nay, uống thuốc thần kinh mãi mà không đỡ, lại còn chóng mặt, buồn ngủ cả ngày.” – “Hàng thuốc bảo đau thần kinh tọa phải uống thuốc thần kinh, có đúng không bác sĩ?” Đây là những câu tôi nghe rất thường xuyên ở phòng khám cột sống. Các thuốc được gọi là “thuốc giảm đau thần kinh” – phổ biến nhất là pregabalin và gabapentin – đang được dùng rất rộng rãi cho người đau thắt lưng lan xuống chân, có khi kéo dài hàng tháng, hàng năm."
+  },
+  {
+    "type": "para",
+    "content": "Trong bài này, tôi muốn nói thật với bà con những gì khoa học đã biết về nhóm thuốc này trong đau thần kinh tọa: nó giúp được đến đâu, rủi ro là gì, và quan trọng hơn cả – những cách nào thực sự giúp người bệnh hồi phục. Xin nói trước: bài viết không nhằm để bà con tự ý bỏ thuốc đang uống theo đơn. Mọi thay đổi thuốc cần trao đổi với bác sĩ đã kê đơn cho mình."
+  },
+  {
+    "type": "highlight",
+    "content": "Ý chính: (1) Phần lớn người bị đau thần kinh tọa do thoát vị đĩa đệm sẽ cải thiện dần theo thời gian, nhất là khi vẫn giữ vận động. (2) Các nghiên cứu chất lượng cao cho thấy pregabalin và gabapentin nhìn chung không giảm đau chân do thần kinh tọa tốt hơn giả dược, nhưng gây nhiều tác dụng phụ hơn. (3) Hướng dẫn của Viện Y tế và Chăm sóc Xuất sắc Anh (NICE) khuyến cáo không dùng nhóm thuốc này để điều trị đau thần kinh tọa. (4) Không tự ý mua, tự ý tăng liều hay tự ý ngừng đột ngột – hãy trao đổi với bác sĩ chuyên khoa để có kế hoạch điều trị phù hợp."
+  },
+  {
+    "type": "heading",
+    "content": "Đau thần kinh tọa là gì?"
+  },
+  {
+    "type": "para",
+    "content": "Dây thần kinh tọa là dây thần kinh lớn nhất cơ thể, được tạo thành từ các rễ thần kinh đi ra từ cột sống thắt lưng – cùng, chạy qua mông, xuống mặt sau đùi và tỏa xuống cẳng chân, bàn chân. Khi một rễ thần kinh bị chèn ép hoặc bị kích thích viêm, người bệnh sẽ thấy đau lan theo đường đi của dây thần kinh: từ thắt lưng hoặc mông xuống đùi, có khi xuống tận bắp chân, mu bàn chân hoặc gót chân."
+  },
+  {
+    "type": "para",
+    "content": "Nguyên nhân thường gặp nhất là thoát vị đĩa đệm thắt lưng. Ngoài ra còn có hẹp ống sống, trượt đốt sống, thoái hóa diện khớp. Đặc điểm của đau thần kinh tọa là cơn đau ở chân thường khó chịu hơn đau lưng, kèm theo tê, châm chích, cảm giác “điện giật” hoặc nóng rát dọc chân."
+  },
+  {
+    "type": "para",
+    "content": "Vì cơn đau mang “tính chất thần kinh” như vậy, rất nhiều người – kể cả không ít thầy thuốc – nghĩ rằng phải dùng thuốc giảm đau thần kinh mới trúng bệnh. Nghe thì hợp lý, nhưng khi được kiểm chứng bằng các thử nghiệm nghiêm ngặt, kết quả lại không như mong đợi."
+  },
+  {
+    "type": "heading",
+    "content": "“Thuốc giảm đau thần kinh” là thuốc gì?"
+  },
+  {
+    "type": "para",
+    "content": "Pregabalin và gabapentin vốn là thuốc chống động kinh, sau đó được chứng minh có ích trong một số loại đau thần kinh khác như đau sau zona hay đau do biến chứng thần kinh của bệnh tiểu đường. Từ đó, nhóm thuốc này dần được dùng rộng rãi cho cả đau lưng và đau thần kinh tọa – dù bằng chứng cho chỉ định này lúc đầu còn rất hạn chế."
+  },
+  {
+    "type": "para",
+    "content": "Một điều cần lưu ý: thuốc có tác dụng với loại đau thần kinh này không có nghĩa là sẽ có tác dụng với loại đau thần kinh khác. Cơ chế gây đau trong đau thần kinh tọa do chèn ép rễ (có cả yếu tố cơ học và viêm tại chỗ) khác với đau do tổn thương dây thần kinh ngoại biên trong tiểu đường. Vì vậy, cần có nghiên cứu riêng trên chính người đau thần kinh tọa."
+  },
+  {
+    "type": "heading",
+    "content": "Nghiên cứu nói gì?"
+  },
+  {
+    "type": "para",
+    "content": "Bằng chứng rõ ràng nhất đến từ thử nghiệm PRECISE do nhóm nghiên cứu tại Đại học Sydney (Úc) thực hiện, công bố trên tạp chí New England Journal of Medicine năm 2017. Đây là thử nghiệm ngẫu nhiên, mù đôi, có đối chứng giả dược – tức là cả người bệnh lẫn bác sĩ đều không biết ai uống thuốc thật, ai uống viên giả."
+  },
+  {
+    "type": "list",
+    "items": [
+      "209 người bị đau thần kinh tọa (cả cấp tính và mạn tính) được chia ngẫu nhiên vào hai nhóm: uống pregabalin hoặc uống giả dược, trong tối đa 8 tuần.",
+      "Sau 8 tuần, mức đau chân ở hai nhóm không khác nhau có ý nghĩa thống kê. Theo dõi đến 1 năm cũng không thấy khác biệt.",
+      "Các chỉ số khác như mức độ hạn chế sinh hoạt, đau lưng, chất lượng cuộc sống cũng không khác biệt giữa hai nhóm.",
+      "Trong khi đó, nhóm uống pregabalin ghi nhận 227 tác dụng phụ, so với 124 ở nhóm giả dược; chóng mặt gặp nhiều hơn rõ rệt ở nhóm uống thuốc thật."
+    ]
+  },
+  {
+    "type": "para",
+    "content": "Một năm sau, cũng nhóm tác giả này tham gia một tổng quan hệ thống và phân tích gộp đăng trên tạp chí của Hiệp hội Y khoa Canada (CMAJ, 2018), gộp 9 thử nghiệm với 859 người bệnh đau thắt lưng và đau rễ thần kinh thắt lưng. Kết luận: có bằng chứng chất lượng trung bình đến cao rằng nhóm thuốc chống co giật (trong đó có pregabalin, gabapentin) không hiệu quả trong giảm đau và cải thiện vận động cho đau thắt lưng và đau rễ thần kinh thắt lưng; đồng thời có bằng chứng chất lượng cao rằng pregabalin và gabapentin làm tăng nguy cơ tác dụng phụ."
+  },
+  {
+    "type": "para",
+    "content": "Dựa trên các bằng chứng này, hướng dẫn NG59 của NICE (Anh) – bản cập nhật năm 2020 – khuyến cáo không dùng gabapentinoid (pregabalin, gabapentin), các thuốc chống động kinh khác, corticoid đường uống hay thuốc an thần nhóm benzodiazepine để điều trị đau thần kinh tọa, vì nhìn chung không thấy lợi ích nhưng có bằng chứng về tác hại."
+  },
+  {
+    "type": "note",
+    "content": "Nói cho công bằng: nghiên cứu cho biết hiệu quả “trung bình” trên một nhóm người. Không loại trừ một số người bệnh cụ thể cảm thấy đỡ khi dùng thuốc, và trong một số tình huống đặc biệt bác sĩ vẫn có thể cân nhắc. Nhưng thuốc này không nên là lựa chọn mặc định, càng không nên tự mua uống dài ngày."
+  },
+  {
+    "type": "heading",
+    "content": "Những tác dụng phụ cần biết"
+  },
+  {
+    "type": "para",
+    "content": "Nhiều người nghĩ thuốc giảm đau thần kinh “lành”, uống lâu cũng không sao. Thực tế, các tác dụng phụ hay gặp gồm chóng mặt, buồn ngủ, mệt mỏi, đầu óc lơ mơ, phù chân, tăng cân. Với người cao tuổi, chóng mặt và buồn ngủ làm tăng nguy cơ té ngã – mà té ngã ở người có xương yếu, loãng xương có thể dẫn tới gãy cổ xương đùi, gãy xẹp đốt sống."
+  },
+  {
+    "type": "para",
+    "content": "Năm 2019, Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã yêu cầu bổ sung cảnh báo về nguy cơ suy hô hấp nghiêm trọng khi dùng gabapentin và pregabalin ở những người có yếu tố nguy cơ:"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Dùng đồng thời với thuốc giảm đau nhóm opioid hoặc các thuốc gây ức chế thần kinh trung ương khác như thuốc ngủ, thuốc an thần, thuốc chống lo âu, một số thuốc chống trầm cảm, thuốc kháng histamin.",
+      "Có bệnh phổi làm giảm chức năng hô hấp, ví dụ bệnh phổi tắc nghẽn mạn tính (COPD).",
+      "Người cao tuổi."
+    ]
+  },
+  {
+    "type": "para",
+    "content": "FDA cũng lưu ý cần chỉnh liều ở người suy giảm chức năng thận. Ngoài ra, nhóm thuốc này có thể gây lệ thuộc và triệu chứng khó chịu nếu ngừng đột ngột. Đó là lý do tôi luôn dặn: đang uống thì không tự ý dừng đột ngột, mà hãy hỏi bác sĩ cách giảm dần cho an toàn."
+  },
+  {
+    "type": "warning",
+    "content": "Đi khám cấp cứu ngay nếu đang đau lưng – đau chân mà có: tê vùng hậu môn, vùng kín, mất cảm giác “vùng yên ngựa”; bí tiểu, tiểu không tự chủ hoặc mất kiểm soát đại tiện; yếu chân tăng nhanh, bàn chân rũ, đi không nhấc được mũi chân; đau kèm sốt, sụt cân không rõ lý do, tiền sử ung thư; đau sau chấn thương mạnh hoặc ở người loãng xương sau một cú ngã. Nếu đang uống thuốc mà thấy lú lẫn, buồn ngủ li bì, thở chậm – nông, môi tím, hãy đi cấp cứu ngay."
+  },
+  {
+    "type": "heading",
+    "content": "Vậy đau thần kinh tọa nên điều trị thế nào?"
+  },
+  {
+    "type": "para",
+    "content": "Tin vui là phần lớn người đau thần kinh tọa do thoát vị đĩa đệm sẽ cải thiện dần theo thời gian – thường trong vài tuần đến vài tháng. Mục tiêu của điều trị là giúp người bệnh đi qua giai đoạn đau một cách dễ chịu nhất, giữ được sinh hoạt, công việc, và phát hiện sớm những trường hợp cần can thiệp. Điều trị được áp dụng theo bậc thang:"
+  },
+  {
+    "type": "heading",
+    "content": "Bậc 1 – Điều trị bảo tồn: nền tảng cho hầu hết người bệnh"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Giữ vận động trong khả năng: không nằm bất động nhiều ngày. Đi lại nhẹ nhàng, chia nhỏ hoạt động, tránh tư thế làm đau tăng. Nằm nghỉ hoàn toàn kéo dài thường làm cơ yếu đi và hồi phục chậm hơn.",
+      "Tập luyện có hướng dẫn: bài tập vận động cột sống, tăng sức cơ thân mình, kéo giãn nhẹ nhàng – tốt nhất dưới sự hướng dẫn của bác sĩ phục hồi chức năng hoặc kỹ thuật viên vật lý trị liệu.",
+      "Thuốc giảm đau thông thường: một số thuốc chống viêm giảm đau không steroid có thể được bác sĩ cân nhắc trong thời gian ngắn, sau khi đánh giá dạ dày, thận, tim mạch. Hiệu quả của thuốc với đau thần kinh tọa nhìn chung chỉ ở mức khiêm tốn, nên không có “viên thuốc thần kỳ”.",
+      "Chườm nóng hoặc chườm lạnh tùy theo cảm nhận dễ chịu của mỗi người.",
+      "Hiểu đúng về bệnh: biết rằng bệnh thường cải thiện, biết các dấu hiệu nguy hiểm cần đi khám ngay, giúp người bệnh bớt lo âu – mà lo âu cũng làm cơn đau nặng thêm."
+    ]
+  },
+  {
+    "type": "heading",
+    "content": "Bậc 2 – Can thiệp giảm đau"
+  },
+  {
+    "type": "para",
+    "content": "Khi đau chân nhiều, kéo dài, ảnh hưởng sinh hoạt dù đã điều trị bảo tồn đúng cách, bác sĩ có thể cân nhắc tiêm thuốc ngoài màng cứng hoặc tiêm quanh rễ thần kinh dưới hướng dẫn hình ảnh. Biện pháp này nhằm giảm viêm quanh rễ, giúp người bệnh đỡ đau để tập luyện và sinh hoạt, chứ không “làm tiêu” khối thoát vị. Chỉ định cần được bác sĩ chuyên khoa đánh giá kỹ dựa trên khám lâm sàng và phim chụp cộng hưởng từ (MRI)."
+  },
+  {
+    "type": "heading",
+    "content": "Bậc 3 – Phẫu thuật"
+  },
+  {
+    "type": "para",
+    "content": "Phẫu thuật được đặt ra khi có dấu hiệu nguy hiểm như hội chứng chùm đuôi ngựa, yếu liệt tiến triển; hoặc khi đau chân vẫn nặng, kéo dài sau một thời gian điều trị bảo tồn đầy đủ, và hình ảnh trên MRI phù hợp với triệu chứng. Ngày nay có nhiều kỹ thuật ít xâm lấn, như mổ nội soi lấy nhân đệm. Phẫu thuật thường giúp giảm đau chân nhanh hơn ở những người được chỉ định đúng, nhưng quyết định mổ hay chưa cần được bác sĩ và người bệnh cùng bàn bạc kỹ."
+  },
+  {
+    "type": "heading",
+    "content": "Những câu hỏi bà con hay hỏi"
+  },
+  {
+    "type": "list",
+    "items": [
+      "“Tôi đang uống pregabalin theo đơn, có nên bỏ ngay không?” – Không tự ý ngừng đột ngột. Hãy mang đơn thuốc đến tái khám, trao đổi với bác sĩ về hiệu quả thực tế bạn cảm nhận, tác dụng phụ đang gặp, và cách giảm liều dần nếu cần.",
+      "“Uống thuốc thần kinh có làm đĩa đệm hết thoát vị không?” – Không. Thuốc giảm đau, dù loại nào, không làm khối thoát vị nhỏ lại. Khối thoát vị có thể tự co nhỏ theo thời gian nhờ quá trình tự nhiên của cơ thể.",
+      "“Uống nhiều loại thuốc cùng lúc có đỡ hơn không?” – Kết hợp nhiều thuốc gây buồn ngủ (thuốc thần kinh, thuốc giãn cơ, thuốc an thần, thuốc giảm đau mạnh) làm tăng nguy cơ tác dụng phụ, đặc biệt ở người cao tuổi. Hãy cho bác sĩ biết tất cả thuốc bạn đang dùng, kể cả thuốc tự mua.",
+      "“Tê chân kéo dài có nghĩa là phải dùng thuốc thần kinh?” – Tê là triệu chứng của rễ thần kinh bị ảnh hưởng. Điều quan trọng là đánh giá xem có yếu cơ, có tiến triển hay không để quyết định hướng điều trị, chứ không phải cứ tê là uống thuốc thần kinh."
+    ]
+  },
+  {
+    "type": "heading",
+    "content": "Bài tập và thói quen giúp phòng tái phát"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Đi bộ đều đặn mỗi ngày, tăng dần thời gian theo sức chịu đựng.",
+      "Tập tăng sức cơ bụng, cơ lưng, cơ mông – ví dụ bài tập cây cầu, bài tập bò bốn điểm duỗi tay chân đối bên – khi cơn đau cấp đã dịu và được hướng dẫn đúng.",
+      "Tránh ngồi liên tục quá lâu; cứ khoảng 30–45 phút nên đứng dậy đi lại vài phút.",
+      "Khi bê vật nặng, giữ vật sát người, dùng sức chân, tránh vừa cúi vừa vặn xoắn người.",
+      "Giữ cân nặng hợp lý, không hút thuốc lá, ngủ đủ giấc.",
+      "Ngừng bài tập nào làm đau lan xuống chân tăng rõ rệt, và hỏi lại chuyên gia phục hồi chức năng."
+    ]
+  },
+  {
+    "type": "heading",
+    "content": "Lời kết"
+  },
+  {
+    "type": "para",
+    "content": "Đau thần kinh tọa rất khó chịu, và ai cũng mong có một viên thuốc giúp hết đau ngay. Nhưng bằng chứng khoa học hiện nay cho thấy “thuốc giảm đau thần kinh” như pregabalin, gabapentin không phải là lời giải cho phần lớn người bệnh đau thần kinh tọa, trong khi lại kéo theo chóng mặt, buồn ngủ, nguy cơ té ngã và những rủi ro khác. Con đường hồi phục bền vững nằm ở việc giữ vận động, tập luyện đúng cách, dùng thuốc giảm đau hợp lý trong thời gian ngắn, can thiệp hoặc phẫu thuật khi thật sự cần."
+  },
+  {
+    "type": "para",
+    "content": "Nếu bạn đang đau lan xuống chân, đặc biệt khi đau kéo dài trên vài tuần, có tê yếu chân hoặc bất kỳ dấu hiệu nguy hiểm nào nêu trên, hãy đến khám bác sĩ chuyên khoa cột sống để được đánh giá đầy đủ và có kế hoạch điều trị phù hợp với chính mình. Đừng tự mua thuốc uống kéo dài theo lời mách bảo."
+  }
+],
   "dau-lung-co-nen-tap-pilates-khong": [
   {
     "type": "para",
