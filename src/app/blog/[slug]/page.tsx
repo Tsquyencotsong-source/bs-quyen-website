@@ -30,6 +30,218 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "dau-lung-co-nen-uong-thuoc-gian-co-khong": [
+    {
+      "type": "para",
+      "content": "“Bác sĩ ơi, lưng tôi cứng đơ, cúi không được, có phải bị co cơ không? Cho tôi thêm thuốc giãn cơ uống cho mềm lưng.” Đây là câu tôi nghe gần như mỗi buổi khám. Ở nước ta, một đơn thuốc đau lưng rất hay có mặt một viên “giãn cơ” đi kèm thuốc giảm đau, và không ít người còn tự ra hiệu thuốc mua về uống kéo dài cả tháng, có khi cả năm."
+    },
+    {
+      "type": "para",
+      "content": "Cảm giác lưng “căng như dây đàn” là có thật: khi cột sống bị đau, các cơ quanh đó co lại như một phản xạ tự vệ. Vì thế, nghe đến “thuốc giãn cơ” ai cũng thấy hợp lý. Nhưng thuốc giãn cơ thật sự giúp được đến đâu? Uống lâu có sao không? Người lớn tuổi có nên dùng không? Trong bài này, tôi muốn nói thật với bà con những gì nghiên cứu đã cho thấy, để mỗi người dùng thuốc cho đúng chỗ, đúng lúc – và không đặt quá nhiều hy vọng vào một viên thuốc."
+    },
+    {
+      "type": "highlight",
+      "content": "Tóm tắt nhanh: (1) Với đau thắt lưng cấp không đặc hiệu, thuốc giãn cơ chỉ giảm đau thêm một chút trong khoảng 2 tuần đầu – mức giảm nhỏ, theo các nhà nghiên cứu là chưa đủ để người bệnh cảm nhận rõ – và không giúp cải thiện vận động rõ rệt. (2) Thuốc giãn cơ làm tăng nguy cơ tác dụng phụ như buồn ngủ, chóng mặt; người cao tuổi đặc biệt cần thận trọng vì dễ ngã. (3) Với đau lưng mạn tính (kéo dài trên 3 tháng), thuốc giãn cơ không nằm trong các lựa chọn được khuyến cáo chính. (4) Nền tảng điều trị vẫn là giữ vận động, chườm ấm, tập luyện – thuốc chỉ là phần hỗ trợ ngắn ngày."
+    },
+    {
+      "type": "heading",
+      "content": "Thuốc giãn cơ là gì và vì sao hay được kê cho người đau lưng?"
+    },
+    {
+      "type": "para",
+      "content": "“Thuốc giãn cơ” là cách gọi chung cho nhiều loại thuốc tác động lên hệ thần kinh hoặc lên cơ, nhằm làm giảm trương lực và tình trạng co cứng cơ. Ở các phòng khám và hiệu thuốc nước ta, bà con hay gặp những hoạt chất như eperison, tolperison, thiocolchicosid, methocarbamol… Mỗi thuốc có cơ chế, cách dùng và tác dụng phụ riêng, nên không thể coi tất cả là “một loại thuốc bổ cho cơ”."
+    },
+    {
+      "type": "para",
+      "content": "Lý do thuốc giãn cơ được dùng nhiều trong đau lưng khá dễ hiểu: người bệnh thấy lưng cứng, sờ thấy cơ cạnh cột sống căng cứng, nên nghĩ rằng “làm mềm cơ” thì sẽ hết đau. Thực tế, co cơ thường là hậu quả của cơn đau chứ không phải nguyên nhân gốc. Khi cơn đau dịu đi và người bệnh vận động trở lại, cơ thường tự giãn ra. Vì thế, câu hỏi quan trọng không phải là “thuốc có làm mềm cơ không”, mà là “thuốc có giúp người bệnh bớt đau và đi lại, làm việc tốt hơn không”."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Cảm giác co cứng cơ lưng là phản xạ bảo vệ của cơ thể khi cột sống bị đau.",
+        "Phần lớn các cơn đau thắt lưng cấp không đặc hiệu tự cải thiện dần theo thời gian, dù có dùng thuốc hay không.",
+        "Thuốc giãn cơ không chữa được nguyên nhân như thoát vị đĩa đệm, thoái hóa hay hẹp ống sống – nó chỉ có thể tác động lên triệu chứng."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Nghiên cứu nói gì về hiệu quả của thuốc giãn cơ?"
+    },
+    {
+      "type": "para",
+      "content": "Năm 2021, nhóm nghiên cứu của Đại học New South Wales (Úc) công bố trên tạp chí BMJ một tổng quan hệ thống và phân tích gộp về thuốc giãn cơ cho người lớn đau thắt lưng không đặc hiệu. Họ tổng hợp 49 thử nghiệm ngẫu nhiên có đối chứng, trong đó 31 thử nghiệm với 6.505 người tham gia được đưa vào phân tích số liệu."
+    },
+    {
+      "type": "para",
+      "content": "Kết quả chính: với đau thắt lưng cấp, nhóm thuốc giãn cơ không thuộc họ benzodiazepine giúp giảm cường độ đau trung bình khoảng 7,7 điểm trên thang 100 điểm so với nhóm đối chứng, trong vòng 2 tuần đầu. Để dễ hình dung, nếu bạn đang đau mức 60/100 thì thuốc có thể kéo xuống quanh mức 52/100 – một mức chênh nhỏ mà chính các tác giả đánh giá là “nhỏ, chưa có ý nghĩa lâm sàng quan trọng”. Đáng chú ý hơn, thuốc không giúp cải thiện rõ khả năng vận động, sinh hoạt hằng ngày. Độ tin cậy của bằng chứng được xếp ở mức thấp đến rất thấp, vì nhiều thử nghiệm có nguy cơ sai lệch cao."
+    },
+    {
+      "type": "para",
+      "content": "Một thử nghiệm khác đăng trên tạp chí JAMA năm 2015, thực hiện tại khoa cấp cứu ở New York, chia 323 người đau thắt lưng cấp (không lan xuống chân) thành ba nhóm: tất cả đều dùng thuốc chống viêm giảm đau, rồi uống thêm hoặc giả dược, hoặc một thuốc giãn cơ, hoặc một thuốc giảm đau nhóm opioid. Sau 1 tuần, mức cải thiện chức năng lưng của ba nhóm gần như như nhau: dùng thêm thuốc giãn cơ không giúp người bệnh hồi phục tốt hơn so với uống thêm viên giả dược. Các tác giả kết luận kết quả này không ủng hộ việc dùng thêm các thuốc đó trong tình huống tương tự."
+    },
+    {
+      "type": "note",
+      "content": "Nói như vậy không có nghĩa thuốc giãn cơ “vô dụng” với mọi người. Một số người bệnh thấy dễ chịu hơn, ngủ được hơn trong vài ngày đầu đau cấp. Nhưng bà con nên hiểu: lợi ích thêm vào là nhỏ và ngắn hạn, không phải thuốc “chữa” đau lưng."
+    },
+    {
+      "type": "heading",
+      "content": "Hướng dẫn điều trị quốc tế khuyến cáo thế nào?"
+    },
+    {
+      "type": "para",
+      "content": "Hướng dẫn của Hội Thầy thuốc Hoa Kỳ (American College of Physicians – ACP) năm 2017 về điều trị không xâm lấn đau thắt lưng được nhiều nơi tham khảo. Hướng dẫn này phân biệt rõ đau cấp và đau mạn:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Đau thắt lưng cấp và bán cấp (dưới 12 tuần): vì phần lớn người bệnh tự cải thiện theo thời gian, nên ưu tiên các biện pháp không dùng thuốc trước như chườm ấm (bằng chứng chất lượng trung bình), xoa bóp, châm cứu, nắn chỉnh cột sống (bằng chứng chất lượng thấp). Nếu cần dùng thuốc, có thể chọn thuốc chống viêm không steroid hoặc thuốc giãn cơ.",
+        "Đau thắt lưng mạn tính: ưu tiên tập luyện, phục hồi chức năng đa chuyên khoa, các phương pháp thư giãn, thái cực quyền, yoga… Nếu không đáp ứng mới cân nhắc thuốc, với thuốc chống viêm không steroid là lựa chọn đầu tay; thuốc giãn cơ không có trong nhóm thuốc được khuyến cáo cho đau mạn tính.",
+        "Như vậy, ngay cả khi được khuyến cáo, thuốc giãn cơ cũng chỉ là một lựa chọn trong ngắn hạn cho đau cấp, sau khi đã áp dụng các biện pháp không dùng thuốc."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Điểm tôi muốn bà con nhớ: trong các hướng dẫn hiện đại, viên thuốc không đứng ở vị trí trung tâm. Trung tâm là giữ vận động, hiểu đúng về bệnh và tập luyện phù hợp."
+    },
+    {
+      "type": "heading",
+      "content": "Những tác dụng phụ cần biết"
+    },
+    {
+      "type": "para",
+      "content": "Trong phân tích gộp trên BMJ, người dùng thuốc giãn cơ (nhóm không phải benzodiazepine) có nguy cơ gặp tác dụng phụ cao hơn khoảng 1,6 lần so với nhóm đối chứng khi điều trị đau lưng cấp. Tùy loại thuốc, những tác dụng phụ hay gặp gồm:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Buồn ngủ, mệt mỏi, uể oải – ảnh hưởng đến việc lái xe máy, ô tô, vận hành máy móc.",
+        "Chóng mặt, choáng váng, dễ mất thăng bằng.",
+        "Khô miệng, buồn nôn, khó chịu ở dạ dày.",
+        "Một số thuốc có thể gây phản ứng dị ứng, phát ban; hiếm hơn là các phản ứng nặng cần đi cấp cứu.",
+        "Khi uống cùng rượu bia, thuốc ngủ, thuốc an thần hoặc một số thuốc giảm đau khác, tác dụng gây buồn ngủ có thể cộng hưởng, làm tăng nguy cơ tai nạn."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Người cao tuổi: càng cần thận trọng"
+    },
+    {
+      "type": "para",
+      "content": "Bộ tiêu chí Beers năm 2023 của Hội Lão khoa Hoa Kỳ – danh sách các thuốc nên tránh hoặc dùng thận trọng ở người từ 65 tuổi trở lên – khuyên nên tránh dùng nhiều thuốc giãn cơ cho người cao tuổi. Lý do được nêu là các thuốc này dễ gây buồn ngủ, có tác dụng kháng cholinergic (gây khô miệng, táo bón, bí tiểu, lú lẫn), làm tăng nguy cơ gãy xương, trong khi người cao tuổi dung nạp kém và hiệu quả ở liều dung nạp được thì còn đáng ngờ."
+    },
+    {
+      "type": "para",
+      "content": "Với người lớn tuổi, đặc biệt là người đã bị loãng xương, một cú ngã trong đêm khi đi vệ sinh vì chóng mặt, buồn ngủ có thể dẫn tới gãy cổ xương đùi hay gãy xẹp đốt sống – hậu quả nặng nề hơn nhiều so với cơn đau lưng ban đầu. Vì vậy, nếu bố mẹ, ông bà bạn đang uống thuốc giãn cơ kéo dài, hãy mang toàn bộ đơn thuốc đến cho bác sĩ xem lại."
+    },
+    {
+      "type": "warning",
+      "content": "Đau lưng kèm những dấu hiệu sau cần đi khám ngay, không nên tự mua thuốc giãn cơ, giảm đau uống tại nhà: tê vùng hậu môn, vùng kín (vùng “yên ngựa”), bí tiểu hoặc tiểu không tự chủ, đại tiện không tự chủ; yếu liệt chân, bàn chân bị “rớt”, đi lại vấp ngã; đau sau tai nạn, ngã cao; đau kèm sốt, sụt cân không rõ nguyên nhân; người có tiền sử ung thư; đau dữ dội về đêm, nằm nghỉ không đỡ; người cao tuổi, người loãng xương, người dùng corticoid lâu ngày bị đau lưng đột ngột sau một va chạm nhẹ."
+    },
+    {
+      "type": "heading",
+      "content": "Vậy khi nào có thể dùng thuốc giãn cơ?"
+    },
+    {
+      "type": "para",
+      "content": "Trong thực hành, bác sĩ có thể cân nhắc kê thuốc giãn cơ trong một số trường hợp đau thắt lưng cấp khi cơn đau làm người bệnh khó ngủ, khó cử động, và các biện pháp khác chưa đủ. Một số nguyên tắc chung mà tôi thường dặn người bệnh:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Chỉ dùng khi có chỉ định của bác sĩ, đúng loại thuốc, đúng liều, đúng thời gian được dặn.",
+        "Dùng ngắn ngày trong giai đoạn đau cấp; không tự ý kéo dài hàng tháng “cho chắc”.",
+        "Không tự ý phối hợp nhiều loại thuốc giãn cơ hoặc thêm thuốc ngủ, thuốc an thần.",
+        "Tránh lái xe, làm việc trên cao trong những ngày đầu dùng thuốc, cho đến khi biết cơ thể phản ứng thế nào.",
+        "Báo cho bác sĩ nếu bạn đang có bệnh gan, thận, đang mang thai, cho con bú hoặc đang dùng nhiều thuốc khác.",
+        "Nếu đã dùng vài ngày mà không thấy khác biệt, hãy quay lại tái khám thay vì tăng liều."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Điều trị đau lưng theo bậc thang: thuốc chỉ là một mắt xích"
+    },
+    {
+      "type": "para",
+      "content": "Đau lưng có rất nhiều nguyên nhân, từ căng cơ, thoái hóa, thoát vị đĩa đệm, hẹp ống sống đến những bệnh lý ít gặp nhưng nguy hiểm hơn. Vì vậy, điều trị cần đi theo từng bậc, phù hợp với nguyên nhân và mức độ:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bậc 1 – Điều trị bảo tồn: giải thích để người bệnh yên tâm, duy trì vận động nhẹ nhàng thay vì nằm bất động, chườm ấm, điều chỉnh tư thế làm việc; thuốc giảm đau, chống viêm dùng ngắn ngày theo đơn; thuốc giãn cơ chỉ cân nhắc ở một số trường hợp đau cấp. Song song là vật lý trị liệu và các bài tập phục hồi chức năng.",
+        "Bậc 2 – Can thiệp ít xâm lấn: khi có đau rễ thần kinh kéo dài, không đáp ứng điều trị bảo tồn, bác sĩ chuyên khoa có thể cân nhắc tiêm thuốc ngoài màng cứng hoặc các thủ thuật khác tùy nguyên nhân.",
+        "Bậc 3 – Phẫu thuật: dành cho các trường hợp có chèn ép thần kinh nặng, yếu liệt tiến triển, hội chứng chùm đuôi ngựa, hoặc đã điều trị bảo tồn đầy đủ mà đau vẫn ảnh hưởng nghiêm trọng cuộc sống. Ngày nay nhiều kỹ thuật mổ ít xâm lấn, mổ nội soi giúp người bệnh hồi phục nhanh hơn."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Bà con thấy đấy, thuốc giãn cơ chỉ chiếm một vị trí rất nhỏ trong bức tranh này. Một viên thuốc không thể thay thế việc tìm ra nguyên nhân đau và điều trị đúng hướng."
+    },
+    {
+      "type": "heading",
+      "content": "Những việc làm được ngay tại nhà khi lưng đau, cứng cơ"
+    },
+    {
+      "type": "para",
+      "content": "Với cơn đau thắt lưng cấp không có dấu hiệu nguy hiểm, những việc đơn giản sau đây thường giúp cơ lưng giãn ra tự nhiên và cơn đau dịu dần:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Chườm ấm: dùng túi chườm ấm hoặc khăn ấm đặt lên vùng lưng đau khoảng 15–20 phút mỗi lần, vài lần trong ngày. Không để nhiệt độ quá nóng, không nằm ngủ quên khi đang chườm để tránh bỏng.",
+        "Giữ vận động: đi lại nhẹ nhàng trong nhà, đi bộ chậm vài phút mỗi lần, tăng dần. Nằm bất động nhiều ngày làm cơ yếu đi và lưng càng cứng.",
+        "Đổi tư thế thường xuyên: không ngồi một chỗ quá lâu; cứ khoảng 30–45 phút đứng dậy đi lại, vươn vai.",
+        "Thở chậm, thư giãn: hít sâu bằng bụng, thở ra chậm giúp giảm căng cơ và giảm cảm giác lo lắng do đau.",
+        "Ngủ đủ giấc: nằm nghiêng co nhẹ gối, kẹp một chiếc gối mỏng giữa hai đầu gối, hoặc nằm ngửa kê gối dưới khoeo chân."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Bài tập nhẹ giúp cơ lưng mềm ra (khi cơn đau đã dịu bớt)"
+    },
+    {
+      "type": "para",
+      "content": "Các bài tập dưới đây nên tập chậm, trong giới hạn không làm đau tăng rõ. Nếu tập mà đau lan xuống chân hoặc tê nhiều hơn, hãy dừng lại và đi khám."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ôm gối vào ngực: nằm ngửa, co hai gối, dùng tay kéo nhẹ một gối về phía ngực, giữ 15–20 giây, đổi bên. Lặp lại 5 lần mỗi bên.",
+        "Nghiêng khung chậu: nằm ngửa co gối, siết nhẹ cơ bụng để ép phần lưng dưới sát xuống sàn, giữ 5 giây rồi thả. Lặp lại 10 lần.",
+        "Tư thế mèo – bò: chống hai tay và hai gối xuống sàn, từ từ cong lưng lên như con mèo rồi võng nhẹ xuống, nhịp nhàng theo hơi thở, 10 lần.",
+        "Xoay lưng nhẹ khi nằm: nằm ngửa co gối, từ từ ngả hai gối sang một bên trong mức thoải mái, giữ vài giây rồi sang bên kia, 5–10 lần mỗi bên.",
+        "Đi bộ: khi đã đi lại dễ hơn, đi bộ đều đặn mỗi ngày là một trong những cách tốt nhất giúp phòng đau lưng tái phát."
+      ]
+    },
+    {
+      "type": "note",
+      "content": "Khi cơn đau đã ổn, hãy duy trì tập luyện đều đặn để tăng sức mạnh cơ lưng, cơ bụng và cơ mông. Cơ khỏe là “chiếc áo nẹp tự nhiên” tốt nhất cho cột sống – và giúp bạn ít phải cần đến thuốc trong những lần sau."
+    },
+    {
+      "type": "heading",
+      "content": "Những hiểu lầm thường gặp"
+    },
+    {
+      "type": "list",
+      "items": [
+        "“Lưng cứng là do thiếu thuốc giãn cơ”: Không đúng. Co cứng cơ thường là phản ứng tự vệ khi cột sống đau; khi đau dịu và vận động trở lại, cơ thường tự giãn.",
+        "“Uống giãn cơ lâu dài để phòng đau tái phát”: Chưa có bằng chứng ủng hộ. Uống kéo dài chỉ tăng nguy cơ tác dụng phụ.",
+        "“Thuốc giãn cơ là thuốc nhẹ, ai uống cũng được”: Không phải. Thuốc có thể gây buồn ngủ, chóng mặt, tương tác với rượu và nhiều thuốc khác; người cao tuổi đặc biệt cần thận trọng.",
+        "“Hết đau là khỏi bệnh”: Thuốc chỉ làm dịu triệu chứng. Nếu đau tái đi tái lại, cần được khám để tìm nguyên nhân và có kế hoạch tập luyện lâu dài."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Lời kết"
+    },
+    {
+      "type": "para",
+      "content": "Thuốc giãn cơ không phải “thuốc tiên” cho đau lưng. Với đau thắt lưng cấp, thuốc có thể giúp giảm đau thêm một chút trong vài ngày đầu, nhưng lợi ích nhỏ và đi kèm nguy cơ buồn ngủ, chóng mặt – nhất là ở người lớn tuổi. Với đau lưng mạn tính, thuốc giãn cơ không phải là lựa chọn được khuyến cáo chính. Điều thật sự giúp cột sống hồi phục là giữ vận động, chườm ấm, tập luyện đều đặn và tìm đúng nguyên nhân gây đau."
+    },
+    {
+      "type": "para",
+      "content": "Nếu bạn đang uống thuốc giãn cơ kéo dài, hoặc đau lưng mãi không đỡ, hãy đến khám bác sĩ chuyên khoa cột sống – cơ xương khớp để được đánh giá đầy đủ và có kế hoạch điều trị phù hợp với chính mình. Đừng tự mua thuốc uống kéo dài, và đừng để một cơn đau lưng đơn giản biến thành nỗi lo dai dẳng."
+    }
+  ],
   "dau-than-kinh-toa-co-nen-uong-thuoc-giam-dau-than-kinh-khong": [
   {
     "type": "para",
