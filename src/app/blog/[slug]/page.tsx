@@ -30,6 +30,202 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "tiem-corticoid-khop-goi-co-hai-khong-tiem-may-lan": [
+    {
+      "type": "para",
+      "content": "“Bác sĩ ơi, lần trước tiêm một mũi vào gối mà tôi đi lại nhẹ hẳn mấy tháng. Giờ đau lại rồi, bác tiêm tiếp cho tôi nhé?” Ở phòng khám, tôi nghe câu này gần như mỗi ngày. Mũi tiêm mà người bệnh hay gọi là “tiêm thuốc chống viêm”, “tiêm thuốc tê vào khớp” thực chất thường là corticoid – một loại thuốc chống viêm mạnh, được bơm thẳng vào trong ổ khớp gối."
+    },
+    {
+      "type": "para",
+      "content": "Có người tiêm xong thấy như “được cứu”, có người lại nghe đồn “tiêm nhiều thì mục xương, hỏng khớp” nên sợ không dám tiêm dù đang rất đau. Sự thật nằm ở giữa: corticoid tiêm khớp là một công cụ có ích nếu dùng đúng lúc, đúng người, đúng số lần – và có thể gây hại nếu lạm dụng. Bài này tôi viết để bà con hiểu rõ mũi tiêm này làm được gì, không làm được gì, và vì sao bác sĩ không thể tiêm cho bạn mỗi khi đau."
+    },
+    {
+      "type": "highlight",
+      "content": "Tóm tắt nhanh: (1) Tiêm corticoid vào khớp gối giúp giảm đau ngắn hạn, rõ nhất trong vài tuần đầu, rồi mờ dần; tổng quan Cochrane 2015 không còn thấy khác biệt sau khoảng 6 tháng. (2) Mũi tiêm không chữa được thoái hóa, không làm mọc lại sụn. (3) Tiêm nhắc lại đều đặn kéo dài có thể làm sụn mỏng nhanh hơn – thử nghiệm trên JAMA 2017 cho thấy điều đó. (4) Nên coi mũi tiêm là “cầu nối” giúp bạn bớt đau để tập luyện, giảm cân – vốn là nền tảng điều trị lâu dài."
+    },
+    {
+      "type": "heading",
+      "content": "Corticoid tiêm khớp là gì và tác dụng thế nào?"
+    },
+    {
+      "type": "para",
+      "content": "Corticoid (còn gọi là glucocorticoid, steroid) là nhóm thuốc chống viêm rất mạnh, mô phỏng hormone tự nhiên do tuyến thượng thận tiết ra. Khi tiêm vào ổ khớp, thuốc tác động trực tiếp lên lớp màng hoạt dịch đang viêm – nơi sinh ra dịch khớp, gây sưng nóng và đau. Nhiều chế phẩm được pha kèm một ít thuốc tê, nên có người thấy đỡ đau ngay sau tiêm, rồi tác dụng chống viêm của corticoid xuất hiện sau đó vài ngày."
+    },
+    {
+      "type": "para",
+      "content": "Trong thoái hóa khớp gối, không phải lúc nào cũng có viêm nhiều. Mũi tiêm thường phát huy tốt nhất ở những đợt gối “nổi cơn”: sưng, nóng, tràn dịch, đau tăng làm bạn không đi lại được. Khi khớp đã mòn nhiều, đau chủ yếu do cơ học (xương cọ xương, lệch trục chân), thì mũi tiêm thường ít tác dụng hơn hoặc tác dụng rất ngắn."
+    },
+    {
+      "type": "heading",
+      "content": "Mũi tiêm giúp được gì – nghiên cứu nói sao?"
+    },
+    {
+      "type": "para",
+      "content": "Các hướng dẫn điều trị lớn vẫn coi tiêm corticoid nội khớp là một lựa chọn hợp lý cho thoái hóa khớp gối. Hướng dẫn năm 2019 của Hội Thấp khớp học Hoa Kỳ (ACR) và Quỹ Viêm khớp đưa tiêm glucocorticoid vào khớp gối vào nhóm khuyến cáo mạnh, cùng với tập luyện, giảm cân, thuốc chống viêm bôi và uống."
+    },
+    {
+      "type": "para",
+      "content": "Tuy nhiên, khi nhìn kỹ vào số liệu, mức lợi ích khiêm tốn hơn nhiều người nghĩ. Tổng quan hệ thống Cochrane cập nhật năm 2015, gộp 27 thử nghiệm với hơn 1.700 người bệnh, cho thấy:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tác dụng giảm đau rõ nhất ở khoảng 1–2 tuần sau tiêm, giảm dần ở tuần thứ 4–6.",
+        "Đến khoảng 3 tháng, lợi ích chỉ còn nhỏ.",
+        "Đến khoảng 6 tháng thì không còn thấy khác biệt so với nhóm tiêm giả hoặc không tiêm.",
+        "Không thấy cải thiện về chất lượng cuộc sống, và chất lượng bằng chứng chung được đánh giá là thấp vì các nghiên cứu khác nhau nhiều."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Nói cách khác, mũi tiêm giống như một “liều cứu hỏa” cho đợt đau, chứ không phải thuốc chữa thoái hóa. Có người được vài tháng dễ chịu, có người chỉ đỡ vài ngày, và có người gần như không thấy khác biệt. Đây là điều tôi luôn nói rõ với người bệnh trước khi tiêm, để tránh kỳ vọng sai."
+    },
+    {
+      "type": "heading",
+      "content": "Vậy tiêm có hại không?"
+    },
+    {
+      "type": "para",
+      "content": "Với một mũi tiêm đơn lẻ, được làm đúng kỹ thuật vô khuẩn, đúng chỉ định, nguy cơ nhìn chung thấp. Vấn đề nằm ở việc tiêm lặp đi lặp lại, tiêm không đúng chỗ, hoặc tiêm ở những cơ sở không đảm bảo."
+    },
+    {
+      "type": "para",
+      "content": "Bằng chứng đáng chú ý nhất là thử nghiệm ngẫu nhiên có đối chứng của nhóm tác giả McAlindon đăng trên tạp chí JAMA năm 2017. 140 người thoái hóa khớp gối có dấu hiệu viêm màng hoạt dịch được chia hai nhóm: một nhóm tiêm corticoid (triamcinolone), một nhóm tiêm nước muối, cứ 3 tháng một lần, kéo dài 2 năm. Kết quả: nhóm tiêm corticoid bị mỏng sụn nhiều hơn rõ rệt trên phim cộng hưởng từ, trong khi mức đau thì không khác gì nhóm tiêm nước muối. Các tác giả kết luận kết quả này không ủng hộ việc tiêm nhắc lại đều đặn như vậy."
+    },
+    {
+      "type": "para",
+      "content": "Năm 2019, một bài tổng quan trên tạp chí Radiology của nhóm Kompel và cộng sự đã mô tả bốn kiểu biến cố tại khớp được ghi nhận sau tiêm corticoid ở khớp háng và khớp gối: thoái hóa tiến triển nhanh hơn, gãy vi thể dưới sụn, biến chứng hoại tử xương và hiếm hơn là phá hủy khớp nhanh. Các tác giả nhấn mạnh rằng dữ liệu còn hạn chế, chưa xác định rõ ai có nguy cơ, nhưng đủ để thầy thuốc phải thận trọng và theo dõi kỹ thay vì coi mũi tiêm là hoàn toàn vô hại."
+    },
+    {
+      "type": "para",
+      "content": "Ngoài ra còn những tác dụng phụ khác mà người bệnh nên biết:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Đau tăng hoặc sưng nhẹ trong 1–2 ngày đầu sau tiêm (thường tự hết).",
+        "Nhiễm trùng khớp: hiếm gặp nhưng nghiêm trọng, nguy cơ cao hơn khi tiêm ở nơi không đảm bảo vô khuẩn.",
+        "Tăng đường huyết ở người đái tháo đường: một nghiên cứu nhỏ năm 2018 trên người đái tháo đường type 2 tiêm Diprospan vào gối ghi nhận đường huyết tăng rõ ở tất cả người tham gia, kéo dài khoảng 1–2 ngày.",
+        "Mỏng da, mất sắc tố da tại chỗ tiêm nếu thuốc lọt ra ngoài khớp.",
+        "Đỏ bừng mặt, khó ngủ thoáng qua ở một số người."
+      ]
+    },
+    {
+      "type": "warning",
+      "content": "Cảnh giác với những nơi tiêm khớp “thần tốc”, tiêm nhiều lần trong vài tuần, không nói rõ thuốc gì, hoặc kèm theo thuốc uống không rõ nguồn gốc. Nhiều người bệnh tôi gặp đã bị tiêm corticoid quá nhiều lần mà không biết, dẫn đến khớp hỏng nhanh, nhiễm trùng, thậm chí ảnh hưởng toàn thân như loãng xương, tăng đường huyết. Hãy luôn hỏi rõ: “Tôi được tiêm thuốc gì? Đây là mũi thứ mấy?” và giữ lại giấy tờ."
+    },
+    {
+      "type": "heading",
+      "content": "Tiêm mấy lần thì an toàn?"
+    },
+    {
+      "type": "para",
+      "content": "Không có một con số “an toàn tuyệt đối” áp dụng cho mọi người. Trong thực hành, các bác sĩ cơ xương khớp thường giới hạn số lần tiêm vào cùng một khớp trong một năm và giãn khoảng cách giữa các lần tiêm ít nhất vài tháng; con số cụ thể tùy từng người và do bác sĩ điều trị quyết định. Điều quan trọng hơn con số là nguyên tắc:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Chỉ tiêm khi có lý do rõ ràng (đợt đau cấp, sưng viêm, tràn dịch) và các biện pháp khác chưa đủ.",
+        "Nếu mũi tiêm trước chỉ đỡ vài ngày hoặc không đỡ, tiêm thêm thường không có ích – cần tìm hướng khác.",
+        "Nếu bạn cần tiêm ngày càng dày mới chịu được, đó là tín hiệu khớp đã tiến triển và cần được đánh giá lại toàn diện, có thể đã đến lúc tính đến phẫu thuật.",
+        "Mỗi lần tiêm nên được ghi lại: ngày tiêm, thuốc gì, tiêm khớp nào."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Những ai cần đặc biệt thận trọng?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Người đái tháo đường: cần theo dõi đường huyết sát vài ngày sau tiêm.",
+        "Người đang có nhiễm trùng da quanh gối, đang sốt, hoặc nghi nhiễm trùng khớp: không được tiêm.",
+        "Người đã tiêm nhiều lần trong thời gian ngắn.",
+        "Người đang dùng thuốc chống đông: cần báo bác sĩ trước khi tiêm.",
+        "Người sắp phẫu thuật thay khớp gối: các nghiên cứu về nguy cơ nhiễm trùng sau mổ khi tiêm sát ngày phẫu thuật còn cho kết quả chưa thống nhất, nên nhiều phẫu thuật viên vẫn muốn giãn một khoảng thời gian giữa mũi tiêm cuối và ca mổ. Hãy báo cho bác sĩ phẫu thuật ngày tiêm gần nhất của bạn.",
+        "Người loãng xương, đang dùng corticoid đường uống kéo dài."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Dấu hiệu cần đi khám ngay sau tiêm"
+    },
+    {
+      "type": "warning",
+      "content": "Đi khám ngay nếu sau tiêm vài ngày: gối sưng to, nóng đỏ, đau tăng dữ dội thay vì giảm; sốt, rét run; không thể chịu lực lên chân; vùng da tiêm chảy dịch hoặc mủ. Đây có thể là dấu hiệu nhiễm trùng khớp – một cấp cứu cần xử trí sớm để cứu khớp. Người đái tháo đường thấy khát nhiều, tiểu nhiều, mệt lả sau tiêm cũng cần kiểm tra đường huyết ngay."
+    },
+    {
+      "type": "heading",
+      "content": "Điều trị đau gối thoái hóa theo bậc thang"
+    },
+    {
+      "type": "para",
+      "content": "Mũi tiêm chỉ là một nấc trong cả một chiến lược. Tôi thường giải thích với người bệnh theo các bậc như sau:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bậc nền tảng (ai cũng cần): tập luyện cơ đùi và cơ quanh gối, giảm cân nếu thừa cân, điều chỉnh sinh hoạt (hạn chế ngồi xổm, quỳ, leo nhiều bậc thang khi đang đau), dùng gậy khi cần.",
+        "Bậc thuốc: thuốc chống viêm bôi tại chỗ, thuốc giảm đau và chống viêm đường uống theo đơn bác sĩ, dùng đợt ngắn.",
+        "Bậc can thiệp: tiêm corticoid vào khớp cho đợt đau cấp có sưng viêm; một số trường hợp có thể cân nhắc các phương pháp tiêm khác hoặc can thiệp giảm đau theo đánh giá của bác sĩ.",
+        "Bậc phẫu thuật: khi khớp đã hư hại nhiều, đau ảnh hưởng nặng đến sinh hoạt dù đã điều trị đầy đủ, bác sĩ sẽ bàn về phẫu thuật như thay khớp gối."
+      ]
+    },
+    {
+      "type": "note",
+      "content": "Cách dùng mũi tiêm thông minh nhất: tận dụng “khoảng lặng” vài tuần bớt đau sau tiêm để tập luyện đều đặn. Khi cơ đùi khỏe lên, khớp được đỡ tốt hơn, nhiều người giảm hẳn nhu cầu tiêm những lần sau."
+    },
+    {
+      "type": "heading",
+      "content": "Bài tập nhẹ nhàng tại nhà cho người đau gối"
+    },
+    {
+      "type": "para",
+      "content": "Những bài tập dưới đây đơn giản, có thể làm tại nhà. Tập chậm, không gây đau tăng; nếu đau nhiều hơn sau tập hãy giảm số lần hoặc hỏi ý kiến bác sĩ, kỹ thuật viên phục hồi chức năng."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Siết cơ đùi: ngồi duỗi thẳng chân, ép mặt sau gối xuống giường, giữ 5–10 giây rồi thả. Làm 10 lần, 2–3 lượt mỗi ngày.",
+        "Nâng chân thẳng: nằm ngửa, một chân co, chân kia duỗi thẳng nâng lên cao khoảng một gang tay, giữ vài giây rồi hạ xuống từ từ. 10 lần mỗi bên.",
+        "Duỗi gối khi ngồi: ngồi ghế, duỗi thẳng cẳng chân ra trước, giữ 5 giây rồi hạ xuống. 10 lần mỗi bên.",
+        "Đứng lên ngồi xuống ghế: dùng ghế có độ cao vừa phải, có thể vịn tay. Làm chậm 5–10 lần.",
+        "Đi bộ hoặc đạp xe tại chỗ nhẹ nhàng 20–30 phút mỗi ngày, chia nhỏ nếu cần."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Bên cạnh tập luyện, giảm cân là “liều thuốc” rất hiệu quả cho khớp gối: mỗi bước đi, khớp gối chịu một lực lớn hơn nhiều lần cân nặng cơ thể, nên chỉ cần giảm vài cân cũng giúp khớp nhẹ gánh hơn đáng kể."
+    },
+    {
+      "type": "heading",
+      "content": "Những câu hỏi người bệnh hay hỏi"
+    },
+    {
+      "type": "para",
+      "content": "“Tiêm corticoid có làm loãng xương toàn thân không?” – Một mũi tiêm khớp dùng liều nhỏ, phần lớn thuốc ở lại tại khớp, nên ảnh hưởng toàn thân thường ít hơn nhiều so với uống corticoid kéo dài. Nhưng tiêm nhiều lần, nhiều khớp, hoặc tiêm kèm thuốc uống không rõ nguồn gốc thì nguy cơ là có thật."
+    },
+    {
+      "type": "para",
+      "content": "“Tiêm rồi có phải kiêng gì không?” – Thường nên hạn chế vận động mạnh, đứng lâu, leo cầu thang nhiều trong 1–2 ngày đầu, giữ sạch chỗ tiêm. Sau đó trở lại sinh hoạt và bắt đầu tập luyện nhẹ nhàng theo hướng dẫn."
+    },
+    {
+      "type": "para",
+      "content": "“Tiêm corticoid và tiêm chất nhờn, tiêm PRP khác nhau thế nào?” – Đây là các phương pháp khác nhau về cơ chế, thời gian tác dụng và mức độ bằng chứng. Bác sĩ sẽ cân nhắc dựa trên tình trạng khớp cụ thể của bạn; không có mũi tiêm nào thay thế được tập luyện và kiểm soát cân nặng."
+    },
+    {
+      "type": "heading",
+      "content": "Lời kết"
+    },
+    {
+      "type": "para",
+      "content": "Tiêm corticoid vào khớp gối không phải “thuốc độc” cũng không phải “thần dược”. Dùng đúng lúc, đúng người, đúng số lần, nó giúp bạn vượt qua đợt đau cấp để quay lại vận động. Lạm dụng, tiêm liên tục mỗi khi đau, nó có thể khiến khớp hỏng nhanh hơn mà không đỡ đau hơn. Nền tảng lâu dài vẫn là tập luyện, giảm cân và điều chỉnh sinh hoạt."
+    },
+    {
+      "type": "note",
+      "content": "Bài viết mang tính giáo dục sức khỏe, không thay thế khám bệnh. Mỗi khớp gối, mỗi người bệnh mỗi khác – hãy đến khám bác sĩ chuyên khoa cơ xương khớp, chấn thương chỉnh hình để được đánh giá và quyết định có nên tiêm hay không, tiêm thuốc gì và bao nhiêu lần."
+    }
+  ],
   "dau-lung-co-nen-uong-thuoc-gian-co-khong": [
     {
       "type": "para",
