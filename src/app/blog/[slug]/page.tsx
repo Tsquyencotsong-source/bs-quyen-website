@@ -30,6 +30,184 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "dau-lung-co-nen-nam-nem-cung-khong": [
+    {
+      "type": "para",
+      "content": "“Bác sĩ ơi, tôi đau lưng nên bỏ nệm, chuyển ra nằm phản gỗ cho thẳng lưng, mà sao sáng dậy vẫn cứng đơ?” Đây là câu tôi nghe rất thường xuyên ở phòng khám. Không ít gia đình còn trải chiếu nằm thẳng xuống nền nhà, hoặc bỏ tiền mua loại nệm thật cứng vì tin rằng “càng cứng càng tốt cho cột sống”."
+    },
+    {
+      "type": "para",
+      "content": "Lời khuyên “đau lưng thì nằm ván cứng” đã truyền miệng nhiều thế hệ. Nhưng khi các nhà khoa học thực sự làm thử nghiệm để so sánh, kết quả lại không ủng hộ quan niệm “càng cứng càng tốt”. Trong bài này, tôi sẽ cùng bạn tìm hiểu nghiên cứu đã nói gì, chọn chỗ nằm thế nào cho hợp với cơ thể mình, và quan trọng hơn: khi nào cơn đau lưng không còn là chuyện chiếc nệm nữa."
+    },
+    {
+      "type": "highlight",
+      "content": "Tóm tắt nhanh: (1) Nệm quá cứng (phản gỗ, nằm đất) không phải lựa chọn tốt nhất cho người đau lưng mạn tính; thử nghiệm ngẫu nhiên đăng trên tạp chí Lancet năm 2003 cho thấy nhóm nằm nệm cứng vừa phải đỡ đau và đỡ hạn chế sinh hoạt hơn nhóm nằm nệm cứng. (2) Nệm quá mềm, lún võng cũng không tốt vì làm cột sống bị võng xuống. (3) Mục tiêu là giữ cột sống ở tư thế tự nhiên khi nằm và thấy dễ chịu khi thức dậy. (4) Nệm chỉ là một phần nhỏ; đau lưng kèm tê yếu chân, rối loạn tiểu tiện, sốt, sụt cân hay đau dữ dội về đêm cần đi khám ngay."
+    },
+    {
+      "type": "heading",
+      "content": "Vì sao nhiều người tin “đau lưng phải nằm cứng”?"
+    },
+    {
+      "type": "para",
+      "content": "Quan niệm này có lý do của nó. Ngày xưa, nhiều loại nệm lò xo hay nệm bông kém chất lượng bị lún võng ở giữa sau một thời gian dùng. Nằm trên chiếc nệm như vậy, lưng bị trũng xuống như nằm võng, cơ lưng phải gồng cả đêm, sáng dậy đau là phải. Khi chuyển sang tấm ván phẳng, người bệnh thấy “đỡ hơn” so với chiếc nệm võng, từ đó lời khuyên “nằm cứng” lan rộng."
+    },
+    {
+      "type": "para",
+      "content": "Vấn đề là bỏ được cái quá mềm thì lại nhảy sang cái quá cứng. Cột sống của chúng ta không thẳng như cây thước mà có các đường cong tự nhiên: cổ hơi ưỡn, lưng ngực hơi gù, thắt lưng hơi ưỡn. Khi nằm nghiêng, vai và hông là những chỗ nhô ra nhiều nhất. Trên mặt phẳng quá cứng, vai và hông bị tì mạnh, còn vùng eo lại không được đỡ, cột sống bị kéo lệch. Khi nằm ngửa trên ván cứng, vùng thắt lưng thường bị “hẫng”, không có gì đỡ."
+    },
+    {
+      "type": "heading",
+      "content": "Nghiên cứu đã nói gì?"
+    },
+    {
+      "type": "para",
+      "content": "Nghiên cứu được nhắc đến nhiều nhất là thử nghiệm của nhóm tác giả Kovacs và cộng sự, đăng trên tạp chí The Lancet năm 2003. Các nhà nghiên cứu chia ngẫu nhiên 313 người bị đau thắt lưng mạn tính không đặc hiệu (tức đau lưng kéo dài, không do một bệnh lý nguy hiểm cụ thể) thành hai nhóm: một nhóm nằm nệm cứng, một nhóm nằm nệm có độ cứng vừa phải (trung bình – cứng). Sau 90 ngày, nhóm nằm nệm cứng vừa phải có kết quả tốt hơn về mức đau khi nằm trên giường và về mức độ hạn chế sinh hoạt hằng ngày so với nhóm nằm nệm cứng."
+    },
+    {
+      "type": "para",
+      "content": "Cần nói công bằng: cả hai nhóm đều cải thiện, và đây là một nghiên cứu đơn lẻ, người tham gia cũng phần nào cảm nhận được độ cứng của nệm mình nằm. Nhưng những tổng quan hệ thống sau đó, gom nhiều thử nghiệm lại, cũng nghiêng về cùng một hướng. Một tổng quan năm 2015 trên tạp chí Sleep Health (Radwan và cộng sự, 24 nghiên cứu) kết luận nệm cứng vừa phải, đặc biệt loại có thể tự điều chỉnh độ cứng, có lợi cho sự thoải mái, chất lượng giấc ngủ và tư thế cột sống. Một tổng quan khác năm 2026 trên tạp chí Journal of Orthopaedics and Traumatology, tổng hợp 47 nghiên cứu, cũng nhận thấy bằng chứng nhất quán nhất là ủng hộ nệm cứng vừa phải hơn so với nệm rất cứng hoặc rất mềm."
+    },
+    {
+      "type": "note",
+      "content": "Hiểu đúng: không có nghiên cứu nào chứng minh một chiếc nệm có thể “chữa” thoát vị đĩa đệm, thoái hóa cột sống hay hẹp ống sống. Nệm phù hợp giúp bạn ngủ dễ chịu hơn, sáng dậy ít cứng lưng hơn – đó là hỗ trợ, không phải điều trị."
+    },
+    {
+      "type": "heading",
+      "content": "Thế nào là “cứng vừa phải”?"
+    },
+    {
+      "type": "para",
+      "content": "Mỗi hãng đặt tên độ cứng một kiểu nên con số trên nhãn ít có ý nghĩa. Cách dễ hiểu nhất là nhìn vào tư thế cơ thể khi nằm:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Nằm ngửa: vùng thắt lưng được đỡ, không bị hẫng, bạn khó luồn cả bàn tay vào khe giữa lưng và nệm; mông không lún sâu hơn vai.",
+        "Nằm nghiêng: vai và hông lún vào nệm vừa đủ để cột sống nhìn từ phía sau gần như một đường thẳng, không võng xuống ở eo cũng không cong lên.",
+        "Khi trở mình, bạn xoay người dễ dàng, không có cảm giác bị “sa lầy” trong nệm.",
+        "Nằm một lúc không thấy tê, ê vai hay ê hông ở chỗ tì đè."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Nệm quá cứng: nằm nghiêng thấy cấn vai, cấn hông, phải trở mình liên tục, sáng dậy ê ẩm chỗ tì. Nệm quá mềm: mông lún sâu, lưng võng, trở mình khó, sáng dậy cứng lưng và phải vặn mình một lúc mới đỡ."
+    },
+    {
+      "type": "heading",
+      "content": "Phản gỗ, chiếu, nằm đất – có nên không?"
+    },
+    {
+      "type": "para",
+      "content": "Ở Việt Nam, nhất là mùa hè và ở nông thôn, nhiều người quen nằm phản, nằm chiếu trên giường gỗ. Nếu bạn đã nằm như vậy nhiều năm, ngủ ngon, sáng dậy không đau thì không nhất thiết phải thay đổi – cơ thể đã quen. Điều tôi không khuyến khích là chuyện đang nằm nệm bình thường, khi bị đau lưng lại vội bỏ nệm để chuyển sang nằm ván hoặc nằm đất với hy vọng “nắn thẳng cột sống”. Không có bằng chứng cho thấy làm vậy giúp cột sống tốt hơn, trong khi nhiều người lại thấy đau hơn vì cấn vai, cấn hông."
+    },
+    {
+      "type": "para",
+      "content": "Với người cao tuổi, người gầy, người loãng xương hay đã có gãy xẹp đốt sống, mặt nằm quá cứng thường gây khó chịu rõ hơn vì ít lớp mỡ đệm. Một lớp nệm mỏng có độ đàn hồi vừa phải trải trên phản là cách dung hòa dễ làm. Ngoài ra, giường quá thấp hay nằm sát đất khiến người đau lưng, người cao tuổi khó ngồi dậy và đứng lên, dễ bị chói lưng hoặc ngã – đây cũng là điều nên tính đến."
+    },
+    {
+      "type": "heading",
+      "content": "Cách tự thử và chọn nệm"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Nằm thử thật sự, mỗi tư thế (ngửa, nghiêng) vài phút, đúng tư thế bạn hay ngủ – đừng chỉ ấn tay lên mặt nệm.",
+        "Nhờ người nhà nhìn từ phía sau khi bạn nằm nghiêng: cột sống có gần thẳng không, eo có bị võng không.",
+        "Ưu tiên cảm giác của chính bạn: các tổng quan đều ghi nhận sự thoải mái chủ quan là yếu tố quan trọng, không có một chiếc nệm “chuẩn” cho mọi người.",
+        "Người nặng cân thường cần nệm chắc hơn một chút để không lún quá sâu; người nhẹ cân, nằm nghiêng nhiều thường hợp nệm êm hơn một chút.",
+        "Hai vợ chồng khác cân nặng nhiều có thể cân nhắc loại nệm ít truyền chuyển động hoặc hai tấm nệm riêng.",
+        "Không cần mua loại đắt nhất hay quảng cáo “chữa đau lưng”, “nắn chỉnh cột sống”; chất liệu (cao su, foam, lò xo túi) đều có thể phù hợp nếu độ cứng và độ đàn hồi đúng với bạn."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Khi nào nên thay nệm?"
+    },
+    {
+      "type": "para",
+      "content": "Nệm cũ thường lún dần mà ta không để ý. Bạn nên xem lại chiếc nệm của mình khi:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Mặt nệm có chỗ lõm rõ, nhất là ở vùng nằm thường xuyên.",
+        "Bạn thấy ngủ ở nhà nghỉ, nhà người thân lại dễ chịu hơn ở nhà mình.",
+        "Sáng dậy cứng lưng, đau lưng, nhưng vận động khoảng 15–30 phút thì đỡ hẳn.",
+        "Lò xo kêu, cấn, hoặc nệm bị xẹp ở mép."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Nếu chưa có điều kiện thay nệm, có thể lật hoặc xoay đầu nệm định kỳ, hoặc trải thêm một lớp nệm mỏng (topper) để chỉnh độ êm. Với nệm đã võng nặng, kê ván bên dưới đôi khi giúp phẳng lại phần nào."
+    },
+    {
+      "type": "heading",
+      "content": "Tư thế nằm và gối kê – đôi khi quan trọng ngang chiếc nệm"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Nằm ngửa: kê một chiếc gối mỏng dưới khoeo chân giúp thắt lưng thả lỏng, nhiều người đau lưng thấy dễ chịu hơn.",
+        "Nằm nghiêng: co nhẹ hai gối, kẹp một chiếc gối giữa hai đầu gối để hông và cột sống không bị xoắn.",
+        "Nằm sấp thường làm thắt lưng ưỡn nhiều và cổ phải xoay hẳn sang một bên; nếu quen nằm sấp, kê một gối mỏng dưới bụng.",
+        "Gối đầu vừa độ cao để cổ thẳng hàng với cột sống: nằm ngửa thấp hơn, nằm nghiêng cao hơn một chút (bằng khoảng chiều rộng vai).",
+        "Khi ngồi dậy: nghiêng người sang một bên, thả chân xuống mép giường rồi dùng tay chống đẩy người lên – tránh bật dậy thẳng kiểu gập bụng."
+      ]
+    },
+    {
+      "type": "warning",
+      "content": "Dấu hiệu cần đi khám ngay, đừng chỉ đổi nệm: đau lưng kèm tê bì, yếu một hay hai chân; tê vùng hậu môn – sinh dục, bí tiểu hoặc són tiểu, són phân; đau dữ dội liên tục cả khi nằm yên, đau tăng về đêm không đỡ khi đổi tư thế; kèm sốt, sụt cân không rõ lý do; có tiền sử ung thư; đau sau ngã hoặc chấn thương, nhất là ở người cao tuổi, người loãng xương; đau lưng xuất hiện lần đầu sau 50 tuổi hoặc ở người dưới 20 tuổi mà kéo dài."
+    },
+    {
+      "type": "heading",
+      "content": "Điều trị đau lưng theo bậc thang – nệm chỉ là phần nhỏ"
+    },
+    {
+      "type": "para",
+      "content": "Phần lớn các đợt đau lưng cấp sẽ cải thiện trong vài tuần. Với đau lưng kéo dài, điều trị luôn đi từ nhẹ đến nặng:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bậc 1 – Bảo tồn: duy trì vận động nhẹ nhàng thay vì nằm bất động; tập phục hồi chức năng, tăng sức mạnh cơ lưng, cơ bụng; điều chỉnh tư thế làm việc, ngủ nghỉ hợp lý; giảm cân nếu thừa cân; dùng thuốc giảm đau theo chỉ định của bác sĩ trong thời gian ngắn.",
+        "Bậc 2 – Can thiệp: với một số trường hợp đau rễ thần kinh hoặc đau từ khớp nhỏ cột sống không đáp ứng điều trị bảo tồn, bác sĩ có thể cân nhắc các thủ thuật tiêm, đốt hướng dẫn hình ảnh.",
+        "Bậc 3 – Phẫu thuật: dành cho trường hợp có chèn ép thần kinh gây yếu liệt tiến triển, hội chứng chùm đuôi ngựa, hẹp ống sống nặng, mất vững cột sống, hoặc đã điều trị bảo tồn đúng cách đủ thời gian mà vẫn ảnh hưởng nặng đến cuộc sống."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Một chiếc nệm phù hợp giúp giấc ngủ tốt hơn, và giấc ngủ tốt lại giúp cơ thể chịu đau tốt hơn. Nhưng nếu bạn đã đổi nệm, chỉnh tư thế mà đau vẫn kéo dài vài tuần, đó là lúc nên đi khám để tìm đúng nguyên nhân, chứ không nên tiếp tục đổi hết nệm này sang nệm khác."
+    },
+    {
+      "type": "heading",
+      "content": "Vài bài tập nhẹ buổi sáng khi lưng cứng"
+    },
+    {
+      "type": "para",
+      "content": "Nếu sáng dậy thấy cứng lưng, bạn có thể làm vài động tác nhẹ ngay trên giường trước khi ngồi dậy, mỗi động tác 5–10 lần, chậm rãi, không gây đau tăng:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Nằm ngửa co hai gối, nghiêng nhẹ hai gối sang trái rồi sang phải trong biên độ dễ chịu.",
+        "Nằm ngửa, ôm từng gối kéo nhẹ về phía ngực, giữ vài nhịp thở rồi đổi bên.",
+        "Nằm ngửa co gối, siết nhẹ cơ bụng để thắt lưng áp sát mặt nệm, giữ vài giây rồi thả.",
+        "Sau đó nghiêng người ngồi dậy đúng cách, đi lại nhẹ nhàng vài phút."
+      ]
+    },
+    {
+      "type": "note",
+      "content": "Nếu động tác nào làm đau lan xuống chân hoặc tê chân tăng lên, hãy dừng lại và hỏi ý kiến bác sĩ hoặc kỹ thuật viên phục hồi chức năng."
+    },
+    {
+      "type": "heading",
+      "content": "Lời kết"
+    },
+    {
+      "type": "para",
+      "content": "Đau lưng không có nghĩa là phải nằm ván cứng. Bằng chứng hiện có cho thấy nệm cứng vừa phải – đủ đỡ để cột sống không võng, đủ êm để vai hông không cấn – thường là lựa chọn dễ chịu hơn cho người đau lưng mạn tính. Hãy thử nệm bằng chính cơ thể mình, chú ý tư thế nằm và gối kê, nhưng cũng đừng kỳ vọng chiếc nệm sẽ chữa khỏi bệnh cột sống. Khi đau kéo dài hoặc có các dấu hiệu cảnh báo kể trên, hãy đến khám bác sĩ chuyên khoa cột sống để được chẩn đoán và điều trị đúng."
+    }
+  ],
   "tiem-corticoid-khop-goi-co-hai-khong-tiem-may-lan": [
     {
       "type": "para",
