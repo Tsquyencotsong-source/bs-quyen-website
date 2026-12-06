@@ -30,6 +30,214 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "thuoc-loang-xuong-co-gay-hoai-tu-xuong-ham-gay-xuong-dui-khong": [
+    {
+      "type": "para",
+      "content": "“Bác sĩ ơi, hàng xóm tôi bảo uống thuốc loãng xương lâu là bị hoại tử xương hàm, rụng răng, có người còn gãy cả xương đùi. Tôi sợ quá nên bỏ thuốc mấy tháng nay rồi.” Đây là câu chuyện tôi gặp gần như mỗi tuần ở phòng khám. Có người đã được kê thuốc nhưng cất trong tủ không dám uống, có người đến hẹn tiêm truyền thì xin hoãn vì vừa đọc được một bài viết trên mạng."
+    },
+    {
+      "type": "para",
+      "content": "Nỗi lo ấy hoàn toàn dễ hiểu. Những tác dụng phụ này có thật, đã được y văn ghi nhận và các bác sĩ xương khớp đều biết. Nhưng điều quan trọng là phải đặt chúng lên bàn cân: nguy cơ của thuốc lớn bao nhiêu, và nguy cơ của việc KHÔNG điều trị loãng xương lớn bao nhiêu. Trong bài này, tôi sẽ cùng bạn nhìn vào những con số từ các nghiên cứu lớn, để quyết định bằng hiểu biết chứ không phải bằng nỗi sợ."
+    },
+    {
+      "type": "highlight",
+      "content": "Tóm tắt nhanh: (1) Hoại tử xương hàm ở người dùng thuốc liều điều trị loãng xương rất hiếm, ước tính khoảng 1/10.000 đến 1/100.000 người mỗi năm; nguy cơ cao hơn nhiều là ở bệnh nhân ung thư dùng liều cao. (2) Gãy xương đùi không điển hình cũng hiếm, nguy cơ tăng khi dùng thuốc nhiều năm và giảm nhanh khi ngừng thuốc. (3) Với hầu hết người loãng xương, số ca gãy xương hông, gãy đốt sống được thuốc ngăn ngừa lớn hơn rất nhiều so với số ca tác dụng phụ. (4) Chăm sóc răng miệng tốt, báo bác sĩ khi đau đùi, đau bẹn kéo dài và tái khám đúng hẹn là cách dùng thuốc an toàn; tuyệt đối không tự ý bỏ thuốc, nhất là thuốc tiêm denosumab."
+    },
+    {
+      "type": "heading",
+      "content": "Thuốc loãng xương đang được dùng phổ biến là những thuốc nào?"
+    },
+    {
+      "type": "para",
+      "content": "Hai nhóm thuốc liên quan đến những lo lắng trong bài này là nhóm bisphosphonate và denosumab. Chúng thuộc nhóm “chống hủy xương”, tức là làm chậm quá trình xương bị phá hủy, nhờ vậy mật độ xương tăng dần và nguy cơ gãy xương giảm."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Nhóm bisphosphonate dạng uống: alendronate, risedronate… thường uống mỗi tuần một lần vào buổi sáng lúc đói.",
+        "Bisphosphonate dạng truyền tĩnh mạch: zoledronic acid, thường truyền mỗi năm một lần.",
+        "Denosumab: thuốc tiêm dưới da mỗi 6 tháng một lần.",
+        "Ngoài ra còn các thuốc kích thích tạo xương (như teriparatide) dùng cho người loãng xương rất nặng, không thuộc phạm vi bài này."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Các thuốc này đã được chứng minh qua nhiều thử nghiệm lớn là giảm rõ nguy cơ gãy đốt sống và gãy xương hông. Gãy xương hông ở người cao tuổi là biến cố rất nặng nề: nhiều người không thể đi lại như trước, phải phụ thuộc người chăm sóc, và nguy cơ tử vong trong năm đầu sau gãy tăng cao. Đó là lý do bác sĩ cân nhắc kỹ trước khi khuyên bạn dùng hay ngừng thuốc."
+    },
+    {
+      "type": "heading",
+      "content": "Hoại tử xương hàm là gì?"
+    },
+    {
+      "type": "para",
+      "content": "Hoại tử xương hàm là tình trạng một vùng xương hàm (hàm trên hoặc hàm dưới) bị lộ ra trong miệng, không được lợi che phủ và không tự lành sau nhiều tuần. Người bệnh có thể thấy đau, sưng lợi, chảy mủ, răng lung lay, hoặc có khi chỉ thấy một mảng xương trắng lộ ra mà không đau nhiều. Tình trạng này thường khởi phát sau khi nhổ răng hay phẫu thuật vùng hàm."
+    },
+    {
+      "type": "para",
+      "content": "Năm 2015, một nhóm chuyên gia quốc tế (International Task Force on Osteonecrosis of the Jaw) do Khan và cộng sự đứng đầu đã tổng hợp y văn hơn 10 năm và công bố đồng thuận trên tạp chí Journal of Bone and Mineral Research. Theo đó:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ở bệnh nhân UNG THƯ dùng bisphosphonate hoặc denosumab liều cao, tiêm dày để điều trị di căn xương, tỷ lệ hoại tử xương hàm khoảng 1% đến 15%. Đây mới là nhóm nguy cơ thực sự.",
+        "Ở người LOÃNG XƯƠNG dùng liều điều trị thông thường, tỷ lệ ước tính chỉ khoảng 0,001% đến 0,01%, tức khoảng 1 trên 10.000 đến 1 trên 100.000 người.",
+        "Con số này chỉ nhỉnh hơn một chút so với người không dùng thuốc (dưới 0,001%) – nghĩa là hoại tử xương hàm vẫn có thể xảy ra ở người không dùng bất kỳ thuốc loãng xương nào."
+      ]
+    },
+    {
+      "type": "note",
+      "content": "Nhiều thông tin trên mạng gộp chung con số của bệnh nhân ung thư (liều cao gấp nhiều lần) với người loãng xương. Đó là lý do nỗi sợ bị phóng đại. Liều thuốc bạn được kê để điều trị loãng xương thấp hơn nhiều và cách xa nhau hơn nhiều."
+    },
+    {
+      "type": "heading",
+      "content": "Ai dễ bị hoại tử xương hàm hơn?"
+    },
+    {
+      "type": "para",
+      "content": "Cũng theo đồng thuận năm 2015, ngoài thuốc, các yếu tố sau làm tăng nguy cơ:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Vệ sinh răng miệng kém, viêm lợi, viêm quanh răng kéo dài, răng sâu không chữa.",
+        "Nhổ răng, phẫu thuật xương hàm, cấy ghép răng trong thời gian dùng thuốc.",
+        "Răng giả không khít, cọ xát gây loét lợi kéo dài.",
+        "Đang dùng corticoid (thuốc chống viêm nhóm steroid) kéo dài.",
+        "Bệnh đái tháo đường, hút thuốc lá.",
+        "Đang dùng một số thuốc điều trị ung thư (thuốc chống tăng sinh mạch)."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Tin tốt là phần lớn các yếu tố này bạn có thể chủ động kiểm soát được, mà quan trọng nhất là giữ răng miệng khỏe mạnh."
+    },
+    {
+      "type": "heading",
+      "content": "Gãy xương đùi không điển hình là gì?"
+    },
+    {
+      "type": "para",
+      "content": "Gãy xương đùi “điển hình” do loãng xương thường xảy ra ở cổ xương đùi (vùng hông) sau một cú ngã. Còn gãy xương đùi “không điển hình” xảy ra ở thân xương đùi hoặc vùng ngay dưới mấu chuyển, đường gãy nằm ngang, thường xảy ra sau một chấn thương rất nhẹ hoặc thậm chí không có chấn thương rõ ràng – chẳng hạn đang đi bộ bình thường thì gãy."
+    },
+    {
+      "type": "para",
+      "content": "Báo cáo lần thứ hai của nhóm chuyên gia Hội Nghiên cứu Xương và Khoáng chất Hoa Kỳ (ASBMR), do Shane và cộng sự công bố năm 2014, cho rằng đây thực chất là một dạng gãy xương do mỏi (giống như vết nứt nhỏ tích tụ dần), và có thể xảy ra cả ở người chưa từng dùng thuốc loãng xương. Mặc dù nguy cơ tương đối tăng khi dùng bisphosphonate, nguy cơ tuyệt đối vẫn thấp: khoảng 3,2 đến 50 ca trên 100.000 người mỗi năm, và có thể lên khoảng 100 ca trên 100.000 người mỗi năm khi dùng thuốc rất lâu."
+    },
+    {
+      "type": "para",
+      "content": "Một điểm rất đáng chú ý là loại gãy này thường có “tín hiệu báo trước”: nhiều người bị đau âm ỉ ở đùi hoặc vùng bẹn trong vài tuần, vài tháng trước khi xương gãy hẳn. Nếu phát hiện sớm ở giai đoạn này, bác sĩ có thể chụp phim, ngừng thuốc và xử trí kịp thời, tránh được gãy hoàn toàn."
+    },
+    {
+      "type": "heading",
+      "content": "Nghiên cứu gần 200.000 phụ nữ nói gì?"
+    },
+    {
+      "type": "para",
+      "content": "Nghiên cứu được nhắc đến nhiều nhất là của Black và cộng sự, đăng trên tạp chí New England Journal of Medicine năm 2020. Các nhà nghiên cứu theo dõi 196.129 phụ nữ từ 50 tuổi trở lên dùng bisphosphonate trong hệ thống y tế Kaiser Permanente (Hoa Kỳ) từ năm 2007 đến 2017. Trong số đó có 277 ca gãy xương đùi không điển hình. Những kết quả chính:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Nguy cơ gãy xương đùi không điển hình tăng dần theo thời gian dùng thuốc: dùng càng nhiều năm nguy cơ càng cao.",
+        "Khi NGỪNG thuốc, nguy cơ giảm xuống nhanh chóng.",
+        "Người gốc châu Á có nguy cơ cao hơn người da trắng khoảng gần 5 lần; ngoài ra chiều cao, cân nặng và việc dùng corticoid cũng ảnh hưởng.",
+        "Ở phụ nữ da trắng, sau 3 năm dùng thuốc, cứ 149 ca gãy xương hông được ngăn ngừa thì có 2 ca gãy không điển hình liên quan đến thuốc.",
+        "Ở phụ nữ châu Á, con số tương ứng là 91 ca gãy xương hông được ngăn ngừa so với 8 ca gãy không điển hình – lợi ích vẫn lớn hơn rõ rệt, dù khoảng cách hẹp hơn."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Kết luận của các tác giả: nguy cơ tuyệt đối của gãy xương đùi không điển hình vẫn rất thấp so với lợi ích giảm gãy xương hông và các loại gãy xương khác mà thuốc mang lại. Với người Việt Nam chúng ta – cũng là người châu Á – điều này có nghĩa là lợi ích vẫn vượt trội, nhưng càng cần bác sĩ theo dõi sát và đánh giá lại định kỳ xem có nên tiếp tục dùng thuốc dài hạn hay không."
+    },
+    {
+      "type": "highlight",
+      "content": "Hiểu một cách đơn giản: với đa số người loãng xương, nguy cơ lớn nhất không phải là tác dụng phụ của thuốc, mà là gãy xương hông, gãy xẹp đốt sống nếu không điều trị."
+    },
+    {
+      "type": "heading",
+      "content": "Bỏ thuốc vì sợ – rủi ro ít người nói tới"
+    },
+    {
+      "type": "para",
+      "content": "Nhiều người nghĩ “không dùng thuốc thì không sao”. Thực tế, ngừng thuốc tùy tiện có thể nguy hiểm, đặc biệt với thuốc tiêm denosumab. Phân tích của Cummings và cộng sự (2018) từ thử nghiệm lớn FREEDOM và giai đoạn mở rộng cho thấy: sau khi ngừng denosumab, tỷ lệ gãy đốt sống tăng từ khoảng 1,2 lên 7,1 trên 100 người mỗi năm – tức là trở về mức như người chưa từng điều trị. Đáng lo hơn, trong những người bị gãy đốt sống sau khi ngừng denosumab, khoảng 6 trên 10 người gãy nhiều đốt sống cùng lúc, và nguy cơ này cao hơn rõ ở người đã từng gãy đốt sống trước đó."
+    },
+    {
+      "type": "para",
+      "content": "Vì vậy, các tác giả khuyến cáo người ngừng denosumab cần được chuyển sớm sang một thuốc chống hủy xương khác. Nói cách khác: tiêm denosumab thì phải tiêm đúng hẹn, muốn ngừng phải có kế hoạch của bác sĩ, không được tự ý bỏ."
+    },
+    {
+      "type": "para",
+      "content": "Với nhóm bisphosphonate thì khác: thuốc lưu lại trong xương khá lâu, nên sau một thời gian điều trị đủ dài, một số người có nguy cơ gãy xương không quá cao có thể được bác sĩ cho “nghỉ thuốc” có kế hoạch. Đây là quyết định cần dựa trên kết quả đo mật độ xương, tiền sử gãy xương và các yếu tố nguy cơ của từng người – không phải tự quyết ở nhà."
+    },
+    {
+      "type": "heading",
+      "content": "Dùng thuốc loãng xương thế nào cho an toàn?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Khám răng trước khi bắt đầu điều trị: chữa răng sâu, nhổ răng hỏng, điều trị viêm lợi nếu cần, càng tốt nếu làm trước khi dùng thuốc. Đồng thuận quốc tế khuyến cáo xử lý hoặc ổn định bệnh răng miệng trước khi bắt đầu thuốc chống hủy xương.",
+        "Giữ vệ sinh răng miệng hằng ngày: đánh răng ít nhất 2 lần, dùng chỉ nha khoa, khám răng định kỳ.",
+        "Luôn nói với nha sĩ rằng bạn đang dùng thuốc loãng xương (tên thuốc, dùng bao lâu) trước khi nhổ răng hay cấy ghép. Nha sĩ và bác sĩ điều trị loãng xương sẽ cùng quyết định có cần điều chỉnh thời điểm dùng thuốc hay không.",
+        "Răng giả cần vừa khít, không cọ xát gây loét kéo dài.",
+        "Không hút thuốc lá; kiểm soát tốt đường huyết nếu bị đái tháo đường.",
+        "Tái khám đúng hẹn để bác sĩ đánh giá lại sau mỗi vài năm điều trị: có cần tiếp tục, đổi thuốc hay tạm nghỉ thuốc.",
+        "Uống thuốc đúng cách theo hướng dẫn của bác sĩ và dược sĩ, duy trì đủ canxi, vitamin D từ bữa ăn hoặc theo chỉ định."
+      ]
+    },
+    {
+      "type": "warning",
+      "content": "Báo ngay cho bác sĩ hoặc đi khám nếu bạn đang hoặc đã từng dùng thuốc loãng xương và có một trong các dấu hiệu sau: (1) Đau âm ỉ ở đùi hoặc vùng bẹn kéo dài nhiều tuần, đặc biệt đau tăng khi đi lại, đứng lâu – có thể là dấu hiệu báo trước gãy xương đùi không điển hình. (2) Một vùng xương lộ ra trong miệng, lợi sưng đau, chảy mủ, răng lung lay không rõ lý do, hoặc vết nhổ răng mãi không lành. (3) Tê môi dưới, tê cằm, cảm giác nặng hàm. (4) Đau lưng đột ngột, lưng gù hơn, thấp đi sau khi đã ngừng thuốc (nhất là ngừng denosumab) – có thể là gãy xẹp đốt sống."
+    },
+    {
+      "type": "heading",
+      "content": "Nếu đã có dấu hiệu bất thường thì điều trị ra sao?"
+    },
+    {
+      "type": "para",
+      "content": "Việc xử trí đi theo từng bậc, tùy mức độ:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Với hoại tử xương hàm giai đoạn sớm: phần lớn được điều trị bảo tồn bằng nước súc miệng kháng khuẩn, kháng sinh khi có nhiễm trùng, giữ vệ sinh vùng tổn thương dưới sự theo dõi của bác sĩ răng hàm mặt.",
+        "Với tổn thương nặng, không đáp ứng: phẫu thuật làm sạch vùng xương hoại tử, thường cho kết quả tốt.",
+        "Với đau đùi nghi do gãy không điển hình chưa gãy hẳn: bác sĩ sẽ chụp phim cả hai bên xương đùi (vì có thể gặp cả hai bên), cân nhắc ngừng bisphosphonate, hạn chế chịu lực và theo dõi sát.",
+        "Khi đường nứt rõ, nguy cơ gãy hoàn toàn cao, hoặc đã gãy: thường cần phẫu thuật cố định bằng đinh nội tủy để người bệnh sớm đi lại.",
+        "Song song đó, bác sĩ sẽ xem lại toàn bộ kế hoạch điều trị loãng xương, có thể chuyển sang nhóm thuốc khác phù hợp hơn."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Thuốc chỉ là một phần – nền tảng vẫn là lối sống"
+    },
+    {
+      "type": "para",
+      "content": "Dù dùng thuốc hay không, những việc sau luôn giúp xương chắc hơn và giảm nguy cơ gãy xương:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Vận động đều đặn: đi bộ, tập chịu lực nhẹ, tập sức mạnh cơ đùi, cơ lưng phù hợp với sức khỏe.",
+        "Tập thăng bằng để phòng ngã: đứng một chân có vịn, đi trên đường thẳng, thái cực quyền… vì phần lớn gãy xương hông bắt đầu từ một cú ngã.",
+        "Ăn đủ đạm, canxi từ sữa, sữa chua, đậu phụ, cá nhỏ ăn cả xương, rau xanh; ra nắng sáng hợp lý để có vitamin D.",
+        "Làm nhà cửa an toàn: đủ ánh sáng ban đêm, nhà tắm có thảm chống trơn và tay vịn, dọn gọn dây điện, đồ vật trên lối đi.",
+        "Bỏ thuốc lá, hạn chế rượu bia."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Lời kết"
+    },
+    {
+      "type": "para",
+      "content": "Hoại tử xương hàm và gãy xương đùi không điển hình là những tác dụng phụ có thật nhưng hiếm gặp. Với hầu hết người loãng xương, đặc biệt người đã từng gãy xương hoặc có nguy cơ gãy cao, lợi ích bảo vệ khỏi gãy xương hông, gãy đốt sống của thuốc lớn hơn rất nhiều so với rủi ro. Điều quan trọng không phải là sợ thuốc, mà là dùng thuốc đúng: chăm sóc răng miệng tốt, để ý những cơn đau đùi bất thường, tái khám đúng hẹn để bác sĩ đánh giá lại định kỳ."
+    },
+    {
+      "type": "para",
+      "content": "Nếu bạn đang lo lắng về thuốc loãng xương mình đang dùng, đừng tự ý bỏ thuốc. Hãy mang theo đơn thuốc, kết quả đo mật độ xương gần nhất đến gặp bác sĩ chuyên khoa cơ xương khớp hoặc chấn thương chỉnh hình để được tư vấn cụ thể cho trường hợp của mình. Mỗi người một hoàn cảnh, và quyết định đúng nhất luôn là quyết định được cá thể hóa."
+    }
+  ],
   "dau-lung-co-nen-nam-nem-cung-khong": [
     {
       "type": "para",
