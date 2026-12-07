@@ -30,6 +30,185 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "dau-lung-thoat-vi-dia-dem-co-nen-cham-cuu-khong": [
+    {
+      "type": "para",
+      "content": "“Bác sĩ ơi, tôi bị thoát vị đĩa đệm, đau lan xuống chân. Người quen giới thiệu đi châm cứu một liệu trình là khỏi. Tôi có nên đi không?” Đây là câu hỏi tôi nghe gần như mỗi buổi phòng khám. Châm cứu là phương pháp quen thuộc với người Việt, nhiều người đã thử và thấy đỡ, nhưng cũng có người châm cả tháng không đỡ, thậm chí để bệnh nặng thêm vì chậm đi khám. Bài viết này, tôi muốn cùng anh chị nhìn thẳng vào bằng chứng khoa học: châm cứu làm được gì, không làm được gì, và dùng thế nào cho đúng chỗ."
+    },
+    {
+      "type": "highlight",
+      "content": "Tóm tắt nhanh: (1) Với đau lưng mạn tính không đặc hiệu, châm cứu giúp giảm đau và cải thiện vận động tốt hơn so với không điều trị, nhưng hơn châm giả (sham) không nhiều. (2) Với đau thần kinh tọa do thoát vị đĩa đệm, một thử nghiệm lớn năm 2024 cho thấy châm cứu giảm đau chân rõ hơn châm giả. (3) Châm cứu không làm khối thoát vị co lại, không thay được tập luyện và không thay được phẫu thuật khi có chỉ định. (4) Yếu chân, tê vùng kín, rối loạn tiểu tiện là dấu hiệu phải đi khám ngay, không châm cứu chờ đợi."
+    },
+    {
+      "type": "heading",
+      "content": "Vì sao người đau lưng hay tìm đến châm cứu?"
+    },
+    {
+      "type": "para",
+      "content": "Đau lưng là một trong những lý do đi khám phổ biến nhất. Đa số trường hợp là đau lưng “không đặc hiệu”, tức là không tìm thấy một tổn thương cụ thể nào giải thích hoàn toàn cơn đau. Thoát vị đĩa đệm thì khác một chút: nhân nhầy đĩa đệm lồi ra chèn vào rễ thần kinh, gây đau lan xuống mông, đùi, cẳng chân, gọi là đau thần kinh tọa."
+    },
+    {
+      "type": "para",
+      "content": "Nhiều người ngại uống thuốc giảm đau lâu ngày vì sợ hại dạ dày, hại thận, lại càng sợ phẫu thuật. Châm cứu vì thế trở thành lựa chọn “nhẹ nhàng”, gần gũi và dễ tiếp cận. Tôi hoàn toàn hiểu tâm lý đó. Vấn đề không phải là châm cứu tốt hay xấu, mà là đặt nó đúng vị trí trong cả quá trình điều trị."
+    },
+    {
+      "type": "heading",
+      "content": "Bằng chứng khoa học nói gì về châm cứu và đau lưng?"
+    },
+    {
+      "type": "para",
+      "content": "Tổng quan Cochrane năm 2020 (Mu và cộng sự) gộp 33 thử nghiệm với hơn 8.000 người bệnh đau lưng mạn tính không đặc hiệu. Kết quả có thể tóm gọn như sau:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "So với không điều trị gì: châm cứu giúp giảm đau và cải thiện vận động ngay sau đợt điều trị.",
+        "So với châm giả (châm nông, châm sai huyệt hoặc kim không xuyên da): mức giảm đau ngay sau điều trị không khác biệt đủ lớn để người bệnh cảm nhận rõ.",
+        "So với chăm sóc thông thường: chưa thấy giảm đau rõ rệt về mặt lâm sàng, nhưng vận động có thể cải thiện hơn.",
+        "Chất lượng bằng chứng từ rất thấp đến trung bình, nhiều nghiên cứu có nguy cơ sai lệch vì khó làm mù người châm và người được châm."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Nói nôm na: châm cứu có giúp, nhưng một phần không nhỏ hiệu quả có thể đến từ sự thư giãn, niềm tin, sự quan tâm của người điều trị và diễn tiến tự nhiên của bệnh. Điều này không có nghĩa là người bệnh “tưởng tượng” ra cảm giác đỡ đau. Cảm giác đỡ là thật, nhưng cơ chế không hẳn như chúng ta vẫn nghĩ."
+    },
+    {
+      "type": "heading",
+      "content": "Các hướng dẫn điều trị quốc tế chưa thống nhất"
+    },
+    {
+      "type": "para",
+      "content": "Đây là chỗ thú vị: cùng một khối bằng chứng, các hội chuyên ngành lại đưa ra khuyến cáo khác nhau."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Hội Thầy thuốc Hoa Kỳ (ACP, 2017): với đau lưng cấp, bán cấp và mạn tính, châm cứu nằm trong nhóm biện pháp không dùng thuốc có thể chọn trước, cùng với tập luyện, chườm ấm, xoa bóp, phục hồi chức năng đa ngành. Đây là khuyến cáo mức yếu.",
+        "Viện Y tế và Chăm sóc Xuất sắc Quốc gia Anh (NICE, NG59): khuyến cáo không dùng châm cứu để điều trị đau lưng có hoặc không kèm đau thần kinh tọa, vì chưa đủ bằng chứng cho thấy hơn châm giả."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Sự khác biệt này cho thấy châm cứu không phải là phương pháp “bắt buộc phải có”, cũng không phải thứ “tuyệt đối cấm”. Nó là một lựa chọn bổ trợ, hiệu quả khiêm tốn, phù hợp với một số người bệnh và phụ thuộc nhiều vào sở thích, chi phí, điều kiện tiếp cận của từng người. Chính nhóm tác giả Cochrane cũng nhận xét như vậy."
+    },
+    {
+      "type": "heading",
+      "content": "Còn thoát vị đĩa đệm, đau thần kinh tọa thì sao?"
+    },
+    {
+      "type": "para",
+      "content": "Năm 2024, tạp chí JAMA Internal Medicine công bố một thử nghiệm ngẫu nhiên đa trung tâm tại 6 bệnh viện ở Trung Quốc (Tu và cộng sự), gồm 216 người bị đau thần kinh tọa mạn tính do thoát vị đĩa đệm. Người bệnh được châm cứu thật hoặc châm giả, 10 buổi trong 4 tuần."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Sau 4 tuần, mức giảm đau chân ở nhóm châm cứu thật khoảng gấp đôi nhóm châm giả.",
+        "Mức độ hạn chế sinh hoạt (đo bằng thang Oswestry) cũng cải thiện hơn.",
+        "Lợi ích được ghi nhận kéo dài trong suốt thời gian theo dõi 52 tuần.",
+        "Không có biến chứng nặng; chảy máu nhẹ chỗ châm gặp nhiều hơn ở nhóm châm thật nhưng không ai cần xử trí y tế."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Đây là tín hiệu đáng khích lệ. Tuy vậy, tôi vẫn muốn anh chị lưu ý: đây là một nghiên cứu, người châm cứu không được làm mù, và chính các tác giả chỉ đề xuất châm cứu như một lựa chọn “có thể cân nhắc”, chưa phải điều trị chuẩn. Một thử nghiệm nhỏ hơn trước đó (2019) cho thấy mức chênh lệch khiêm tốn hơn nhiều. Khoa học cần thêm nghiên cứu ở nhiều quần thể khác nhau trước khi kết luận chắc chắn."
+    },
+    {
+      "type": "note",
+      "content": "Điều quan trọng nhất cần nhớ: châm cứu tác động lên cảm nhận đau, không làm khối thoát vị co lại hay “đẩy đĩa đệm vào chỗ cũ”. Điều may mắn là nhiều khối thoát vị có thể tự nhỏ đi theo thời gian nhờ cơ thể tự hấp thu, nên nhiều người đỡ dần dù điều trị bằng phương pháp nào. Đừng tin vào lời hứa “châm một liệu trình là khỏi hẳn thoát vị”."
+    },
+    {
+      "type": "heading",
+      "content": "Dấu hiệu nguy hiểm: không châm cứu, phải đi khám ngay"
+    },
+    {
+      "type": "warning",
+      "content": "Hãy đến cơ sở y tế có chuyên khoa cột sống NGAY nếu đau lưng kèm một trong các dấu hiệu sau: yếu chân, bàn chân rũ, đi lại vấp ngã; tê bì vùng hậu môn, vùng kín, mặt trong đùi; bí tiểu, tiểu không tự chủ, đại tiện không kiểm soát; đau tăng dần cả khi nằm nghỉ, đau nhiều về đêm; kèm sốt, sụt cân không rõ lý do; tiền sử ung thư; sau ngã hoặc chấn thương, nhất là ở người cao tuổi loãng xương. Đây có thể là chèn ép thần kinh nặng, nhiễm trùng, gãy xẹp đốt sống hoặc khối u. Mỗi ngày chậm trễ có thể để lại di chứng vĩnh viễn."
+    },
+    {
+      "type": "heading",
+      "content": "Điều trị đau lưng, thoát vị đĩa đệm theo bậc thang"
+    },
+    {
+      "type": "para",
+      "content": "Trong y học hiện đại, đau lưng và thoát vị đĩa đệm được điều trị theo nguyên tắc từ nhẹ đến nặng. Châm cứu, nếu dùng, chỉ là một mảnh nhỏ trong bậc đầu tiên."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bậc 1 – Điều trị bảo tồn: giải thích, trấn an, duy trì vận động nhẹ nhàng thay vì nằm bất động; tập luyện và vật lý trị liệu có hướng dẫn; chườm ấm; thuốc giảm đau theo chỉ định của bác sĩ. Các biện pháp bổ trợ như châm cứu, xoa bóp có thể cân nhắc ở người phù hợp.",
+        "Bậc 2 – Can thiệp ít xâm lấn: khi đau rễ thần kinh nặng, kéo dài dù đã điều trị bảo tồn đúng cách, bác sĩ có thể cân nhắc tiêm ngoài màng cứng hoặc tiêm quanh rễ thần kinh dưới hướng dẫn hình ảnh.",
+        "Bậc 3 – Phẫu thuật: khi có yếu liệt tiến triển, hội chứng chùm đuôi ngựa, hoặc đau kéo dài nhiều tuần đến nhiều tháng ảnh hưởng nặng sinh hoạt mà điều trị bảo tồn thất bại. Hiện nay có nhiều kỹ thuật ít xâm lấn như mổ nội soi lấy nhân đệm."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Nếu muốn châm cứu, làm sao cho an toàn?"
+    },
+    {
+      "type": "para",
+      "content": "Châm cứu nhìn chung là thủ thuật an toàn khi do người được đào tạo bài bản thực hiện. Các tổng hợp quốc tế ghi nhận biến chứng nặng rất hiếm. Tuy nhiên, những biến chứng đáng sợ nhất như tràn khí màng phổi (khi châm sâu vùng ngực, lưng trên) hay nhiễm trùng (do dụng cụ, da không được sát khuẩn đúng cách) vẫn đã được báo cáo, và phần lớn có thể phòng tránh được."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Đi khám chuyên khoa trước để có chẩn đoán rõ ràng. Châm cứu không thay được thăm khám và, khi cần, chụp phim.",
+        "Chọn cơ sở y tế được cấp phép, người thực hiện có chứng chỉ hành nghề.",
+        "Kim dùng một lần, có bao gói vô khuẩn, mở trước mặt người bệnh.",
+        "Báo cho người châm nếu bạn đang dùng thuốc chống đông, có bệnh rối loạn đông máu, tiểu đường, suy giảm miễn dịch, đang mang thai hoặc có máy tạo nhịp tim (với điện châm).",
+        "Không châm vào vùng da đang viêm, có vết thương hoặc nhiễm trùng.",
+        "Đặt mục tiêu rõ ràng: nếu sau khoảng vài tuần mà cơn đau và khả năng vận động không cải thiện, hãy dừng lại và quay lại gặp bác sĩ chuyên khoa thay vì kéo dài liệu trình hết đợt này sang đợt khác.",
+        "Cảnh giác với những nơi kết hợp châm cứu với thuốc uống, thuốc đắp không rõ nguồn gốc. Nhiều sản phẩm “thuốc nam gia truyền” trị đau lưng từng bị phát hiện trộn corticoid, gây hại lâu dài."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Tập luyện mới là “thuốc” nền tảng"
+    },
+    {
+      "type": "para",
+      "content": "Dù có châm cứu hay không, tập luyện vẫn là nền móng trong điều trị và phòng tái phát đau lưng. Đây là điểm mà gần như mọi hướng dẫn quốc tế đều đồng thuận. Một vài nguyên tắc đơn giản anh chị có thể bắt đầu:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Duy trì vận động: đi bộ nhẹ nhàng mỗi ngày, tăng dần quãng đường theo khả năng. Nằm nghỉ hoàn toàn nhiều ngày thường làm phục hồi chậm hơn.",
+        "Tập cơ lõi (cơ bụng sâu, cơ lưng) theo hướng dẫn của bác sĩ hoặc kỹ thuật viên phục hồi chức năng: bài co cơ bụng nằm ngửa, bài cây cầu, bài bò bốn chân duỗi tay chân đối bên.",
+        "Kéo giãn nhẹ cơ đùi sau, cơ mông, cơ thắt lưng chậu; không cố kéo giãn đến mức đau nhói lan xuống chân.",
+        "Giữ tư thế đúng khi ngồi làm việc, khi bê vật nặng: gập gối, giữ vật sát người, không vừa cúi vừa xoay người.",
+        "Giảm cân nếu thừa cân, bỏ thuốc lá, ngủ đủ giấc và quản lý căng thẳng, vì căng thẳng kéo dài làm cơn đau nặng thêm."
+      ]
+    },
+    {
+      "type": "note",
+      "content": "Nếu bài tập làm đau lan xuống chân tăng lên, tê nhiều hơn, hãy dừng lại và hỏi bác sĩ. Với thoát vị đĩa đệm, bài tập cần được cá thể hóa, không có một bộ bài tập chung cho tất cả mọi người."
+    },
+    {
+      "type": "heading",
+      "content": "Những hiểu lầm thường gặp"
+    },
+    {
+      "type": "list",
+      "items": [
+        "“Châm cứu chữa khỏi hẳn thoát vị đĩa đệm”: chưa có bằng chứng nào cho thấy châm cứu làm khối thoát vị nhỏ lại.",
+        "“Đã đi châm cứu thì không cần tập”: sai. Tập luyện có bằng chứng vững chắc hơn và giúp phòng tái phát.",
+        "“Châm càng nhiều đợt càng tốt”: không đỡ sau vài tuần thì nên đánh giá lại, không nên kéo dài vô thời hạn.",
+        "“Châm cứu là tự nhiên nên tuyệt đối an toàn”: nhìn chung an toàn khi làm đúng, nhưng vẫn có biến chứng nếu kỹ thuật và vô khuẩn không đảm bảo.",
+        "“Đang châm cứu thì cứ chịu yếu chân thêm ít hôm”: rất nguy hiểm. Yếu chân là dấu hiệu cần khám ngay."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Lời kết"
+    },
+    {
+      "type": "para",
+      "content": "Châm cứu không phải “thần dược”, nhưng cũng không phải thứ vô dụng. Với một số người đau lưng hoặc đau thần kinh tọa, nó có thể giúp giảm đau, giúp người bệnh dễ vận động và tập luyện hơn. Điều quan trọng là dùng đúng chỗ: sau khi đã được chẩn đoán rõ ràng, ở cơ sở uy tín, có mục tiêu và thời hạn đánh giá cụ thể, và luôn song hành cùng tập luyện."
+    },
+    {
+      "type": "para",
+      "content": "Nếu anh chị đang đau lưng, đau lan xuống chân, đặc biệt khi kèm yếu chân, tê bì hay rối loạn tiểu tiện, hãy đi khám bác sĩ chuyên khoa cột sống để được đánh giá đầy đủ. Mỗi người bệnh là một trường hợp riêng, và lựa chọn điều trị tốt nhất là lựa chọn được cá thể hóa cho chính anh chị."
+    }
+  ],
   "thuoc-loang-xuong-co-gay-hoai-tu-xuong-ham-gay-xuong-dui-khong": [
     {
       "type": "para",
