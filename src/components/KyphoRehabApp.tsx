@@ -296,7 +296,7 @@ export default function KyphoRehabApp() {
             <span className="font-bold text-base" style={{ color: N }}>Gọi đặt lịch: 0989 052 288</span>
           </a>
           <div className="text-sm mt-4" style={{ color: "#c8d8ea" }}>
-            TS.BS. Nguyễn Ngọc Quyền · Bác sĩ Cột sống · Bệnh viện TWQĐ 108 · Phòng 225, Nhà N1B
+            TS.BS. Nguyễn Ngọc Quyền · Bác sĩ Cột sống · Bệnh viện TWQĐ 108 · Phòng khám 232 (Thứ 4)
           </div>
         </div>
 

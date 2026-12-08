@@ -224,7 +224,7 @@ export default function FraxTool() {
             📞 Gọi đặt lịch: 0989 052 288
           </a>
           <div className="text-[12px] text-white/40 leading-relaxed">
-            <p>Trong giờ: T2–T6 · 6h30–17h · Phòng 225, Nhà N1B · BV TWQĐ 108</p>
+            <p>Trong giờ: Thứ 4 hàng tuần · 6h30–17h · Phòng khám 232 · BV TWQĐ 108</p>
             <p>Ngoài giờ: Thứ 6 · 17h30 trở đi · SpineTech, 257 Giải Phóng, Hà Nội</p>
           </div>
         </div>

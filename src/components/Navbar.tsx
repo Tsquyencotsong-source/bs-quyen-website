@@ -193,13 +193,12 @@ export default function Navbar() {
                 <div className="space-y-2">
                   <div className="flex items-start gap-2.5 text-[13.5px] text-gray-500">
                     <Clock size={14} className="text-navy mt-0.5 flex-shrink-0" />
-                    <span>Thứ 2 – Thứ 6 &nbsp;|&nbsp; <strong className="text-gray-800">6h30 – 17h00</strong></span>
+                    <span>Thứ 4 hàng tuần &nbsp;|&nbsp; <strong className="text-gray-800">6h30 – 17h00</strong></span>
                   </div>
                   <div className="flex items-start gap-2.5 text-[13.5px] text-gray-500">
                     <MapPin size={14} className="text-navy mt-0.5 flex-shrink-0" />
                     <span>
-                      Phòng 225 – Tầng 2, Nhà N1B<br />
-                      Khoa Khám bệnh đa khoa<br />
+                      Phòng khám 232<br />
                       <strong className="text-gray-800">Số 1 Trần Hưng Đạo, Hai Bà Trưng, Hà Nội</strong>
                     </span>
                   </div>

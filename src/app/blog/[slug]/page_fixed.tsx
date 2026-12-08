@@ -654,7 +654,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 <div className="mt-4 pt-4 border-t border-white/10">
                   <p className="text-[11px] text-white/40 uppercase tracking-wider mb-1">Đặt lịch khám</p>
                   <a href="tel:0989052288" className="text-[22px] font-bold text-white block hover:text-brand-gold transition-colors">0989 052 288</a>
-                  <p className="text-[11.5px] text-white/40 mt-1 leading-relaxed">T2–T6: 6h30–17h · Phòng 225, BV 108<br/>Thứ 6: 17h30+ · SpineTech, 257 Giải Phóng</p>
+                  <p className="text-[11.5px] text-white/40 mt-1 leading-relaxed">Thứ 4: 6h30–17h · Phòng khám 232, BV 108<br/>Thứ 6: 17h30+ · SpineTech, 257 Giải Phóng</p>
                 </div>
               </div>
               <div className="bg-gray-50 border border-gray-200 p-5">

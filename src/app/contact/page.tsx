@@ -19,7 +19,7 @@ export default function ContactPage() {
             Thông tin <em className="font-light italic text-brand-gold">phòng khám</em>
           </h1>
           <p className="text-[15px] font-light text-white/50 mt-3 max-w-xl">
-            Hai địa điểm khám — trong giờ hành chính tại Bệnh viện TWQĐ 108
+            Hai địa điểm khám — thứ 4 hàng tuần tại Bệnh viện TWQĐ 108
             và ngoài giờ tại Phòng khám SpineTech.
           </p>
         </Container>
@@ -37,7 +37,7 @@ export default function ContactPage() {
           <h2 className="font-serif-brand text-[22px] font-bold text-white mb-2 leading-tight">
             Bệnh viện Trung ương Quân đội 108
           </h2>
-          <p className="text-[14px] text-white/50 mb-6">Phòng khám Cột sống — Phòng 225</p>
+          <p className="text-[14px] text-white/50 mb-6">Phòng khám Cột sống — Phòng khám 232 · Thứ 4 hàng tuần</p>
 
           <ul className="space-y-4 list-none">
             <li className="flex gap-3 items-start">
@@ -47,7 +47,7 @@ export default function ContactPage() {
               <div>
                 <p className="text-[11px] text-white/40 uppercase tracking-wider mb-1">Giờ khám</p>
                 <p className="text-[14.5px] text-white/85 font-light">
-                  Thứ 2 – Thứ 6<br />
+                  Thứ 4 hàng tuần<br />
                   <span className="text-white font-medium">6h30 – 17h00</span>
                 </p>
               </div>
@@ -59,9 +59,8 @@ export default function ContactPage() {
               <div>
                 <p className="text-[11px] text-white/40 uppercase tracking-wider mb-1">Địa chỉ</p>
                 <p className="text-[14.5px] text-white/85 font-light leading-relaxed">
-                  Phòng 225 – Tầng 2, Nhà N1B<br />
-                  Khoa Khám bệnh đa khoa<br />
-                  Trung tâm Khám bệnh đa khoa và điều trị theo yêu cầu<br />
+                  Phòng khám 232<br />
+                  Bệnh viện Trung ương Quân đội 108<br />
                   <span className="text-white font-medium">Số 1 Trần Hưng Đạo, Hai Bà Trưng, Hà Nội</span>
                 </p>
               </div>
