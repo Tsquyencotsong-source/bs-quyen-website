@@ -30,6 +30,171 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "thoat-vi-dia-dem-co-di-truyen-khong": [
+    {
+      "type": "para",
+      "content": "“Bác sĩ ơi, bố tôi mổ thoát vị đĩa đệm năm 50 tuổi, anh trai tôi cũng đang đau thần kinh tọa. Có phải nhà tôi bị di truyền không? Tôi có tránh được không?” Câu hỏi này tôi nghe rất thường xuyên ở phòng khám, nhất là từ những người con đi cùng bố mẹ đến tái khám. Đằng sau câu hỏi là một nỗi lo rất thật: sợ rằng mình rồi cũng sẽ đi đúng con đường đau đớn mà người thân đã đi. Bài viết này, tôi muốn cùng anh chị nhìn vào những gì khoa học đã biết, để lo đúng chỗ và làm đúng việc."
+    },
+    {
+      "type": "highlight",
+      "content": "Tóm tắt nhanh: (1) Thoái hóa đĩa đệm chịu ảnh hưởng đáng kể của gen: các nghiên cứu song sinh ước tính phần do di truyền khoảng 34–74%. (2) Người có người thân bậc một (bố mẹ, anh chị em ruột, con) bị bệnh đĩa đệm thắt lưng có nguy cơ cao hơn rõ rệt so với dân số chung. (3) Di truyền là “khuynh hướng”, không phải “bản án”: rất nhiều người có đĩa đệm thoái hóa trên phim mà không hề đau. (4) Những yếu tố bạn thay đổi được như cân nặng, hút thuốc, sức cơ và thói quen vận động vẫn rất đáng để chăm chút."
+    },
+    {
+      "type": "heading",
+      "content": "Đĩa đệm là gì và thoát vị đĩa đệm xảy ra như thế nào?"
+    },
+    {
+      "type": "para",
+      "content": "Giữa các đốt sống có những “tấm đệm” gọi là đĩa đệm. Mỗi đĩa đệm gồm phần nhân nhầy mềm ở giữa và vòng sợi chắc bao quanh, giúp cột sống chịu lực và cử động linh hoạt. Theo thời gian, đĩa đệm mất nước dần, vòng sợi xuất hiện những vết rạn nhỏ, đó là quá trình thoái hóa đĩa đệm. Khi vòng sợi rách, nhân nhầy có thể lồi ra ngoài, chèn vào rễ thần kinh, gây đau lưng lan xuống mông, chân (đau thần kinh tọa) hoặc đau cổ lan xuống tay. Đó là thoát vị đĩa đệm."
+    },
+    {
+      "type": "para",
+      "content": "Như vậy, thoát vị đĩa đệm thường là “hạ nguồn” của thoái hóa đĩa đệm. Vì thế, khi hỏi “thoát vị có di truyền không”, chúng ta cần hỏi trước: “đĩa đệm thoái hóa nhanh hay chậm có do gen không?”."
+    },
+    {
+      "type": "heading",
+      "content": "Ngày xưa nghĩ là do “làm lụng nặng nhọc”, ngày nay khoa học thấy gì?"
+    },
+    {
+      "type": "para",
+      "content": "Trong một thời gian dài, người ta coi thoái hóa đĩa đệm chủ yếu là hậu quả của tuổi tác và “hao mòn” do mang vác, lao động nặng. Quan niệm này đã thay đổi nhiều nhờ các nghiên cứu trên các cặp song sinh. Cách làm rất thông minh: so sánh cặp song sinh cùng trứng (giống nhau gần như hoàn toàn về gen) với cặp song sinh khác trứng (giống nhau khoảng một nửa). Nếu cặp cùng trứng giống nhau hơn nhiều, phần chênh lệch đó phần lớn là do gen."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Một nghiên cứu chụp cộng hưởng từ (MRI) trên 172 cặp song sinh cùng trứng và 154 cặp khác trứng, không chọn theo việc có đau lưng hay không, ước tính khoảng 74% sự khác biệt về mức độ thoái hóa đĩa đệm thắt lưng và 73% ở cột sống cổ là do yếu tố di truyền, sau khi đã tính đến tuổi, cân nặng, chiều cao, hút thuốc, lao động chân tay và tập thể dục (Sambrook và cộng sự, 1999).",
+        "Chương trình nghiên cứu song sinh lớn ở Phần Lan và Canada (Twin Spine Study) cũng kết luận di truyền ảnh hưởng đáng kể đến thoái hóa đĩa đệm thắt lưng. Điều bất ngờ là dù hai anh em song sinh làm những công việc nặng nhẹ rất khác nhau suốt đời, mức độ khác biệt về thoái hóa đĩa đệm do công việc lại khá nhỏ.",
+        "Tổng hợp các nghiên cứu song sinh, một bài tổng quan năm 2020 cho biết phần do di truyền của thoái hóa đĩa đệm thắt lưng dao động khoảng 34–74%, và bản thân đau thắt lưng cũng có phần di truyền khoảng 30–46%."
+      ]
+    },
+    {
+      "type": "note",
+      "content": "Con số “74%” không có nghĩa là bạn có 74% khả năng bị bệnh. Đây là con số thống kê cho biết trong một nhóm người, khoảng bao nhiêu phần sự khác biệt giữa người này với người kia có thể giải thích bằng gen. Với từng người cụ thể, nó không dự đoán được bạn có bị hay không."
+    },
+    {
+      "type": "heading",
+      "content": "Bố mẹ, anh chị em bị thoát vị thì nguy cơ của tôi thế nào?"
+    },
+    {
+      "type": "para",
+      "content": "Ngoài các cặp song sinh, các nhà khoa học còn nghiên cứu trên gia đình và cả dòng họ. Kết quả khá nhất quán: bệnh đĩa đệm có xu hướng “tụ lại” trong gia đình."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Một nghiên cứu dùng cơ sở dữ liệu dân số và gia phả của bang Utah (Mỹ) trên 1.264 người bệnh đĩa đệm thắt lưng cho thấy người thân bậc một có nguy cơ cao gấp khoảng 4 lần so với dân số chung; ngay cả họ hàng bậc ba (như anh chị em họ) cũng có nguy cơ tăng nhẹ (Patel và cộng sự, 2011).",
+        "Ở Nhật Bản, khi chụp MRI cho người thân trực hệ của bệnh nhân đã mổ thoát vị đĩa đệm, các bác sĩ thấy mức độ thoái hóa đĩa đệm nặng hơn và tỷ lệ lồi, thoát vị ở đoạn L5-S1 cao hơn so với nhóm chứng không có tiền sử gia đình (Matsui và cộng sự, 1998).",
+        "Một nghiên cứu ở Mỹ ghi nhận người thân của bệnh nhân đã mổ thoát vị đĩa đệm thắt lưng có tỷ lệ đau lưng nguồn gốc đĩa đệm cao hơn hẳn người thân của nhóm bệnh nhân bị bệnh khác; ngoài yếu tố gia đình, tiền sử thường xuyên mang vác nặng cũng là một yếu tố liên quan (Richardson và cộng sự, 1997)."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Hiện chưa có một “gen thoát vị” duy nhất nào. Các nhà khoa học đã tìm ra nhiều biến thể gen liên quan đến cấu trúc collagen, chất nền đĩa đệm và phản ứng viêm, nhưng mỗi gen chỉ đóng góp một phần nhỏ. Vì vậy hiện nay không có xét nghiệm gen nào giúp dự đoán bạn có bị thoát vị hay không, và tôi cũng không khuyên anh chị đi làm các xét nghiệm gen “dự báo bệnh cột sống” được quảng cáo bên ngoài."
+    },
+    {
+      "type": "heading",
+      "content": "Di truyền là khuynh hướng, không phải bản án"
+    },
+    {
+      "type": "para",
+      "content": "Đây là điều tôi muốn anh chị nhớ nhất. Có gen “dễ thoái hóa” không đồng nghĩa với việc sẽ đau hay phải mổ. Các nghiên cứu hình ảnh cho thấy rất nhiều người có đĩa đệm thoái hóa, thậm chí có hình ảnh thoát vị trên phim MRI, nhưng hoàn toàn không có triệu chứng. Gen quyết định một phần “chất liệu” của đĩa đệm, còn cách chúng ta sống quyết định phần còn lại, trong đó có việc đĩa đệm thoái hóa đó có gây đau hay không."
+    },
+    {
+      "type": "para",
+      "content": "Nói cách khác: bạn không chọn được bố mẹ, nhưng bạn chọn được cân nặng, có hút thuốc hay không, cơ lưng cơ bụng khỏe hay yếu, và cách mình cúi, nâng, ngồi mỗi ngày."
+    },
+    {
+      "type": "heading",
+      "content": "Những yếu tố nguy cơ bạn thay đổi được"
+    },
+    {
+      "type": "para",
+      "content": "Một bài tổng quan năm 2024 về cơ chế bệnh sinh thoát vị đĩa đệm thắt lưng đã tổng hợp các yếu tố nguy cơ: bên cạnh yếu tố gia đình còn có béo phì, đái tháo đường, hút thuốc lá, một số bệnh tim mạch, thoái hóa đĩa đệm sẵn có và yếu tố nghề nghiệp. Phần lớn trong số này chúng ta có thể can thiệp được."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Cân nặng: thừa cân làm tăng tải trọng lên đĩa đệm thắt lưng mỗi ngày. Twin Spine Study ghi nhận cân nặng và sức cơ có ảnh hưởng đến thoái hóa đĩa đệm, dù mức độ vừa phải.",
+        "Thuốc lá: hút thuốc làm giảm tưới máu và dinh dưỡng cho đĩa đệm vốn đã rất nghèo mạch máu. Trong các cặp song sinh, người hút thuốc nhiều hơn có đĩa đệm thoái hóa hơn, dù hiệu ứng không lớn. Bỏ thuốc có lợi cho cả cột sống lẫn tim mạch, phổi.",
+        "Đái tháo đường và bệnh tim mạch: kiểm soát tốt đường huyết, mỡ máu, huyết áp cũng là giữ cho mạch máu nuôi cột sống khỏe hơn.",
+        "Ít vận động, cơ yếu: thú vị là Twin Spine Study còn thấy những gợi ý rằng vận động thường ngày ở mức hợp lý có thể có lợi cho đĩa đệm. Đĩa đệm “sống” nhờ chuyển động: khi ta vận động, đĩa đệm được nén và giãn, giúp trao đổi chất dinh dưỡng.",
+        "Thói quen mang vác sai tư thế: cúi gập lưng, xoay người khi đang bê vật nặng là tình huống hay khởi phát cơn đau. Người có tiền sử gia đình càng nên chú ý."
+      ]
+    },
+    {
+      "type": "warning",
+      "content": "Đi khám NGAY nếu đau lưng hoặc đau thần kinh tọa kèm theo một trong các dấu hiệu sau: yếu chân, bàn chân rũ, đi lại vấp; tê vùng kín, vùng hậu môn – “vùng yên ngựa”; bí tiểu, tiểu không tự chủ hoặc mất kiểm soát đại tiện; đau dữ dội tăng dần không đỡ khi nghỉ; kèm sốt, sụt cân không rõ lý do, tiền sử ung thư; đau sau chấn thương ngã. Đây là những tình huống không thể tự theo dõi ở nhà hay chờ đợi."
+    },
+    {
+      "type": "heading",
+      "content": "Có tiền sử gia đình thì có cần đi chụp MRI “cho chắc” không?"
+    },
+    {
+      "type": "para",
+      "content": "Câu trả lời là không cần, nếu bạn không có triệu chứng. Như đã nói, rất nhiều người có hình ảnh thoái hóa, lồi đĩa đệm trên phim mà không hề đau. Chụp khi không có triệu chứng dễ dẫn đến lo lắng không cần thiết, thậm chí can thiệp không cần thiết. Tiền sử gia đình là thông tin quý để bác sĩ đánh giá, nhưng quyết định chụp phim dựa trên triệu chứng và thăm khám, không dựa trên việc “nhà có người bị”."
+    },
+    {
+      "type": "para",
+      "content": "Ngược lại, nếu bạn đã có đau lưng hoặc đau lan xuống chân kéo dài, hãy kể cho bác sĩ biết bố mẹ, anh chị em có ai bị thoát vị hay đã mổ cột sống. Thông tin này giúp bác sĩ hiểu bệnh của bạn tốt hơn."
+    },
+    {
+      "type": "heading",
+      "content": "Nếu đã bị thoát vị, điều trị theo bậc thang như thế nào?"
+    },
+    {
+      "type": "para",
+      "content": "Điều đáng mừng là có yếu tố gia đình không làm thay đổi nguyên tắc điều trị. Phần lớn người thoát vị đĩa đệm cải thiện với điều trị bảo tồn, và cách điều trị đi theo bậc thang từ nhẹ đến nặng:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bậc 1 – Bảo tồn: duy trì vận động nhẹ nhàng trong giới hạn chịu đựng, tránh nằm bất động lâu; thuốc giảm đau theo chỉ định của bác sĩ; vật lý trị liệu và chương trình tập luyện có hướng dẫn. Đây là nền tảng cho hầu hết người bệnh.",
+        "Bậc 2 – Can thiệp: khi đau rễ thần kinh nhiều, không đáp ứng đủ với điều trị bảo tồn, bác sĩ có thể cân nhắc các thủ thuật như tiêm ngoài màng cứng hoặc tiêm quanh rễ thần kinh để giảm đau, giúp người bệnh tập luyện được.",
+        "Bậc 3 – Phẫu thuật: đặt ra khi có dấu hiệu chèn ép thần kinh nặng (yếu cơ tiến triển, hội chứng chùm đuôi ngựa), hoặc đau rễ kéo dài ảnh hưởng nhiều đến cuộc sống dù đã điều trị bảo tồn đúng cách. Hiện nay có nhiều kỹ thuật ít xâm lấn như mổ nội soi, vi phẫu; bác sĩ chuyên khoa sẽ tư vấn phương pháp phù hợp với từng người."
+      ]
+    },
+    {
+      "type": "note",
+      "content": "Đừng tự ý dùng thuốc giảm đau kéo dài, thuốc “gia truyền” không rõ nguồn gốc hay thuốc của người nhà bị cùng bệnh. Cùng là thoát vị đĩa đệm nhưng mỗi người một mức độ, một bệnh nền khác nhau, cần được bác sĩ thăm khám và chỉ định riêng."
+    },
+    {
+      "type": "heading",
+      "content": "Người trong gia đình có người bị thoát vị nên làm gì để bảo vệ cột sống?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Giữ cân nặng hợp lý, vòng bụng gọn. Đây là việc đơn giản mà hiệu quả lâu dài.",
+        "Không hút thuốc lá, kể cả thuốc lá điện tử; nếu đang hút, hãy bắt đầu bỏ từ hôm nay.",
+        "Vận động đều đặn: đi bộ nhanh, bơi, đạp xe nhẹ khoảng 30 phút mỗi ngày, phần lớn các ngày trong tuần.",
+        "Tập cơ thân mình (cơ bụng, cơ lưng, cơ mông) 2–3 buổi mỗi tuần: các bài như cầu mông, chim – chó (bird dog), plank nhẹ, tốt nhất có hướng dẫn của chuyên viên phục hồi chức năng lúc đầu.",
+        "Nâng vật nặng đúng cách: đứng sát vật, khuỵu gối, giữ lưng thẳng, dùng sức chân để đứng lên; không vừa cúi vừa xoay người.",
+        "Ngồi làm việc: cứ khoảng 30–45 phút đứng dậy đi lại, vươn vai vài phút; ghế có tựa lưng, màn hình ngang tầm mắt.",
+        "Kiểm soát tốt bệnh nền như đái tháo đường, rối loạn mỡ máu, tăng huyết áp.",
+        "Ngủ đủ, quản lý căng thẳng: căng thẳng kéo dài làm cơn đau nặng nề hơn."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Với con cái và người trẻ trong gia đình"
+    },
+    {
+      "type": "para",
+      "content": "Nhiều bố mẹ từng mổ thoát vị lo lắng cho con. Lời khuyên của tôi là đừng cấm đoán con vận động hay chơi thể thao vì sợ. Ngược lại, hãy khuyến khích con có thói quen vận động từ nhỏ, ngồi học đúng tư thế, không mang cặp quá nặng, và học cách nâng đồ đúng ngay từ tuổi thiếu niên. Nếu con là thanh thiếu niên mà đau lưng kéo dài, đau lan xuống chân hoặc đau làm thức giấc ban đêm, hãy đưa con đi khám chuyên khoa, đừng nghĩ “trẻ thì không sao”."
+    },
+    {
+      "type": "heading",
+      "content": "Kết luận"
+    },
+    {
+      "type": "para",
+      "content": "Thoát vị đĩa đệm có yếu tố di truyền, và người có bố mẹ, anh chị em ruột bị bệnh có nguy cơ cao hơn. Nhưng di truyền chỉ là một phần câu chuyện. Rất nhiều người có “gen xấu” vẫn sống khỏe, không đau, nhờ giữ cân nặng hợp lý, không hút thuốc, vận động đều và biết bảo vệ cột sống trong sinh hoạt hằng ngày. Hãy coi tiền sử gia đình như một lời nhắc nhở sớm để chăm sóc cột sống tốt hơn, chứ không phải một nỗi sợ."
+    },
+    {
+      "type": "para",
+      "content": "Nếu anh chị đang đau lưng, đau cổ hoặc đau lan xuống tay chân kéo dài, hãy đến khám bác sĩ chuyên khoa cột sống để được đánh giá đầy đủ và có kế hoạch điều trị phù hợp. Bài viết mang tính giáo dục sức khỏe, không thay thế cho việc thăm khám trực tiếp."
+    }
+  ],
   "dau-lung-thoat-vi-dia-dem-co-nen-cham-cuu-khong": [
     {
       "type": "para",
