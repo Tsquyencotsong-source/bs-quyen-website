@@ -31,7 +31,7 @@ export default function HomePage() {
                 {DOCTOR.fullTitle}
               </h1>
               <div className="flex flex-wrap items-center mb-6">
-                {[DOCTOR.degree, DOCTOR.specialty, "Phó Chủ nhiệm Khoa C1.1-A"].map((d, i) => (
+                {[DOCTOR.degree, DOCTOR.specialty, DOCTOR.position].map((d, i) => (
                   <span key={i} className="text-[13px] text-white/60 px-3.5 border-r border-white/20 last:border-r-0 first:pl-0 leading-snug">{d}</span>
                 ))}
               </div>
@@ -75,7 +75,7 @@ export default function HomePage() {
                 />
                 <div className="absolute bottom-0 left-0 right-0 bg-navy/85 px-5 py-4">
                   <p className="font-serif-brand text-[14px] font-bold text-white">TS.BS. Nguyễn Ngọc Quyền</p>
-                  <p className="text-[11px] text-white/50 uppercase tracking-wider mt-0.5">Phó Chủ nhiệm Khoa · C1.1-A · BV TWQĐ 108</p>
+                  <p className="text-[11px] text-white/50 uppercase tracking-wider mt-0.5">Phó Chủ nhiệm Khoa Chấn thương Chỉnh hình Cột sống · BV TWQĐ 108</p>
                 </div>
               </div>
             </div>

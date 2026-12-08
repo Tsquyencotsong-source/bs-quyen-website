@@ -111,7 +111,8 @@ export default function AboutPage() {
                 {[
                   { year: "2021", text: "Tiến sĩ Y khoa", sub: "Chấn thương Chỉnh hình & Tạo hình · Viện NCKH Y Dược lâm sàng 108" },
                   { year: "2024", text: "IELTS 6.0", sub: "Đại học Ngoại ngữ – ĐHQG Hà Nội · IDP Vietnam" },
-                  { year: "Hiện tại", text: "Phó Chủ nhiệm Khoa", sub: `${DOCTOR.department} · ${DOCTOR.hospitalShort}` },
+                  { year: "12/2021 – 11/2026", text: "Phó Chủ nhiệm Khoa", sub: `Khoa Khám bệnh đa khoa · ${DOCTOR.hospitalShort}` },
+                  { year: "Từ 12/2026", text: "Phó Chủ nhiệm Khoa", sub: `${DOCTOR.department} · ${DOCTOR.hospitalShort}` },
                 ].map((c) => (
                   <div key={c.year} className="py-3 border-b border-white/[0.08] last:border-b-0">
                     <p className="text-[11px] text-white/35 mb-1">{c.year}</p>
