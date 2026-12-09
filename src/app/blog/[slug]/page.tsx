@@ -30,6 +30,204 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "thoai-hoa-khop-goi-co-nen-dap-xe-khong": [
+    {
+      "type": "para",
+      "content": "“Bác sĩ ơi, gối tôi thoái hóa rồi, đi lại đã đau, giờ con bảo mua xe đạp tập về đạp. Đạp thế có làm mòn sụn thêm không?” Đây là câu hỏi tôi gặp gần như mỗi buổi khám, nhất là ở các cô các bác ngoài 55 tuổi. Nhiều người nghĩ khớp đã “mòn” thì phải giữ gìn, càng ít cử động càng tốt. Thực ra, với phần lớn người bệnh thoái hóa khớp gối, điều ngược lại mới đúng: khớp gối cần được vận động đúng cách để khỏe lên. Và đạp xe là một trong những lựa chọn nhẹ nhàng, an toàn và dễ duy trì nhất. Bài viết này sẽ giúp anh chị hiểu vì sao, và quan trọng hơn là đạp thế nào cho đúng."
+    },
+    {
+      "type": "highlight",
+      "content": "Tóm tắt nhanh: (1) Người thoái hóa khớp gối NÊN vận động, và các hướng dẫn điều trị quốc tế đều xếp tập luyện là phương pháp nền tảng. (2) Đạp xe, nhất là xe đạp tập tại chỗ, giúp giảm đau và cải thiện đi lại theo nhiều nghiên cứu, vì khớp gối được cử động mà không phải chịu va đập như khi chạy nhảy. (3) Chỉnh yên đúng độ cao và đạp lực nhẹ là hai điều quyết định gối dễ chịu hay đau thêm. (4) Gối sưng nóng đỏ, kẹt khớp, đau tăng kéo dài sau tập thì cần dừng và đi khám."
+    },
+    {
+      "type": "heading",
+      "content": "Thoái hóa khớp gối: “mòn” nhưng không phải để “cất đi”"
+    },
+    {
+      "type": "para",
+      "content": "Khớp gối được bọc bởi một lớp sụn trơn láng ở đầu xương đùi, đầu xương chày và mặt sau xương bánh chè. Lớp sụn này giúp khớp trượt êm và chia đều lực khi ta đi, đứng, lên xuống cầu thang. Thoái hóa khớp gối là khi lớp sụn mỏng dần, kém đàn hồi, xương dưới sụn phản ứng, mọc gai, bao khớp có thể viêm và tiết dịch. Người bệnh thấy đau khi đi lại, cứng khớp buổi sáng, khó ngồi xổm, khó lên xuống cầu thang."
+    },
+    {
+      "type": "para",
+      "content": "Có một điều ít người biết: sụn khớp không có mạch máu nuôi trực tiếp. Sụn được nuôi dưỡng nhờ dịch khớp thấm vào khi khớp cử động, giống như miếng bọt biển ép vào rồi nhả ra. Khi ta bất động lâu, khớp cứng hơn, cơ đùi teo đi, gối mất chỗ dựa và càng dễ đau. Vì thế, “giữ gìn” khớp gối không có nghĩa là để yên, mà là cho khớp vận động với mức tải vừa phải, đều đặn."
+    },
+    {
+      "type": "heading",
+      "content": "Khoa học nói gì về tập luyện cho người thoái hóa khớp gối?"
+    },
+    {
+      "type": "para",
+      "content": "Tập luyện không chỉ là lời khuyên chung chung, mà là phương pháp điều trị được chứng minh qua nhiều nghiên cứu:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Một tổng quan Cochrane gộp 44 thử nghiệm cho thấy tập luyện trên cạn giúp giảm đau và cải thiện chức năng vận động ở mức độ vừa phải ngay sau đợt tập, và lợi ích còn duy trì được 2–6 tháng sau khi ngừng chương trình tập có hướng dẫn.",
+        "Hướng dẫn của Hội Nghiên cứu Thoái hóa khớp Quốc tế (OARSI, 2019) xếp chương trình tập luyện có cấu trúc, kèm giáo dục người bệnh và kiểm soát cân nặng, là điều trị cốt lõi cho thoái hóa khớp gối.",
+        "Hướng dẫn của Hội Thấp khớp học Hoa Kỳ và Quỹ Viêm khớp (ACR/AF, 2019) khuyến cáo mạnh tập luyện và giảm cân ở người thừa cân bị thoái hóa khớp gối."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Nói cách khác, trước khi nghĩ tới thuốc, tiêm hay mổ, vận động đúng cách là viên gạch đầu tiên của mọi phác đồ."
+    },
+    {
+      "type": "heading",
+      "content": "Vì sao đạp xe hợp với khớp gối thoái hóa?"
+    },
+    {
+      "type": "para",
+      "content": "Đạp xe có mấy điểm rất “hợp ý” khớp gối đang đau:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ít va đập: khi đạp, cơ thể ngồi trên yên, phần lớn trọng lượng dồn lên yên chứ không dồn hết xuống gối như khi chạy, nhảy hay leo cầu thang.",
+        "Cử động khớp nhịp nhàng: gối gập vào duỗi ra liên tục, đều đặn, giúp “bơm” dịch khớp nuôi sụn và giảm cứng khớp.",
+        "Làm khỏe cơ đùi: cơ tứ đầu đùi (mặt trước đùi) là “giảm xóc” tự nhiên của khớp gối. Cơ khỏe thì gối vững và đỡ đau hơn.",
+        "Dễ điều chỉnh: có thể tăng giảm lực đạp, thời gian, tốc độ theo tình trạng gối mỗi ngày.",
+        "Tốt cho tim mạch và cân nặng: rất có ích vì thừa cân là yếu tố làm gối đau nặng thêm."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Các nghiên cứu về đạp xe cho người thoái hóa khớp gối"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Một tổng quan hệ thống và phân tích gộp năm 2021 (11 nghiên cứu, 724 người) trên tạp chí Clinical Rehabilitation cho thấy đạp xe tại chỗ giúp giảm đau và cải thiện khả năng vận động so với không tập. Một số chỉ số khác như cứng khớp, sinh hoạt hằng ngày có cải thiện nhưng mức độ chưa thật lớn.",
+        "Một phân tích gộp mạng lưới năm 2023 so sánh 5 kiểu tập (tập dưới nước, đạp xe tại chỗ, tập sức cơ, các bài tập truyền thống và yoga) trên 39 nghiên cứu: cả 5 kiểu đều giúp cải thiện thoái hóa khớp gối; đạp xe tại chỗ thuộc nhóm hiệu quả nhất về giảm đau theo thang WOMAC và cải thiện quãng đường đi bộ 6 phút.",
+        "Một thử nghiệm ở người cao tuổi (trung bình khoảng 71 tuổi) đạp xe tại chỗ 25 phút, 3 buổi mỗi tuần trong 10 tuần: cả nhóm đạp nhẹ và nhóm đạp mạnh đều đỡ đau, đi bộ tốt hơn, đứng lên ngồi xuống nhanh hơn. Điều đáng chú ý là đạp nhẹ hiệu quả không kém đạp mạnh, và nhật ký hằng ngày cho thấy đạp xe không làm đau tăng lên.",
+        "Một thử nghiệm khác với chương trình đạp xe tại chỗ theo nhóm trong 12 tuần ở người thoái hóa khớp gối nhẹ đến vừa ghi nhận người bệnh đi nhanh hơn và ít đau hơn khi đi bộ so với nhóm không tập."
+      ]
+    },
+    {
+      "type": "note",
+      "content": "Đạp xe không làm sụn “mọc lại” và không chữa khỏi thoái hóa. Lợi ích chính là giảm đau, giữ khớp linh hoạt, làm khỏe cơ và giúp anh chị đi lại, sinh hoạt tốt hơn. Đó đã là mục tiêu rất quan trọng của điều trị thoái hóa khớp."
+    },
+    {
+      "type": "heading",
+      "content": "Xe đạp tập tại chỗ hay xe đạp ngoài đường?"
+    },
+    {
+      "type": "para",
+      "content": "Với người mới bắt đầu, người lớn tuổi hoặc gối đang đau nhiều, tôi thường khuyên bắt đầu bằng xe đạp tập tại chỗ. Lý do: không phải lo ngã, không phải dừng đỗ đột ngột, không phải đạp lên dốc, chỉnh được lực đạp nhẹ, và tập được cả khi trời mưa hay nắng gắt."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Xe đạp tập kiểu ngồi thẳng: giống xe đạp thường, phù hợp với đa số người.",
+        "Xe đạp tập kiểu ngả lưng (có tựa lưng): ngồi thấp, chân đạp ra phía trước, rất hợp với người lớn tuổi, người hay đau lưng hoặc giữ thăng bằng kém.",
+        "Xe đạp ngoài đường: tốt khi gối đã ổn định, đường bằng phẳng, ít xe cộ. Tránh đạp lên dốc cao, tránh đứng lên đạp mạnh, chọn xe có nhiều số để luôn đạp được nhẹ chân.",
+        "Người có vấn đề thăng bằng, chóng mặt, loãng xương nặng nên ưu tiên xe tập tại chỗ để tránh ngã."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Đạp đúng cách: những chi tiết quyết định gối dễ chịu hay đau thêm"
+    },
+    {
+      "type": "para",
+      "content": "Rất nhiều người bảo tôi “đạp xe xong gối còn đau hơn”. Khi hỏi kỹ, phần lớn là do chỉnh yên sai hoặc đạp quá nặng. Anh chị lưu ý mấy điểm sau:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Độ cao yên là quan trọng nhất. Khi bàn đạp ở vị trí thấp nhất, gối gần như duỗi thẳng nhưng vẫn hơi chùng một chút, không duỗi căng hết cỡ. Yên quá thấp làm gối gập sâu, đè nhiều lên khớp xương bánh chè và gây đau mặt trước gối. Yên quá cao làm hông lắc qua lại và gối duỗi căng quá mức.",
+        "Lực đạp nhẹ, vòng quay đều. Hãy để bàn đạp quay tròn trơn tru, nhẹ chân. Đạp nặng như leo dốc là kiểu dễ làm gối đau nhất.",
+        "Gối thẳng hướng mũi chân. Khi đạp, đầu gối đi thẳng lên xuống theo hướng bàn chân, không bẻ vào trong hay xoè ra ngoài.",
+        "Đặt phần trước bàn chân (khoảng chỗ ngón chân cái nối với bàn chân) lên bàn đạp, không đạp bằng gót.",
+        "Khởi động 3–5 phút với lực nhẹ nhất trước khi tăng dần, và thả lỏng vài phút ở cuối buổi."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Lộ trình gợi ý cho người mới bắt đầu"
+    },
+    {
+      "type": "para",
+      "content": "Không có công thức chung cho tất cả mọi người, nhưng anh chị có thể tham khảo lộ trình tăng dần sau và điều chỉnh theo cảm giác của gối:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tuần 1–2: đạp 10 phút mỗi lần, lực nhẹ nhất, 3 lần mỗi tuần. Mục tiêu là làm quen, không phải mệt.",
+        "Tuần 3–4: tăng lên 15–20 phút mỗi lần nếu gối ổn, vẫn giữ lực nhẹ.",
+        "Từ tuần thứ 5: hướng tới 20–30 phút mỗi lần, 3–5 lần mỗi tuần. Có thể tăng lực đạp một chút nếu gối không đau thêm.",
+        "Mức gắng sức vừa phải: thở nhanh hơn, ấm người, vẫn nói chuyện được thành câu. Không cần đạp đến hụt hơi.",
+        "Kết hợp thêm các bài tập làm khỏe cơ đùi, cơ mông 2–3 buổi mỗi tuần theo hướng dẫn của bác sĩ hoặc kỹ thuật viên phục hồi chức năng."
+      ]
+    },
+    {
+      "type": "highlight",
+      "content": "Quy tắc đau dễ nhớ: trong khi tập, gối hơi ê ẩm nhẹ là chấp nhận được. Nếu đau tăng rõ, hoặc cơn đau kéo dài hơn khoảng một ngày sau buổi tập, hoặc gối sưng lên, thì buổi sau hãy giảm thời gian, giảm lực đạp. Nếu vẫn không đỡ thì đi khám."
+    },
+    {
+      "type": "heading",
+      "content": "Khi nào chưa nên đạp xe hoặc cần tạm dừng?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Gối đang sưng to, nóng, đỏ, đau nhiều cả khi nghỉ (đợt viêm cấp).",
+        "Gối bị kẹt, khóa, không duỗi thẳng được, hoặc hay bị khuỵu đột ngột.",
+        "Vừa bị chấn thương gối, vừa tiêm thuốc vào khớp, hoặc vừa phẫu thuật mà chưa được bác sĩ cho phép tập.",
+        "Có bệnh tim mạch, tăng huyết áp chưa kiểm soát, đau ngực, khó thở khi gắng sức: cần được bác sĩ đánh giá trước khi tập.",
+        "Gối không gập được đủ để quay hết vòng bàn đạp: có thể chỉnh yên cao hơn hoặc dùng xe có tay quay ngắn, nhưng nên hỏi kỹ thuật viên phục hồi chức năng."
+      ]
+    },
+    {
+      "type": "warning",
+      "content": "Đi khám ngay nếu gối sưng nóng đỏ kèm sốt; gối sưng to đột ngột sau chấn thương; không thể đứng hoặc đi trên chân đó; bắp chân sưng đau một bên (cần loại trừ huyết khối tĩnh mạch); gối đau dữ dội về đêm, đau liên tục không đỡ khi nghỉ; hoặc sụt cân không rõ lý do kèm đau khớp. Đây không phải dấu hiệu của thoái hóa thông thường và cần được bác sĩ đánh giá sớm."
+    },
+    {
+      "type": "heading",
+      "content": "Đạp xe nằm ở đâu trong bậc thang điều trị thoái hóa khớp gối?"
+    },
+    {
+      "type": "para",
+      "content": "Điều trị thoái hóa khớp gối luôn đi theo từng bậc, từ nhẹ đến nặng, và tập luyện có mặt ở mọi bậc:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bậc nền tảng: hiểu về bệnh, tập luyện đều đặn (đạp xe, đi bộ, tập dưới nước, bài tập sức cơ, thái cực quyền), giảm cân nếu thừa cân, dùng gậy khi cần.",
+        "Bậc thuốc và hỗ trợ: thuốc bôi giảm viêm, thuốc giảm đau, thuốc uống theo chỉ định của bác sĩ; nẹp gối, vật lý trị liệu.",
+        "Bậc can thiệp: tiêm thuốc vào khớp ở một số trường hợp, theo đánh giá của bác sĩ chuyên khoa.",
+        "Bậc phẫu thuật: khi đã điều trị bảo tồn đầy đủ mà gối vẫn đau nhiều, biến dạng, ảnh hưởng nặng sinh hoạt, bác sĩ sẽ cân nhắc phẫu thuật như thay khớp gối. Ngay cả sau thay khớp, đạp xe tại chỗ vẫn thường là một phần của chương trình phục hồi chức năng."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Tôi không kê liều thuốc cụ thể trong bài này, vì mỗi người có bệnh nền, chức năng gan thận và dạ dày khác nhau. Thuốc nào, dùng bao lâu, cần được bác sĩ khám trực tiếp và quyết định."
+    },
+    {
+      "type": "heading",
+      "content": "Những hiểu lầm thường gặp"
+    },
+    {
+      "type": "list",
+      "items": [
+        "“Đạp xe làm mòn sụn nhanh hơn”: chưa có bằng chứng cho thấy đạp xe đúng cách làm thoái hóa nặng thêm. Một phân tích gộp dữ liệu từ 6 nhóm nghiên cứu cộng đồng trên khoảng 5.000 người còn cho thấy mức độ hoạt động thể lực giải trí, bao gồm đi bộ và đạp xe, không liên quan đến việc mắc thoái hóa khớp gối về sau.",
+        "“Đau thì phải nghỉ hẳn”: nghỉ hẳn làm cơ teo, khớp cứng, gối càng yếu. Nên điều chỉnh mức tập, không nên bỏ hẳn.",
+        "“Đạp càng nặng càng tốt”: với khớp gối, đạp nhẹ và đều thường an toàn và hiệu quả không kém.",
+        "“Đạp xe thay được mọi bài tập”: đạp xe rất tốt, nhưng nên kết hợp thêm bài tập sức cơ và thăng bằng để gối vững và phòng ngã."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Lời kết"
+    },
+    {
+      "type": "para",
+      "content": "Thoái hóa khớp gối là bệnh mạn tính, nhưng không có nghĩa là anh chị phải sống chung với cái gối đau và ngồi yên một chỗ. Một chiếc xe đạp tập, chỉnh yên đúng, đạp nhẹ nhàng 20–30 phút vài lần mỗi tuần, có thể giúp gối bớt đau, đi lại vững hơn và tinh thần cũng thoải mái hơn. Hãy bắt đầu từ từ, lắng nghe khớp gối của mình, và đừng ngại hỏi bác sĩ khi có điều chưa rõ."
+    },
+    {
+      "type": "note",
+      "content": "Bài viết mang tính giáo dục sức khỏe, không thay thế cho việc thăm khám. Nếu anh chị đau gối kéo dài, đau tăng dần hoặc có các dấu hiệu bất thường, hãy đến khám bác sĩ chuyên khoa cơ xương khớp hoặc chấn thương chỉnh hình để được chẩn đoán và hướng dẫn tập luyện phù hợp với tình trạng của mình."
+    }
+  ],
   "thoat-vi-dia-dem-co-di-truyen-khong": [
     {
       "type": "para",
