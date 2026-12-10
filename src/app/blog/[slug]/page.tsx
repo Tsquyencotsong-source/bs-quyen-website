@@ -30,6 +30,193 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "dau-co-thoai-hoa-cot-song-co-co-nen-deo-nep-co-khong": [
+    {
+      "type": "para",
+      "content": "“Bác sĩ ơi, chụp phim bảo cổ tôi thoái hóa, mỏi vai gáy suốt. Tôi thấy ngoài hiệu thuốc bán vòng cổ, có nên mua về đeo cả ngày cho cổ được nghỉ không?” Đây là câu hỏi tôi gặp rất thường xuyên ở phòng khám, từ các anh chị làm văn phòng cúi màn hình cả ngày đến các cô các bác ngoài sáu mươi. Cũng có người bị va chạm xe máy nhẹ, cổ đau mỏi, được người nhà khuyên “đeo nẹp cổ vào cho chắc”. Nẹp cổ trông thì có vẻ an toàn, nhưng đeo không đúng lúc, đeo quá lâu lại có thể làm cổ cứng hơn và hồi phục chậm hơn. Trong bài này, tôi sẽ giải thích rõ: nẹp cổ giúp được gì, không giúp được gì, ai thực sự cần đeo và vì sao với phần lớn người đau cổ, vận động đúng cách mới là “thuốc” tốt nhất."
+    },
+    {
+      "type": "highlight",
+      "content": "Tóm tắt nhanh: (1) Với đau cổ thông thường, đau mỏi vai gáy do thoái hóa và đau cổ sau va chạm nhẹ, các hướng dẫn quốc tế KHÔNG khuyên đeo nẹp cổ, mà khuyên duy trì vận động và tập luyện sớm. (2) Nhiều thử nghiệm cho thấy tập vận động sớm giúp giảm đau và trở lại sinh hoạt tốt hơn, hoặc ít nhất là tương đương, so với đeo nẹp cổ. (3) Nẹp cổ chỉ thực sự cần trong một số tình huống: nghi gãy, trật cột sống cổ sau chấn thương, sau một số ca phẫu thuật, hoặc đeo ngắn ngày theo chỉ định khi đau rễ thần kinh cổ cấp. (4) Đeo kéo dài có thể làm cổ cứng, cơ cổ yếu đi và tạo thói quen phụ thuộc. Nếu yếu tay, tê cả hai tay, đi loạng choạng hay đau sau chấn thương, hãy đi khám ngay."
+    },
+    {
+      "type": "heading",
+      "content": "Nẹp cổ là gì? Có những loại nào?"
+    },
+    {
+      "type": "para",
+      "content": "Nẹp cổ (người dân hay gọi là vòng cổ, đai cổ, cổ áo chỉnh hình) là dụng cụ quấn quanh cổ để hạn chế cử động của cột sống cổ. Trên thực tế có ba nhóm chính, và mỗi nhóm có mục đích rất khác nhau:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Nẹp cổ mềm: làm bằng xốp, bọc vải, giữ cổ rất ít. Tác dụng chủ yếu là “nhắc” người đeo hạn chế cử động mạnh và tạo cảm giác ấm, đỡ đỡ. Đây là loại bán nhiều nhất ở hiệu thuốc.",
+        "Nẹp cổ bán cứng: bằng nhựa hoặc xốp dày hơn, giữ cổ chắc hơn. Loại này đôi khi được bác sĩ chỉ định ngắn ngày, ví dụ trong giai đoạn đau rễ thần kinh cổ cấp.",
+        "Nẹp cổ cứng (có đỡ cằm và chẩm): giữ cổ chắc nhất, dùng trong cấp cứu chấn thương nghi tổn thương cột sống cổ, hoặc sau một số ca phẫu thuật theo chỉ định của phẫu thuật viên."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Điểm quan trọng cần nhớ: nẹp cổ chỉ giữ cổ bất động, nó không “nắn” được đốt sống, không làm đĩa đệm thoát vị co lại, không chữa được thoái hóa. Nó là một công cụ hỗ trợ trong những tình huống nhất định, không phải một phương pháp điều trị cho mọi kiểu đau cổ."
+    },
+    {
+      "type": "heading",
+      "content": "Vì sao nhiều người đau cổ lại tìm đến nẹp cổ?"
+    },
+    {
+      "type": "para",
+      "content": "Suy nghĩ rất tự nhiên là: cổ đau thì phải “cho nghỉ”, giống như bó bột khi gãy tay. Khi đeo nẹp, nhiều người thấy dễ chịu trong vài giờ đầu vì cổ được đỡ, cơ bớt phải gồng. Cảm giác dễ chịu đó khiến họ đeo tiếp, đeo cả khi ngủ, đeo nhiều tuần liền. Nhưng đau cổ thông thường khác với gãy xương. Phần lớn đau cổ đến từ cơ, dây chằng, khớp nhỏ ở cột sống bị căng, bị quá tải, hoặc liên quan tới thoái hóa. Những cấu trúc này hồi phục tốt hơn khi được vận động nhẹ nhàng, có kiểm soát, chứ không phải khi bị “khóa” lại."
+    },
+    {
+      "type": "heading",
+      "content": "Nghiên cứu nói gì về đau cổ thông thường và đau cổ sau va chạm?"
+    },
+    {
+      "type": "para",
+      "content": "Câu hỏi “đeo nẹp hay vận động sớm” đã được nghiên cứu khá kỹ, đặc biệt ở nhóm đau cổ sau tai nạn giao thông kiểu “cổ bị giật” (y học gọi là chấn thương kiểu roi quất, whiplash). Kết quả khá thống nhất:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Một thử nghiệm ngẫu nhiên tại Đức trên 200 người bị chấn thương cổ kiểu roi quất cấp tính so sánh đeo nẹp cổ mềm với tập vận động sớm cùng chuyên viên vật lý trị liệu. Sau 6 tuần, nhóm tập vận động đau ít hơn và hạn chế sinh hoạt ít hơn so với nhóm đeo nẹp (Schnabel và cộng sự, 2004).",
+        "Một thử nghiệm tại Thụy Điển so sánh can thiệp vận động chủ động sớm với cách làm truyền thống (nghỉ ngơi, đeo nẹp cổ mềm, tự tập dần). Nhóm vận động chủ động giảm đau tốt hơn, nghỉ ốm ít hơn, và sau 3 năm vẫn giữ được tầm vận động cổ tương đương người không bị chấn thương (Rosenfeld và cộng sự, 2003). Phân tích chi phí sau đó cho thấy cách vận động chủ động vừa hiệu quả hơn vừa tốn kém ít hơn (Rosenfeld và cộng sự, 2006).",
+        "Một thử nghiệm lớn tại Đan Mạch trên 458 người so sánh ba cách: cố định cổ bằng nẹp cứng rồi mới tập, khuyên “sinh hoạt như bình thường”, và chương trình vận động chủ động. Sau 1 năm, ba nhóm không khác nhau về đau, hạn chế chức năng và khả năng đi làm (Kongsted và cộng sự, 2007). Nói cách khác, đeo nẹp không đem lại lợi ích thêm.",
+        "Hướng dẫn thực hành lâm sàng của nhóm OPTIMa (Canada, 2016) về đau cổ và các rối loạn liên quan khuyến cáo rõ: với đau cổ mới xuất hiện (dưới 3 tháng), kể cả trường hợp có dấu hiệu thần kinh, không nên dùng nẹp cổ vì bằng chứng cho thấy không hiệu quả; thay vào đó nên giáo dục, trấn an người bệnh và khuyến khích duy trì vận động, tập tầm vận động cổ (Côté và cộng sự, 2016)."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Từ các bằng chứng này, thông điệp cho phần lớn người đau cổ, đau mỏi vai gáy do thoái hóa hay đau sau va chạm nhẹ (đã được bác sĩ loại trừ gãy xương, tổn thương thần kinh) là: hãy giữ cổ vận động trong mức chịu được, đừng tự “khóa” cổ lại bằng nẹp nhiều tuần liền."
+    },
+    {
+      "type": "heading",
+      "content": "Ngoại lệ đáng chú ý: đau rễ thần kinh cổ cấp tính"
+    },
+    {
+      "type": "para",
+      "content": "Có một tình huống mà nẹp cổ đeo ngắn ngày lại có ích, đó là đau rễ thần kinh cổ mới khởi phát: đau từ cổ lan xuống vai, cánh tay, có thể kèm tê ngón tay, thường do thoát vị đĩa đệm cổ hoặc gai xương chèn vào rễ thần kinh. Một thử nghiệm ngẫu nhiên tại Hà Lan đăng trên tạp chí BMJ năm 2009 trên 205 người bị đau rễ thần kinh cổ dưới 1 tháng đã so sánh ba cách: đeo nẹp cổ bán cứng kết hợp nghỉ ngơi trong 3 đến 6 tuần, tập vật lý trị liệu kèm bài tập tại nhà trong 6 tuần, và chỉ theo dõi, sinh hoạt bình thường. Kết quả: cả nhóm đeo nẹp lẫn nhóm tập vật lý trị liệu đều giảm đau cổ và đau tay nhiều hơn nhóm chỉ theo dõi trong giai đoạn sớm (Kuijper và cộng sự, 2009)."
+    },
+    {
+      "type": "para",
+      "content": "Điều này cho thấy hai điều. Một là, ở giai đoạn đau rễ cấp, nẹp cổ dùng ngắn hạn, đúng loại, theo chỉ định của bác sĩ có thể là một lựa chọn hợp lý. Hai là, tập vật lý trị liệu cho hiệu quả giảm đau tương đương, nên nẹp cổ không phải là lựa chọn bắt buộc. Quan trọng nhất: đau lan xuống tay cần được bác sĩ chuyên khoa khám để xác định đúng nguyên nhân và theo dõi sức cơ, cảm giác, chứ không nên tự mua nẹp về đeo rồi chờ đợi."
+    },
+    {
+      "type": "heading",
+      "content": "Đeo nẹp cổ quá lâu có hại gì?"
+    },
+    {
+      "type": "para",
+      "content": "Nẹp cổ không phải là vô hại khi dùng sai cách. Ở phòng khám, tôi gặp không ít người đeo nẹp liên tục cả tháng, cả khi ngủ, rồi than cổ càng ngày càng cứng, tháo ra là thấy “chông chênh”. Những vấn đề thường gặp gồm:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Cứng cổ, giảm tầm vận động: khớp và mô mềm không được cử động sẽ co rút dần, càng để lâu càng khó lấy lại.",
+        "Cơ cổ yếu đi: cơ không phải làm việc trong thời gian dài sẽ yếu dần, khiến cổ kém vững và dễ mỏi hơn khi bỏ nẹp.",
+        "Tâm lý phụ thuộc và sợ vận động: người bệnh nghĩ cổ mình “yếu”, không dám quay, không dám cúi, từ đó vận động ít đi, đau kéo dài hơn.",
+        "Kích ứng da, hầm bí, đau vùng cằm và gáy do tì đè, nhất là với nẹp cứng đeo không vừa.",
+        "Che lấp dấu hiệu bệnh: cảm giác đỡ đau tạm thời có thể khiến người bệnh chậm đi khám khi có nguyên nhân nghiêm trọng cần xử trí."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Khi nào nẹp cổ thực sự cần thiết?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Sau tai nạn, ngã cao, va đập mạnh vùng đầu cổ mà nghi tổn thương cột sống cổ: cần cố định cổ và đưa đi cấp cứu ngay. Việc cố định này do nhân viên y tế thực hiện, kèm chụp phim để kiểm tra.",
+        "Đã xác định gãy hoặc tổn thương dây chằng cột sống cổ mà bác sĩ quyết định điều trị bảo tồn bằng nẹp: phải đeo đúng loại, đúng thời gian theo chỉ định, tái khám đều.",
+        "Sau một số ca phẫu thuật cột sống cổ: có trường hợp phẫu thuật viên cho đeo nẹp một thời gian, có trường hợp không cần. Hãy làm đúng theo hướng dẫn của bác sĩ đã mổ cho mình, không tự kéo dài hay tự bỏ sớm.",
+        "Đau rễ thần kinh cổ cấp: có thể đeo nẹp ngắn ngày theo chỉ định, như đã nói ở trên, song song với các biện pháp khác."
+      ]
+    },
+    {
+      "type": "warning",
+      "content": "Đi khám ngay, không tự đeo nẹp rồi chờ đợi, nếu bạn có một trong các dấu hiệu sau: đau cổ sau tai nạn, ngã, va đập mạnh; yếu tay, cầm nắm đồ vật hay rơi, cài cúc áo khó khăn; tê bì cả hai tay hoặc tê lan cả chân; đi lại loạng choạng, mất thăng bằng; rối loạn tiểu tiện, đại tiện; đau cổ kèm sốt, sụt cân không rõ lý do, tiền sử ung thư; đau dữ dội về đêm, nằm nghỉ cũng không đỡ; đau đầu dữ dội đột ngột, chóng mặt kèm nói khó, nhìn mờ. Đây có thể là dấu hiệu chèn ép tủy cổ, tổn thương cột sống hoặc bệnh lý khác cần được xử trí sớm."
+    },
+    {
+      "type": "heading",
+      "content": "Nếu được bác sĩ chỉ định đeo nẹp, đeo thế nào cho đúng?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Chọn đúng loại và đúng cỡ theo hướng dẫn: nẹp quá cao làm ngửa cổ, quá thấp không đỡ được; khe hở giữa nẹp và cổ vừa đủ để thở và nuốt thoải mái.",
+        "Đeo đúng thời gian được dặn: hỏi rõ bác sĩ đeo mấy giờ một ngày, có đeo khi ngủ không, đeo trong bao nhiêu ngày.",
+        "Giữ da sạch, khô: lau vùng da dưới nẹp mỗi ngày, lót vải mềm nếu thấy cọ xát, kiểm tra vùng cằm, gáy có đỏ, trầy không.",
+        "Không tự kéo dài: hết thời gian chỉ định, hãy tái khám để bác sĩ đánh giá và hướng dẫn tháo nẹp, tập lại dần.",
+        "Kết hợp tập theo hướng dẫn: khi được phép, bắt đầu các bài tập nhẹ để cơ cổ không bị yếu đi."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Điều trị đau cổ theo bậc thang: nẹp cổ ở đâu trong bức tranh chung?"
+    },
+    {
+      "type": "para",
+      "content": "Với phần lớn người đau cổ do thoái hóa, căng cơ, sai tư thế, điều trị đi theo bậc thang, bắt đầu từ những biện pháp đơn giản, an toàn nhất:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bậc 1 – Tự chăm sóc và vận động: hiểu đúng về bệnh, yên tâm rằng phần lớn đau cổ cải thiện theo thời gian; duy trì sinh hoạt; điều chỉnh tư thế làm việc, độ cao màn hình, gối ngủ; chườm ấm khi mỏi cơ; tập các bài tập cổ nhẹ nhàng mỗi ngày.",
+        "Bậc 2 – Thuốc giảm đau và vật lý trị liệu: dùng thuốc giảm đau, giãn cơ ngắn ngày theo đơn của bác sĩ; tập phục hồi chức năng với chuyên viên vật lý trị liệu: bài tập tầm vận động, tăng sức cơ sâu vùng cổ, cơ vai, trị liệu bằng tay khi phù hợp.",
+        "Bậc 3 – Can thiệp: khi đau rễ thần kinh kéo dài không đáp ứng điều trị bảo tồn, bác sĩ có thể cân nhắc tiêm giảm đau tại chỗ dưới hướng dẫn hình ảnh ở một số trường hợp chọn lọc.",
+        "Bậc 4 – Phẫu thuật: dành cho trường hợp chèn ép tủy cổ, yếu liệt tiến triển, hoặc đau rễ nặng kéo dài đã điều trị bảo tồn đầy đủ mà không đỡ. Quyết định mổ cần bác sĩ chuyên khoa cột sống đánh giá kỹ trên lâm sàng và phim cộng hưởng từ."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Như vậy, nẹp cổ không phải là một “bậc” riêng, mà chỉ là công cụ hỗ trợ ngắn hạn trong vài tình huống cụ thể. Trụ cột của điều trị đau cổ thông thường vẫn là vận động và tập luyện đúng cách."
+    },
+    {
+      "type": "heading",
+      "content": "Bài tập cổ đơn giản tại nhà"
+    },
+    {
+      "type": "para",
+      "content": "Các bài tập dưới đây phù hợp với đau cổ, mỏi vai gáy thông thường, khi đã loại trừ các dấu hiệu nguy hiểm ở trên. Tập chậm, nhẹ nhàng, trong tầm không làm đau tăng rõ rệt. Mỗi động tác làm khoảng 5 đến 10 lần, ngày 2 đến 3 buổi."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Thu cằm (rụt cằm): ngồi thẳng, mắt nhìn phía trước, từ từ kéo cằm lùi ra sau như tạo “cằm đôi”, giữ 5 giây rồi thả. Bài này giúp kích hoạt cơ sâu vùng cổ và chỉnh tư thế đầu đưa ra trước.",
+        "Xoay cổ: từ từ quay đầu sang phải đến mức thoải mái, giữ 3 đến 5 giây, về giữa, rồi sang trái.",
+        "Nghiêng cổ: nghiêng tai về phía vai cùng bên (không nhún vai lên), giữ 3 đến 5 giây, đổi bên.",
+        "Cúi và ngửa nhẹ: cúi cằm về phía ngực, rồi ngẩng nhẹ nhìn lên, cử động chậm, không ngửa quá mức nếu thấy chóng mặt hay tê tay.",
+        "Nhún và xoay vai: nhún hai vai lên cao, rồi xoay vai ra sau thành vòng tròn, giúp thả lỏng cơ thang vùng vai gáy.",
+        "Ép bả vai: ngồi thẳng, kéo hai xương bả vai lại gần nhau và xuống dưới, giữ 5 giây, giúp chống tư thế gù vai khi ngồi máy tính lâu."
+      ]
+    },
+    {
+      "type": "note",
+      "content": "Lưu ý khi tập: hơi mỏi, căng nhẹ là bình thường. Nếu bài tập làm đau lan xuống tay, tê tay tăng lên, chóng mặt hoặc đau tăng kéo dài sau tập, hãy dừng lại và đi khám. Người đã mổ cột sống cổ, người có hẹp ống sống cổ, chèn ép tủy cổ cần tập theo chương trình riêng do bác sĩ và chuyên viên phục hồi chức năng hướng dẫn."
+    },
+    {
+      "type": "heading",
+      "content": "Phòng ngừa đau cổ tái phát trong sinh hoạt hằng ngày"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Đặt màn hình máy tính ngang tầm mắt, giữ điện thoại cao hơn thay vì cúi gập cổ xuống.",
+        "Cứ khoảng 30 đến 45 phút làm việc, đứng dậy đi lại, làm vài động tác cổ vai.",
+        "Chọn gối có độ cao vừa phải, giữ cổ thẳng hàng với thân khi nằm ngửa hoặc nằm nghiêng.",
+        "Tránh mang vác nặng một bên vai trong thời gian dài.",
+        "Duy trì vận động toàn thân đều đặn: đi bộ, bơi, các môn nhẹ nhàng giúp cải thiện sức cơ và tư thế.",
+        "Ngủ đủ giấc, giảm căng thẳng: căng thẳng kéo dài làm cơ vai gáy co cứng, đau dễ dai dẳng hơn."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Kết luận"
+    },
+    {
+      "type": "para",
+      "content": "Nẹp cổ không phải là phương thuốc cho mọi cơn đau cổ. Với phần lớn người đau cổ, mỏi vai gáy do thoái hóa hay căng cơ, và cả đau cổ sau va chạm nhẹ, giữ cổ vận động và tập luyện đúng cách giúp hồi phục tốt hơn, hoặc ít nhất là tương đương, so với đeo nẹp. Nẹp cổ chỉ thật sự có chỗ đứng khi nghi tổn thương cột sống cổ sau chấn thương, sau một số ca phẫu thuật, hoặc đeo ngắn ngày theo chỉ định khi đau rễ thần kinh cổ cấp. Đừng tự mua nẹp về đeo hàng tuần liền, và đừng để cảm giác dễ chịu tạm thời che lấp những dấu hiệu cần đi khám. Nếu cổ đau kéo dài, đau lan xuống tay, tê yếu tay chân hay đau sau chấn thương, hãy đến khám bác sĩ chuyên khoa cột sống để được chẩn đoán đúng và có kế hoạch điều trị phù hợp với chính mình."
+    }
+  ],
   "thoai-hoa-khop-goi-co-nen-dap-xe-khong": [
     {
       "type": "para",
