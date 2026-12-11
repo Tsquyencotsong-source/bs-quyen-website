@@ -30,6 +30,187 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "dau-lung-nen-uong-paracetamol-hay-thuoc-khang-viem": [
+    {
+      "type": "para",
+      "content": "“Bác sĩ ơi, đau lưng thì tôi nên uống paracetamol cho lành, hay uống thuốc kháng viêm cho nhanh khỏi? Mà thuốc kháng viêm nghe nói hại dạ dày, hại thận, tôi sợ lắm.” Đây là câu hỏi tôi gặp gần như mỗi buổi khám. Người thì cứ đau là uống paracetamol, uống mãi không đỡ. Người thì tự mua thuốc kháng viêm ngoài hiệu thuốc uống liền mấy tháng, đến khi đau dạ dày, đi ngoài phân đen mới hốt hoảng. Trong bài này, tôi muốn cùng bạn nhìn lại xem các nghiên cứu lớn đã cho thấy gì về hai nhóm thuốc giảm đau quen thuộc nhất, để bạn dùng thuốc đúng chỗ, đúng lúc và an toàn."
+    },
+    {
+      "type": "highlight",
+      "content": "Tóm tắt nhanh: (1) Với đau thắt lưng cấp, một thử nghiệm lớn trên hơn 1.600 người bệnh cho thấy uống paracetamol đều đặn không giúp khỏi nhanh hơn so với uống viên giả dược; nhiều hướng dẫn quốc tế hiện không còn khuyên dùng paracetamol đơn độc cho đau lưng. (2) Thuốc kháng viêm không steroid (NSAID) giảm đau lưng tốt hơn giả dược, nhưng mức giảm chỉ ở mức nhỏ, và đi kèm nguy cơ dạ dày, tim mạch, thận, nhất là khi dùng kéo dài. (3) Với phần lớn người đau lưng, nền tảng điều trị vẫn là giữ vận động, chườm ấm, tập luyện; thuốc chỉ là “cái nạng” tạm thời trong vài ngày đến vài tuần. (4) Đừng tự uống thuốc kháng viêm kéo dài, đừng phối hai loại kháng viêm cùng lúc, và hãy đi khám nếu đau không đỡ sau vài tuần hoặc có dấu hiệu cảnh báo."
+    },
+    {
+      "type": "heading",
+      "content": "Hai nhóm thuốc này khác nhau thế nào?"
+    },
+    {
+      "type": "para",
+      "content": "Paracetamol (còn gọi là acetaminophen) là thuốc giảm đau, hạ sốt quen thuộc trong mọi tủ thuốc gia đình. Thuốc giảm đau chủ yếu qua tác động lên hệ thần kinh trung ương, gần như không có tác dụng chống viêm. Ưu điểm lớn của paracetamol là ít gây hại dạ dày, ít ảnh hưởng tim mạch và thận khi dùng đúng liều. Điểm cần nhớ là dùng quá liều hoặc dùng ở người uống nhiều rượu bia có thể gây tổn thương gan nghiêm trọng."
+    },
+    {
+      "type": "para",
+      "content": "Thuốc kháng viêm không steroid, thường gọi tắt là NSAID, là một nhóm lớn gồm nhiều hoạt chất mà người bệnh hay nghe tên như ibuprofen, diclofenac, naproxen, meloxicam, celecoxib, etoricoxib… Nhóm thuốc này vừa giảm đau, vừa giảm phản ứng viêm. Đổi lại, chúng có thể ảnh hưởng tới niêm mạc dạ dày, tới thận, tới huyết áp và tim mạch. Đây là lý do cùng là “thuốc giảm đau” nhưng cách dùng hai nhóm này rất khác nhau."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Paracetamol: giảm đau, hạ sốt; gần như không chống viêm; thân thiện với dạ dày, tim, thận; cần tránh quá liều và thận trọng với gan.",
+        "NSAID: giảm đau và chống viêm; hiệu quả với đau lưng nhỉnh hơn; nhưng có nguy cơ cho dạ dày, tim mạch, thận, đặc biệt ở người lớn tuổi và người có bệnh nền.",
+        "Corticoid (như prednisolone, dexamethasone) là một nhóm KHÁC, không phải NSAID. Tự ý dùng corticoid để chữa đau lưng là việc tôi khuyên tránh tuyệt đối."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Paracetamol cho đau lưng: điều nghiên cứu lớn đã cho thấy"
+    },
+    {
+      "type": "para",
+      "content": "Trong nhiều năm, paracetamol được coi là thuốc đầu tay cho đau lưng vì an toàn và rẻ. Nhưng thật ra, trước đây chưa có thử nghiệm chất lượng cao nào chứng minh nó thực sự giúp người đau lưng khỏi nhanh hơn. Năm 2014, nhóm nghiên cứu ở Sydney (Úc) công bố trên tạp chí Lancet thử nghiệm PACE: 1.652 người bị đau thắt lưng cấp tại 235 cơ sở chăm sóc ban đầu được chia ngẫu nhiên thành ba nhóm: uống paracetamol đều đặn, uống paracetamol khi đau, hoặc uống viên giả dược, kéo dài tối đa 4 tuần. Tất cả đều được tư vấn cách sinh hoạt đúng."
+    },
+    {
+      "type": "para",
+      "content": "Kết quả khiến nhiều bác sĩ bất ngờ: thời gian trung bình (trung vị) để khỏi đau là 17 ngày ở nhóm uống paracetamol đều đặn, 17 ngày ở nhóm uống khi cần và 16 ngày ở nhóm uống giả dược. Nói cách khác, paracetamol không làm người bệnh khỏi nhanh hơn. Một tổng quan hệ thống đăng trên BMJ năm 2015 gộp 13 thử nghiệm cũng kết luận với bằng chứng chất lượng cao rằng paracetamol không làm giảm cường độ đau và không cải thiện khả năng vận động trong ngắn hạn ở người đau thắt lưng; đồng thời người dùng paracetamol có xét nghiệm chức năng gan bất thường nhiều hơn so với giả dược, dù ý nghĩa lâm sàng của điều này chưa rõ."
+    },
+    {
+      "type": "para",
+      "content": "Dựa trên những bằng chứng này, hướng dẫn của Viện Y tế và Chăm sóc Xuất sắc Quốc gia Anh (NICE) về đau thắt lưng và đau thần kinh tọa khuyến cáo không dùng paracetamol đơn độc để điều trị đau thắt lưng. Điều đó KHÔNG có nghĩa paracetamol là thuốc xấu. Paracetamol vẫn rất hữu ích cho sốt, đau đầu và nhiều loại đau khác; chỉ là riêng với đau lưng, nó không mang lại nhiều lợi ích như chúng ta vẫn tưởng."
+    },
+    {
+      "type": "note",
+      "content": "Vì sao nhiều người vẫn thấy “uống paracetamol là đỡ”? Phần lớn các đợt đau lưng cấp tự cải thiện dần trong vài ngày đến vài tuần, dù có uống thuốc hay không. Trong thử nghiệm PACE, nhóm uống giả dược cũng hồi phục nhanh y như nhóm uống thuốc. Cảm giác “đỡ nhờ thuốc” nhiều khi là do cơ thể đang tự lành."
+    },
+    {
+      "type": "heading",
+      "content": "Thuốc kháng viêm (NSAID): hiệu quả có thật, nhưng khiêm tốn"
+    },
+    {
+      "type": "para",
+      "content": "Tổng quan Cochrane cập nhật năm 2020 về NSAID cho đau thắt lưng cấp đã gộp 32 thử nghiệm với 5.356 người tham gia. Kết quả cho thấy NSAID giảm đau trong ngắn hạn (dưới 3 tuần) tốt hơn giả dược khoảng 7 điểm trên thang đau 100 điểm, và cải thiện khả năng sinh hoạt nhiều hơn một chút. Tuy nhiên, chính các tác giả nhận định mức hiệu quả này nhỏ và có thể không tạo ra khác biệt rõ rệt mà người bệnh cảm nhận được. Tổng quan cũng không thấy khác biệt rõ về giảm đau giữa nhóm ức chế chọn lọc COX-2 và nhóm NSAID thông thường."
+    },
+    {
+      "type": "para",
+      "content": "Hướng dẫn của Hội Thầy thuốc Hoa Kỳ (ACP) năm 2017 về điều trị không xâm lấn đau thắt lưng cũng đi theo hướng này: với đau lưng cấp và bán cấp, vì phần lớn người bệnh tự cải thiện theo thời gian, nên ưu tiên các biện pháp không dùng thuốc như chườm ấm, xoa bóp, châm cứu hoặc nắn chỉnh cột sống. Nếu người bệnh cần dùng thuốc, lựa chọn được khuyến cáo là NSAID hoặc thuốc giãn cơ. Với đau lưng mạn tính, tập luyện và phục hồi chức năng là bước đầu tiên; NSAID được xem là thuốc lựa chọn đầu tiên khi các biện pháp không dùng thuốc chưa đủ hiệu quả."
+    },
+    {
+      "type": "para",
+      "content": "Hướng dẫn NICE cũng cho phép cân nhắc NSAID đường uống cho đau thắt lưng, nhưng nhấn mạnh: dùng liều thấp nhất có hiệu quả, trong thời gian ngắn nhất có thể, có đánh giá nguy cơ dạ dày, gan, tim mạch và thận trước khi dùng, theo dõi trong quá trình dùng và cân nhắc thuốc bảo vệ dạ dày. Riêng với đau thần kinh tọa (đau lan xuống chân), NICE lưu ý bằng chứng lợi ích của NSAID còn hạn chế trong khi nguy cơ tác hại là có thật."
+    },
+    {
+      "type": "heading",
+      "content": "Mặt trái của thuốc kháng viêm mà bạn cần biết"
+    },
+    {
+      "type": "para",
+      "content": "Nhóm nghiên cứu hợp tác các thử nghiệm NSAID (CNT Collaboration) đã phân tích dữ liệu từng người bệnh của 280 thử nghiệm so sánh NSAID với giả dược, công bố trên Lancet năm 2013. Phần lớn các thử nghiệm này dùng liều cao, kéo dài. Kết quả cho thấy:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tất cả các NSAID được phân tích đều làm tăng biến chứng đường tiêu hóa trên như loét chảy máu, thủng dạ dày tá tràng.",
+        "Nguy cơ suy tim tăng khoảng gấp đôi với tất cả các phác đồ NSAID trong phân tích.",
+        "Các thuốc nhóm coxib và diclofenac liều cao làm tăng các biến cố tim mạch lớn (nhồi máu cơ tim, đột quỵ, tử vong do mạch máu) khoảng một phần ba; ước tính cứ 1.000 người dùng các thuốc này trong một năm thì có thêm khoảng 3 người gặp biến cố tim mạch lớn.",
+        "Ngoài ra, NSAID có thể làm tăng huyết áp, gây giữ nước, phù chân và làm suy giảm chức năng thận, nhất là ở người lớn tuổi, người mất nước hoặc đang dùng thuốc lợi tiểu, thuốc huyết áp."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Những con số trên không nhằm làm bạn sợ thuốc. Với một người trẻ, khỏe, dùng NSAID vài ngày khi đau lưng cấp, nguy cơ là thấp. Nhưng với người cao tuổi, người có bệnh tim, bệnh thận, tiền sử loét dạ dày, hoặc người tự uống thuốc kháng viêm hàng tháng trời, rủi ro tăng lên rõ rệt. Điều quan trọng là dùng có tính toán, chứ không phải “cứ đau là uống”."
+    },
+    {
+      "type": "warning",
+      "content": "Những người cần đặc biệt thận trọng, nên hỏi ý kiến bác sĩ trước khi dùng thuốc kháng viêm: người từ 65 tuổi trở lên; người từng bị loét dạ dày tá tràng hoặc xuất huyết tiêu hóa; người bị bệnh tim mạch, suy tim, từng nhồi máu cơ tim hay đột quỵ; người tăng huyết áp chưa kiểm soát tốt; người bị bệnh thận mạn, bệnh gan; người đang dùng thuốc chống đông, aspirin, corticoid, thuốc lợi tiểu; phụ nữ có thai, nhất là ba tháng cuối; người bị hen từng lên cơn khi dùng thuốc giảm đau."
+    },
+    {
+      "type": "heading",
+      "content": "Vậy khi bị đau lưng, nên uống thuốc gì?"
+    },
+    {
+      "type": "para",
+      "content": "Không có một đáp án chung cho tất cả mọi người, vì việc chọn thuốc phụ thuộc vào loại đau, mức độ đau, tuổi và bệnh nền của từng người. Tuy vậy, có thể tóm lại một số nguyên tắc mà tôi thường giải thích cho người bệnh ở phòng khám:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Đau lưng cấp mức nhẹ, vẫn đi lại sinh hoạt được: nhiều trường hợp chỉ cần giữ vận động nhẹ nhàng, chườm ấm, tránh nằm bất động, không nhất thiết phải uống thuốc.",
+        "Đau nhiều, ảnh hưởng giấc ngủ và sinh hoạt: có thể cần một đợt ngắn thuốc giảm đau, trong đó NSAID thường có hiệu quả hơn paracetamol, với điều kiện bạn không thuộc nhóm nguy cơ cao. Thuốc nên được bác sĩ hoặc dược sĩ tư vấn, không tự kéo dài.",
+        "Người không dùng được NSAID: bác sĩ sẽ cân nhắc các lựa chọn khác phù hợp với bệnh nền của bạn; đừng tự thay bằng các loại “thuốc bắc”, “thuốc gia truyền” không rõ thành phần, vì nhiều sản phẩm trôi nổi từng được phát hiện trộn corticoid.",
+        "Đau lưng mạn tính (kéo dài trên 3 tháng): thuốc không phải là trụ cột. Tập luyện, phục hồi chức năng, điều chỉnh tư thế và lối sống mới là phần chính; thuốc chỉ hỗ trợ trong những đợt đau tăng.",
+        "Đau lan xuống chân kèm tê bì (đau thần kinh tọa): nên đi khám để được chẩn đoán nguyên nhân, vì cách điều trị khác với đau lưng đơn thuần."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Những sai lầm thường gặp khi dùng thuốc giảm đau lưng"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Uống hai loại thuốc kháng viêm cùng lúc (ví dụ vừa uống viên kháng viêm, vừa uống thêm một loại khác mua ngoài) với hy vọng “đỡ nhanh hơn”: hiệu quả không tăng thêm nhưng nguy cơ dạ dày, thận tăng lên rõ.",
+        "Không biết thuốc cảm cúm, thuốc giảm đau tổng hợp cũng có chứa paracetamol, uống chồng lên nhau dẫn tới quá liều paracetamol mà không hay biết.",
+        "Uống thuốc kháng viêm lúc đói, uống kéo dài hàng tháng mà không có ý kiến bác sĩ.",
+        "Uống rượu bia trong khi đang dùng thuốc giảm đau.",
+        "Chỉ trông vào thuốc, nằm nghỉ hoàn toàn, bỏ vận động: chính việc nằm lâu làm cơ lưng yếu đi và đau dễ tái phát.",
+        "Mua “thuốc đau lưng” dạng gói, dạng viên không nhãn mác: nguy cơ chứa corticoid gây loãng xương, tăng đường huyết, suy tuyến thượng thận khi dùng lâu."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Thuốc bôi ngoài da có thay được thuốc uống không?"
+    },
+    {
+      "type": "para",
+      "content": "Gel, kem hoặc miếng dán chứa thuốc kháng viêm được nhiều người ưa chuộng vì ít ảnh hưởng toàn thân. Tổng quan Cochrane năm 2016 về NSAID bôi cho đau cơ xương mạn tính cho thấy diclofenac và ketoprofen dạng bôi giúp giảm đau rõ hơn giả dược ở một nhóm người bệnh, nhưng bằng chứng này gần như hoàn toàn đến từ thoái hóa khớp gối; với các tình trạng đau mạn tính khác, các tác giả chưa tìm thấy bằng chứng. Vì vậy, với đau lưng, thuốc bôi có thể giúp dễ chịu hơn ở một số người, nhưng đừng kỳ vọng nó thay thế được tập luyện và điều trị nguyên nhân."
+    },
+    {
+      "type": "heading",
+      "content": "Điều trị đau lưng theo bậc thang"
+    },
+    {
+      "type": "para",
+      "content": "Thuốc giảm đau chỉ là một mắt xích nhỏ trong cả chiến lược điều trị đau lưng. Tôi thường giải thích với người bệnh theo các bậc như sau:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bậc 1 – Tự chăm sóc và vận động: giữ đi lại sinh hoạt nhẹ nhàng trong giới hạn chịu đựng, chườm ấm, ngủ đủ, tránh nằm bất động nhiều ngày. Đa số đợt đau lưng cấp cải thiện ở bước này.",
+        "Bậc 2 – Thuốc trong thời gian ngắn: khi đau nhiều, bác sĩ có thể chỉ định một đợt thuốc giảm đau phù hợp với thể trạng, kết hợp các biện pháp không dùng thuốc.",
+        "Bậc 3 – Phục hồi chức năng: tập luyện có hướng dẫn, các bài tập tăng sức mạnh cơ lưng bụng, cải thiện tư thế; vật lý trị liệu khi cần.",
+        "Bậc 4 – Can thiệp: với một số bệnh lý cụ thể như thoát vị đĩa đệm chèn ép rễ thần kinh không đáp ứng điều trị bảo tồn, bác sĩ có thể cân nhắc tiêm giảm đau dưới hướng dẫn hình ảnh hoặc các thủ thuật khác.",
+        "Bậc 5 – Phẫu thuật: chỉ dành cho số ít trường hợp có chỉ định rõ ràng như chèn ép thần kinh gây yếu liệt tiến triển, hội chứng chùm đuôi ngựa, hoặc đau rễ thần kinh kéo dài không đáp ứng điều trị bảo tồn."
+      ]
+    },
+    {
+      "type": "warning",
+      "content": "Hãy đi khám NGAY nếu đau lưng kèm theo: tê vùng hậu môn, vùng kín hoặc bí tiểu, tiểu không tự chủ; yếu chân, đi lại khó khăn tăng dần; sốt, sụt cân không rõ lý do; đau lưng sau ngã hoặc chấn thương, nhất là ở người lớn tuổi, người loãng xương; đau dữ dội về đêm, nằm nghỉ không đỡ; có tiền sử ung thư. Ngoài ra, nếu đang dùng thuốc kháng viêm mà thấy đau thượng vị, nôn ra máu, đi ngoài phân đen, khó thở, phù chân hay tiểu ít, hãy ngừng thuốc và đến cơ sở y tế."
+    },
+    {
+      "type": "heading",
+      "content": "Phòng đau lưng tái phát: quan trọng hơn mọi viên thuốc"
+    },
+    {
+      "type": "para",
+      "content": "Nhiều người bệnh của tôi “sống chung” với thuốc giảm đau suốt nhiều năm, trong khi điều thực sự giúp lưng khỏe lại là những thói quen nhỏ mỗi ngày:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Duy trì vận động đều đặn: đi bộ, bơi, đạp xe nhẹ nhàng hằng ngày, tăng dần theo sức.",
+        "Tập các bài tăng sức mạnh cơ thân mình (cơ lưng, cơ bụng, cơ mông) theo hướng dẫn của bác sĩ hoặc kỹ thuật viên phục hồi chức năng.",
+        "Ngồi làm việc không quá lâu một tư thế, đứng dậy đi lại sau mỗi 30–45 phút.",
+        "Khi nâng vật nặng, gập gối, giữ vật sát người, tránh vừa cúi vừa xoay người.",
+        "Giữ cân nặng hợp lý, bỏ thuốc lá, ngủ đủ giấc và kiểm soát căng thẳng.",
+        "Ở người lớn tuổi, đặc biệt phụ nữ sau mãn kinh, nên kiểm tra mật độ xương, vì gãy xẹp đốt sống do loãng xương cũng là một nguyên nhân gây đau lưng."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Lời kết"
+    },
+    {
+      "type": "para",
+      "content": "Paracetamol an toàn nhưng gần như không giúp đau lưng khỏi nhanh hơn; thuốc kháng viêm có tác dụng nhỉnh hơn nhưng đi kèm rủi ro cho dạ dày, tim và thận. Vì vậy, câu trả lời cho câu hỏi “nên uống paracetamol hay kháng viêm?” không nằm ở việc chọn viên nào mạnh hơn, mà ở việc dùng thuốc đúng lúc, đúng người, trong thời gian ngắn, và luôn đi kèm vận động, tập luyện. Nếu bạn phải dùng thuốc giảm đau thường xuyên, hoặc đau lưng kéo dài trên vài tuần, hãy đến khám bác sĩ chuyên khoa cột sống để được tìm đúng nguyên nhân và có kế hoạch điều trị phù hợp. Bài viết mang tính giáo dục sức khỏe, không thay thế cho việc thăm khám và kê đơn của bác sĩ."
+    }
+  ],
   "dau-co-thoai-hoa-cot-song-co-co-nen-deo-nep-co-khong": [
     {
       "type": "para",
