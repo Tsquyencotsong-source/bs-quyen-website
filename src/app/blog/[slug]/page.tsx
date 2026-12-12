@@ -30,6 +30,187 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "dau-lung-co-nen-dan-cao-mieng-dan-giam-dau-khong": [
+    {
+      "type": "para",
+      "content": "“Bác sĩ ơi, lưng tôi đau mấy tuần nay, tối nào cũng dán hai ba miếng cao, dán xong thấy nóng nóng dễ chịu, nhưng bóc ra lại đau. Dán như vậy có được không, có hại gì không?” Đây là câu chuyện tôi nghe rất thường xuyên ở phòng khám. Ở nước ta, miếng cao dán gần như là “vũ khí” đầu tiên của người đau lưng: rẻ, dễ mua, không phải uống thuốc. Có người dán liền vài tháng, có người dán chồng lên nhau, có người dán xong còn đắp thêm túi chườm nóng rồi đi ngủ. Rồi đến khám với vùng da lưng đỏ rát, phồng rộp. Trong bài này, tôi muốn cùng bạn nhìn lại xem các nghiên cứu nói gì về những loại thuốc bôi, miếng dán quen thuộc, loại nào có bằng chứng, loại nào chưa, và dùng thế nào cho an toàn."
+    },
+    {
+      "type": "highlight",
+      "content": "Tóm tắt nhanh: (1) Miếng dán, gel chứa thuốc kháng viêm không steroid (NSAID) giảm đau tốt ở bong gân, căng cơ cấp và ít tác dụng phụ toàn thân; nhưng nghiên cứu riêng cho đau lưng còn ít. (2) Kem, miếng dán chứa chiết xuất ớt (capsaicin) có lẽ giúp giảm đau nhẹ ở đau lưng mạn tính, đổi lại hay gây nóng rát da. (3) Miếng giữ nhiệt (chườm ấm liên tục mức thấp) giảm đau lưng cấp trong ngắn hạn, và hiệu quả hơn hẳn khi đi kèm tập vận động. (4) Cao dán có tinh dầu bạc hà, methyl salicylat có thể gây bỏng da nếu dán lên da tổn thương, băng chặt hoặc chườm nóng chồng lên. Miếng dán chỉ là hỗ trợ ngắn ngày, không chữa được nguyên nhân gây đau."
+    },
+    {
+      "type": "heading",
+      "content": "Miếng dán, cao dán trên thị trường thực ra gồm những loại nào?"
+    },
+    {
+      "type": "para",
+      "content": "Người bệnh thường gọi chung là “cao dán”, nhưng bên trong có những nhóm rất khác nhau về cơ chế và mức độ bằng chứng. Khi cầm một miếng dán, bạn hãy lật mặt sau đọc thành phần, vì thành phần mới quyết định nó có tác dụng gì và nguy cơ gì."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Miếng dán, gel chứa thuốc kháng viêm không steroid (NSAID): thường gặp là diclofenac, ketoprofen, ibuprofen, piroxicam. Thuốc thấm qua da vào mô bên dưới, giảm viêm và đau tại chỗ, trong khi lượng thuốc vào máu thấp hơn nhiều so với uống.",
+        "Cao dán, dầu xoa “nóng – lạnh”: chứa tinh dầu bạc hà (menthol), methyl salicylat, long não, tinh dầu khuynh diệp… Chúng tạo cảm giác mát hoặc nóng trên da, làm “lấn át” cảm giác đau, gọi là chất gây kích thích da (rubefacient).",
+        "Kem, miếng dán chứa chiết xuất ớt (capsaicin): gây nóng rát lúc đầu, dùng đều đặn làm giảm dần sự nhạy cảm của các đầu dây thần kinh cảm giác đau tại chỗ.",
+        "Miếng giữ nhiệt, miếng dán tự sinh nhiệt: không chứa thuốc, chỉ giữ ấm vùng lưng ở nhiệt độ vừa phải trong nhiều giờ.",
+        "Cao dán thảo dược, cao “gia truyền” không nhãn mác: thành phần không rõ ràng, không kiểm định, có thể trộn thêm chất không được công bố."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Miếng dán thuốc kháng viêm: hiệu quả ở chấn thương cấp, bằng chứng cho đau lưng còn ít"
+    },
+    {
+      "type": "para",
+      "content": "Một tổng quan Cochrane năm 2015 đã gộp 61 nghiên cứu ngẫu nhiên có đối chứng, với hơn 5.000 người dùng thuốc kháng viêm bôi hoặc dán cho các cơn đau cấp như bong gân, căng cơ, chấn thương thể thao. Kết quả cho thấy các dạng gel, miếng dán diclofenac, gel ketoprofen, gel ibuprofen giúp nhiều người giảm được ít nhất một nửa mức đau so với thuốc bôi giả dược, và hiệu quả có lẽ tương đương với thuốc kháng viêm dạng uống. Phản ứng da tại chỗ thường nhẹ, thoáng qua, không khác giả dược; tác dụng phụ toàn thân rất ít."
+    },
+    {
+      "type": "para",
+      "content": "Một điểm quan trọng mà các tác giả nhấn mạnh: dạng bào chế cụ thể ảnh hưởng nhiều đến hiệu quả. Cùng là diclofenac nhưng loại gel này, loại miếng dán kia có thể cho kết quả khác nhau. Vì vậy “cứ có chữ kháng viêm là như nhau” không hẳn đúng."
+    },
+    {
+      "type": "para",
+      "content": "Tuy nhiên, bạn cần biết: phần lớn các nghiên cứu này làm trên bong gân cổ chân, căng cơ, chấn thương phần mềm nông, chứ rất ít nghiên cứu làm riêng trên đau thắt lưng. Cột sống thắt lưng nằm sâu, được che bởi lớp cơ dày. Với đau lưng do căng cơ cạnh sống, miếng dán kháng viêm có thể giúp phần nào; còn với đau do thoát vị đĩa đệm chèn rễ thần kinh, hẹp ống sống, thì thuốc bôi ngoài da khó với tới nguyên nhân."
+    },
+    {
+      "type": "para",
+      "content": "Với đau cơ xương khớp mạn tính (chủ yếu nghiên cứu ở thoái hóa khớp gối và khớp bàn tay), một tổng quan khác của Cochrane năm 2017 cho thấy thuốc kháng viêm bôi chỉ giúp một tỷ lệ nhỏ người bệnh giảm đau tốt khi dùng 6–12 tuần. Nghĩa là có tác dụng, nhưng khiêm tốn, không phải ai dán cũng đỡ."
+    },
+    {
+      "type": "note",
+      "content": "Miếng dán kháng viêm tuy an toàn hơn thuốc uống nhưng không phải “vô hại tuyệt đối”. Người từng dị ứng với thuốc kháng viêm, người bị hen khi dùng aspirin, phụ nữ mang thai, người đang dùng nhiều loại thuốc khác nên hỏi bác sĩ hoặc dược sĩ trước khi dùng. Không nên vừa uống thuốc kháng viêm vừa dán, bôi thuốc kháng viêm cùng lúc mà không có chỉ định."
+    },
+    {
+      "type": "heading",
+      "content": "Kem, miếng dán chiết xuất ớt: có ích nhỏ cho đau lưng mạn, nhưng hay nóng rát"
+    },
+    {
+      "type": "para",
+      "content": "Trong tổng quan Cochrane năm 2014 về thảo dược cho đau thắt lưng, kem hoặc miếng dán chứa chiết xuất ớt (Capsicum frutescens) là nhóm có bằng chứng tốt nhất: ba thử nghiệm với hơn 750 người bị đau lưng mạn tính cho thấy nó có lẽ giảm đau tốt hơn giả dược, với chất lượng bằng chứng ở mức trung bình. Còn với đau lưng cấp, hiện chưa rõ nó có hơn giả dược hay không."
+    },
+    {
+      "type": "para",
+      "content": "Mặt trái là cảm giác nóng rát, đỏ da. Tổng quan năm 2017 ghi nhận các chế phẩm capsaicin nồng độ thấp gây phản ứng tại chỗ ở phần lớn người dùng, và số người phải bỏ thuốc vì tác dụng phụ nhiều hơn rõ so với giả dược. Nếu bạn dùng loại này: rửa tay thật kỹ sau khi chạm, tránh để dính vào mắt, mũi, miệng; không dán lên da trầy xước; không chườm nóng chồng lên."
+    },
+    {
+      "type": "para",
+      "content": "Các thảo dược bôi khác (như chiết xuất hoa cúc arnica, rễ cây liên mộc, tinh dầu oải hương) cũng có vài nghiên cứu nhỏ, nhưng bằng chứng mới ở mức thấp hoặc rất thấp. Điều đó có nghĩa là chúng ta chưa thể khẳng định chúng có tác dụng thật."
+    },
+    {
+      "type": "heading",
+      "content": "Cao dán “nóng – lạnh”, dầu xoa: dễ chịu tức thời, nhưng cẩn thận bỏng da"
+    },
+    {
+      "type": "para",
+      "content": "Đây là loại phổ biến nhất trong tủ thuốc gia đình Việt. Cảm giác mát lạnh của bạc hà hay nóng ran của methyl salicylat làm người bệnh thấy “đỡ” ngay. Tuy nhiên, các tổng quan Cochrane đánh giá bằng chứng về tác dụng giảm đau của nhóm salicylat bôi ngoài da ở mức thấp đến rất thấp. Nói cách khác, cảm giác dễ chịu là có thật, nhưng tác dụng điều trị thì chưa được chứng minh rõ."
+    },
+    {
+      "type": "para",
+      "content": "Năm 2012, Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã đưa ra cảnh báo về các trường hợp hiếm gặp nhưng nghiêm trọng: bỏng da độ 1 đến độ 3 sau khi dùng thuốc bôi, miếng dán giảm đau cơ khớp không kê đơn chứa menthol, methyl salicylat hoặc capsaicin, có trường hợp phải nhập viện. Phần lớn ca bỏng nặng liên quan đến sản phẩm chứa menthol đơn thuần hoặc phối hợp với methyl salicylat ở nồng độ cao. Bỏng có thể xuất hiện ngay sau lần dùng đầu tiên."
+    },
+    {
+      "type": "warning",
+      "content": "Những cách dùng dễ gây bỏng, phồng rộp da mà tôi gặp thường xuyên: dán cao rồi chườm túi nóng, đèn hồng ngoại hay chai nước nóng lên trên; dán xong quấn đai lưng, băng thật chặt; dán lên vùng da đang trầy xước, mụn nhọt, vừa cạo gió, giác hơi; dán qua đêm liên tục nhiều ngày trên cùng một chỗ; dán cho người cao tuổi, người tiểu đường kém cảm giác da. Nếu thấy rát nhiều, đỏ, phồng rộp: bóc ngay, rửa nước mát và đi khám."
+    },
+    {
+      "type": "heading",
+      "content": "Miếng giữ nhiệt: lựa chọn có bằng chứng tốt cho đau lưng cấp"
+    },
+    {
+      "type": "para",
+      "content": "Có lẽ nhiều người sẽ bất ngờ: miếng giữ nhiệt không chứa thuốc lại là một trong những lựa chọn bôi – dán ngoài da có bằng chứng khá ổn cho đau lưng. Tổng quan Cochrane về chườm nóng, chườm lạnh cho đau thắt lưng cho thấy liệu pháp giữ nhiệt liên tục mức thấp giúp giảm đau và cải thiện vận động ở mức nhỏ, trong ngắn hạn, ở người đau lưng cấp và bán cấp. Còn với chườm lạnh, bằng chứng chưa đủ để kết luận."
+    },
+    {
+      "type": "para",
+      "content": "Một thử nghiệm ngẫu nhiên trên 100 người đau lưng cấp đăng trên tạp chí The Spine Journal năm 2005 còn cho thấy điều đáng chú ý hơn: nhóm vừa giữ nhiệt vừa tập vận động theo hướng dẫn hồi phục chức năng tốt hơn rõ rệt so với nhóm chỉ giữ nhiệt, chỉ tập, hoặc chỉ đọc tài liệu hướng dẫn. Một phân tích gộp mạng lưới năm 2022 trên tạp chí British Journal of Sports Medicine cũng xếp tập luyện và chườm ấm vào nhóm biện pháp giảm đau tức thời tốt nhất cho đau lưng cấp."
+    },
+    {
+      "type": "highlight",
+      "content": "Thông điệp quan trọng: miếng dán, chườm ấm phát huy tác dụng tốt nhất khi nó giúp bạn bớt đau để VẬN ĐỘNG được, chứ không phải để nằm yên một chỗ chờ khỏi."
+    },
+    {
+      "type": "heading",
+      "content": "Những sai lầm hay gặp khi dùng cao dán"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Dán liên tục hàng tuần, hàng tháng mà không đi khám: miếng dán che lấp triệu chứng, có thể làm chậm phát hiện bệnh lý thật sự như thoát vị đĩa đệm chèn ép thần kinh, gãy xẹp đốt sống do loãng xương, hoặc hiếm hơn là nhiễm trùng, khối u cột sống.",
+        "Dán chồng nhiều miếng, nhiều loại cùng lúc với suy nghĩ “càng nhiều càng nhanh khỏi”.",
+        "Vừa uống thuốc kháng viêm vừa dán miếng kháng viêm, vô tình cộng dồn thuốc.",
+        "Dùng cao dán, “cao gia truyền” không nhãn mác, không rõ nguồn gốc.",
+        "Dán xong chườm nóng chồng lên, hoặc quấn đai chặt bên ngoài.",
+        "Dán cho trẻ nhỏ loại dành cho người lớn, đặc biệt là loại chứa methyl salicylat.",
+        "Coi miếng dán là điều trị chính và bỏ qua tập luyện, điều chỉnh tư thế, giảm cân."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Cách dùng miếng dán an toàn: những điều tôi dặn người bệnh"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Đọc kỹ thành phần và hướng dẫn trên hộp: thời gian dán mỗi lần, số lần mỗi ngày, số ngày tối đa.",
+        "Chỉ dán lên vùng da lành, khô, sạch. Không dán lên vết thương, vùng da đang mẩn ngứa, vừa cạo gió, giác hơi.",
+        "Không chườm nóng, đèn sưởi, không quấn băng chặt lên trên miếng dán có thuốc.",
+        "Đổi vị trí dán, để da được “nghỉ” giữa các lần dán.",
+        "Dán thử một vùng nhỏ nếu bạn có làn da nhạy cảm hoặc từng dị ứng.",
+        "Rửa tay sau khi bôi, dán, đặc biệt với loại chứa chiết xuất ớt.",
+        "Người cao tuổi, người tiểu đường, người có bệnh thần kinh ngoại biên (kém cảm giác) cần kiểm tra da thường xuyên vì có thể bỏng mà không biết.",
+        "Nếu dùng đúng cách khoảng 1–2 tuần mà đau không giảm, hoặc đau tăng dần: dừng tự điều trị và đi khám."
+      ]
+    },
+    {
+      "type": "warning",
+      "content": "Hãy đi khám NGAY, đừng chỉ dán cao, nếu đau lưng kèm theo: tê vùng hậu môn – sinh dục, bí tiểu hoặc tiểu không tự chủ; yếu chân, bàn chân rũ, đi lại khó; sốt, sụt cân không rõ lý do; tiền sử ung thư; đau sau ngã, sau chấn thương, đặc biệt ở người cao tuổi hoặc người loãng xương; đau dữ dội về đêm, nằm nghỉ không đỡ; đau lan xuống chân kèm tê bì ngày càng tăng."
+    },
+    {
+      "type": "heading",
+      "content": "Điều trị đau lưng theo bậc thang: miếng dán đứng ở đâu?"
+    },
+    {
+      "type": "para",
+      "content": "Phần lớn đau lưng cấp là đau cơ học, không nguy hiểm và cải thiện dần trong vài tuần. Điều trị thường đi theo các bậc:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bậc 1 – Tự chăm sóc và bảo tồn: giữ vận động nhẹ nhàng, tránh nằm bất động lâu; chườm ấm hoặc miếng giữ nhiệt; có thể dùng miếng dán, gel kháng viêm ngắn ngày nếu phù hợp; điều chỉnh tư thế ngồi, làm việc.",
+        "Bậc 2 – Thuốc và phục hồi chức năng: thuốc giảm đau, giãn cơ theo đơn bác sĩ, dùng ngắn ngày; vật lý trị liệu, bài tập tăng sức mạnh cơ lưng – bụng, kéo giãn có hướng dẫn.",
+        "Bậc 3 – Can thiệp ít xâm lấn: khi có chèn ép rễ thần kinh hoặc đau kéo dài không đáp ứng, bác sĩ có thể cân nhắc tiêm ngoài màng cứng, phong bế rễ thần kinh, đốt sóng cao tần… tùy nguyên nhân.",
+        "Bậc 4 – Phẫu thuật: chỉ đặt ra khi có chèn ép thần kinh nặng, yếu liệt tiến triển, hội chứng chùm đuôi ngựa, mất vững cột sống, hoặc điều trị bảo tồn đúng cách mà không hiệu quả."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Như vậy, miếng dán chỉ là một phần nhỏ ở bậc đầu tiên. Nó giúp bạn dễ chịu hơn để sinh hoạt, tập luyện, chứ không thay thế được việc tìm và điều trị nguyên nhân."
+    },
+    {
+      "type": "heading",
+      "content": "Phòng ngừa đau lưng tái phát: thứ “miếng dán” tốt nhất là cơ bắp của chính bạn"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Đi bộ đều đặn mỗi ngày, tăng dần thời gian theo sức.",
+        "Tập các bài tăng sức mạnh cơ lưng, cơ bụng, cơ mông theo hướng dẫn của nhân viên phục hồi chức năng.",
+        "Ngồi làm việc khoảng 30–45 phút thì đứng dậy đi lại, vươn vai.",
+        "Khi nâng vật nặng: gập gối, giữ lưng thẳng, ôm vật sát người.",
+        "Giữ cân nặng hợp lý, ngủ đủ, không hút thuốc lá.",
+        "Người trung niên, cao tuổi nên kiểm tra loãng xương khi có chỉ định, vì gãy xẹp đốt sống cũng có thể biểu hiện bằng đau lưng."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Kết luận"
+    },
+    {
+      "type": "para",
+      "content": "Đau lưng có nên dán cao không? Câu trả lời của tôi là: có thể dùng, nhưng hãy dùng đúng loại, đúng cách và đúng vai trò. Miếng dán kháng viêm có bằng chứng tốt cho chấn thương phần mềm cấp; miếng dán chiết xuất ớt có lợi ích nhỏ cho đau lưng mạn; miếng giữ nhiệt giúp đau lưng cấp đỡ hơn trong ngắn hạn, nhất là khi kết hợp tập vận động. Các loại cao “nóng – lạnh” mang lại cảm giác dễ chịu nhưng bằng chứng điều trị còn yếu, và có thể gây bỏng nếu dùng sai. Quan trọng nhất, miếng dán không chữa được nguyên nhân. Nếu đau kéo dài, tái đi tái lại hoặc có bất kỳ dấu hiệu cảnh báo nào, bạn hãy đến khám bác sĩ chuyên khoa cột sống để được chẩn đoán và điều trị phù hợp. Chúc bạn sớm có một cột sống khỏe mạnh."
+    }
+  ],
   "dau-lung-nen-uong-paracetamol-hay-thuoc-khang-viem": [
     {
       "type": "para",
