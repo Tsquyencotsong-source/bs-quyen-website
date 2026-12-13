@@ -30,6 +30,153 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "loang-xuong-co-nen-uong-sua-khong": [
+    {
+      "type": "para",
+      "content": "“Bác sĩ ơi, đo loãng xương xong về nhà con cháu mua cho cả thùng sữa canxi, ngày nào tôi cũng cố uống ba bốn hộp, uống đến đầy bụng. Như thế có đủ chữa loãng xương chưa?” Câu hỏi này tôi gặp gần như mỗi buổi khám. Ở nước ta, sữa gần như đồng nghĩa với “bổ xương”: quảng cáo nhắc mãi, quà biếu ông bà cũng là sữa. Nhưng cũng có người lại sợ, nghe đâu đó rằng “uống sữa càng nhiều càng dễ gãy xương”, nên bỏ hẳn. Vậy sự thật nằm ở đâu? Trong bài này, tôi muốn cùng bạn nhìn lại những gì các nghiên cứu lớn đã cho thấy về sữa, canxi và loãng xương, để bạn uống cho đúng, không thừa không thiếu, và nhất là không nhầm sữa với thuốc."
+    },
+    {
+      "type": "highlight",
+      "content": "Tóm tắt nhanh: (1) Sữa là nguồn canxi tiện lợi và dễ hấp thu, nhưng các nghiên cứu theo dõi rất nhiều người cho thấy uống nhiều sữa hơn không đi kèm ít gãy cổ xương đùi hơn. (2) Tăng canxi từ thức ăn chỉ làm mật độ xương tăng rất ít, không đủ để coi là “chữa” loãng xương. (3) Điều cần là ăn ĐỦ canxi mỗi ngày từ nhiều nguồn: sữa và chế phẩm sữa, đậu phụ, cá nhỏ ăn cả xương, tôm tép, rau xanh. Một đến hai ly sữa mỗi ngày là hợp lý với người dung nạp được; không cần ép uống ba bốn ly. (4) Người đã được chẩn đoán loãng xương vẫn cần khám và dùng thuốc điều trị theo chỉ định; sữa chỉ là phần nền dinh dưỡng."
+    },
+    {
+      "type": "heading",
+      "content": "Vì sao người ta nghĩ sữa “chữa” được loãng xương?"
+    },
+    {
+      "type": "para",
+      "content": "Xương của chúng ta là một mô sống, liên tục được phá đi và xây lại. Canxi là “gạch” chính để xây xương, cùng với chất đạm, phốt pho và vitamin D giúp hấp thu canxi. Sữa bò chứa cả canxi, đạm và phốt pho, nên rất tự nhiên khi mọi người nghĩ “uống sữa là bổ xương”. Điều này đúng một phần: thiếu canxi kéo dài thì xương không có nguyên liệu để duy trì. Nhưng loãng xương ở người lớn tuổi, nhất là phụ nữ sau mãn kinh, chủ yếu do mất cân bằng giữa quá trình phá xương và tạo xương, liên quan đến nội tiết, tuổi tác, vận động, bệnh lý và thuốc men. Chỉ đổ thêm “gạch” vào khi “thợ phá” đang làm việc quá nhanh thì không giải quyết được gốc rễ."
+    },
+    {
+      "type": "para",
+      "content": "Nói cách khác: thiếu canxi là một yếu tố làm xương yếu đi, nên cần bù cho đủ. Nhưng khi đã đủ rồi, uống thêm thật nhiều cũng không làm xương chắc thêm tương ứng."
+    },
+    {
+      "type": "heading",
+      "content": "Các nghiên cứu lớn nói gì về sữa và gãy xương?"
+    },
+    {
+      "type": "para",
+      "content": "Đây là phần nhiều người bất ngờ nhất. Mục tiêu cuối cùng của điều trị loãng xương không phải là con số trên máy đo, mà là giảm gãy xương, đặc biệt gãy cổ xương đùi và gãy xẹp đốt sống. Khi các nhà khoa học theo dõi hàng trăm nghìn người trong nhiều năm, kết quả về sữa khá “khiêm tốn”."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Một phân tích gộp các nghiên cứu theo dõi (Bischoff-Ferrari và cộng sự, 2011) trên khoảng 195.000 phụ nữ trung niên và cao tuổi: mỗi ly sữa uống thêm mỗi ngày (khoảng 300 mg canxi) không làm giảm nguy cơ gãy cổ xương đùi ở phụ nữ. Ở nam giới số liệu ít hơn, có xu hướng giảm nhẹ nhưng chưa đủ chắc chắn.",
+        "Hai nhóm theo dõi lớn ở Thụy Điển (Michaëlsson và cộng sự, 2014) với hơn 61.000 phụ nữ và hơn 45.000 nam giới: uống nhiều sữa không đi kèm ít gãy xương hơn. Ở nhóm phụ nữ uống từ ba ly trở lên mỗi ngày, các tác giả còn ghi nhận tỷ lệ gãy xương và tử vong cao hơn. Tuy vậy, đây là nghiên cứu quan sát, chính tác giả khuyên nên diễn giải thận trọng, chưa thể kết luận sữa gây hại.",
+        "Một tổng quan hệ thống của nhóm Bolland (BMJ, 2015) xem xét hơn 40 nhóm nghiên cứu theo dõi: phần lớn không thấy liên quan giữa lượng canxi ăn vào, lượng sữa hay chế phẩm sữa với nguy cơ gãy xương; và chưa có thử nghiệm lâm sàng nào chứng minh tăng canxi từ thức ăn giúp phòng gãy xương.",
+        "Một phân tích gộp cập nhật năm 2019 (Matía-Martín và cộng sự) ở người châu Âu và Bắc Mỹ: nhóm dùng nhiều sữa và chế phẩm sữa nhất không giảm rõ nguy cơ gãy xương nói chung hay gãy cổ xương đùi, nhưng có nguy cơ gãy đốt sống thấp hơn.",
+        "Một phân tích gộp các thử nghiệm ngẫu nhiên (Tai và cộng sự, BMJ 2015): tăng canxi từ thức ăn làm mật độ xương tăng khoảng 0,6–1,0% ở háng và toàn thân sau một năm, sau đó không tăng thêm. Mức tăng này nhỏ, các tác giả cho rằng khó đủ để giảm gãy xương có ý nghĩa lâm sàng."
+      ]
+    },
+    {
+      "type": "note",
+      "content": "Lưu ý quan trọng: phần lớn các nghiên cứu này làm ở châu Âu, Bắc Mỹ, nơi người dân vốn đã ăn khá nhiều canxi. Một tổng quan toàn cầu (Balk và cộng sự, 2017) cho thấy nhiều nước châu Á có lượng canxi trung bình từ thức ăn dưới 500 mg mỗi ngày, thấp hơn nhiều so với khuyến nghị. Với người ăn thiếu canxi, việc bù cho đủ vẫn có ý nghĩa. Vì vậy thông điệp đúng không phải là “sữa vô dụng”, mà là “đủ thì tốt, nhiều hơn chưa chắc tốt hơn”."
+    },
+    {
+      "type": "heading",
+      "content": "Vậy mỗi ngày cần bao nhiêu canxi?"
+    },
+    {
+      "type": "para",
+      "content": "Theo khuyến nghị của Viện Y tế Quốc gia Hoa Kỳ (NIH), dựa trên bảng nhu cầu dinh dưỡng của Viện Hàn lâm Khoa học Hoa Kỳ, phụ nữ từ 51 tuổi trở lên và nam giới từ 71 tuổi trở lên cần khoảng 1.200 mg canxi mỗi ngày; nam giới 51–70 tuổi khoảng 1.000 mg. Đây là tổng lượng từ mọi nguồn: bữa ăn, đồ uống và viên bổ sung (nếu có). Mức trên an toàn được khuyến cáo cho người từ 51 tuổi là 2.000 mg mỗi ngày, tính gộp tất cả các nguồn. Nghĩa là canxi không phải “càng nhiều càng tốt”."
+    },
+    {
+      "type": "para",
+      "content": "Một ly sữa khoảng 250 ml cung cấp xấp xỉ 300 mg canxi. Nếu bữa ăn hằng ngày của bạn đã có đậu phụ, tôm tép, cá nhỏ ăn cả xương, rau xanh, thì một đến hai ly sữa hoặc hộp sữa chua là đã góp phần đáng kể để đạt mức khuyến nghị. Không cần uống ba bốn hộp mỗi ngày đến mức đầy bụng, chán ăn bữa chính."
+    },
+    {
+      "type": "heading",
+      "content": "Những nguồn canxi quen thuộc trong bữa cơm Việt"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Sữa tươi, sữa chua, phô mai: nguồn canxi tập trung, dễ hấp thu. Sữa chua thường dễ dung nạp hơn sữa tươi với người hay đầy bụng.",
+        "Đậu phụ, sữa đậu nành có bổ sung canxi: lựa chọn tốt cho người không uống được sữa bò.",
+        "Tôm tép, cua đồng, cá nhỏ kho nhừ ăn cả xương (cá cơm, cá bống, cá mòi đóng hộp).",
+        "Rau lá xanh đậm như cải, rau ngót, mồng tơi, súp lơ xanh; các loại hạt như vừng, hạnh nhân.",
+        "Kết hợp ra nắng nhẹ buổi sáng hợp lý và ăn đủ chất đạm, vì vitamin D và chất đạm giúp cơ thể dùng canxi hiệu quả hơn, đồng thời giữ cơ bắp khỏe để ít ngã."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Không uống được sữa, bị đầy bụng, tiêu chảy thì sao?"
+    },
+    {
+      "type": "para",
+      "content": "Rất nhiều người Việt, nhất là người lớn tuổi, uống sữa tươi là đầy hơi, sôi bụng, đi ngoài. Đó thường là do cơ thể giảm khả năng tiêu hóa đường lactose trong sữa, một hiện tượng rất phổ biến ở người châu Á, không phải bệnh nguy hiểm. Bạn không cần ép mình uống. Có thể thử uống từng lượng nhỏ trong bữa ăn, chuyển sang sữa chua, phô mai hoặc sữa không lactose, hoặc lấy canxi từ đậu phụ, tôm tép, rau xanh. Điều đáng mừng là các nghiên cứu ở Bắc Âu dựa trên gen cho thấy những người có gen uống sữa nhiều cả đời cũng không có nguy cơ gãy cổ xương đùi thấp hơn người không mang gen đó. Không uống được sữa không có nghĩa là xương bạn chắc chắn sẽ yếu hơn."
+    },
+    {
+      "type": "heading",
+      "content": "Chọn sữa thế nào cho người lớn tuổi?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ưu tiên sữa ít đường hoặc không đường. Nhiều loại sữa “cho người già”, sữa đặc, sữa có đường chứa khá nhiều đường, không phù hợp với người tiểu đường, thừa cân.",
+        "Người có mỡ máu cao, bệnh tim mạch có thể chọn sữa ít béo, tách béo; canxi trong sữa tách béo vẫn tương đương sữa nguyên kem.",
+        "Đừng tin quảng cáo “chữa loãng xương”, “phục hồi xương”, “tái tạo sụn”. Sữa là thực phẩm, không phải thuốc. Gói sữa đắt tiền không thay được viên thuốc điều trị loãng xương.",
+        "Nếu đang uống viên canxi theo đơn, hãy báo bác sĩ bạn uống bao nhiêu sữa mỗi ngày để điều chỉnh, tránh tổng lượng canxi vượt mức cần thiết.",
+        "Người bệnh thận mạn, từng bị sỏi thận, đang dùng một số thuốc đặc biệt nên hỏi bác sĩ trước khi tăng nhiều sữa hay canxi."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Đã bị loãng xương: sữa chỉ là phần nền, điều trị phải theo bậc thang"
+    },
+    {
+      "type": "para",
+      "content": "Đây là điều tôi muốn nhấn mạnh nhất. Khi đo mật độ xương (DXA) đã có chẩn đoán loãng xương, hoặc bạn đã từng gãy xương sau một cú ngã nhẹ, thì nguy cơ gãy xương tiếp theo là có thật. Lúc này sữa và canxi chỉ là phần nền, giống như móng nhà; còn để thật sự giảm gãy xương, cần một kế hoạch điều trị đầy đủ do bác sĩ chuyên khoa đưa ra."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bậc nền tảng (cho mọi người): ăn đủ canxi và chất đạm, bổ sung vitamin D khi thiếu, vận động đều đặn, tập thăng bằng và sức cơ, bỏ thuốc lá, hạn chế rượu bia, làm nhà cửa an toàn để phòng ngã.",
+        "Bậc thuốc điều trị loãng xương: các thuốc làm chậm quá trình phá xương hoặc kích thích tạo xương đã được chứng minh qua thử nghiệm lâm sàng là giảm gãy xương. Loại thuốc, liều và thời gian dùng phải do bác sĩ quyết định dựa trên kết quả đo xương, tiền sử gãy xương và bệnh kèm theo. Đừng tự mua, đừng tự bỏ thuốc.",
+        "Bậc can thiệp khi đã gãy xẹp đốt sống: phần lớn gãy xẹp được điều trị bảo tồn bằng giảm đau, vận động sớm có kiểm soát và thuốc điều trị loãng xương. Một số trường hợp đau kéo dài, không đáp ứng điều trị có thể được cân nhắc bơm xi măng tạo hình đốt sống.",
+        "Bậc phẫu thuật: dành cho gãy cổ xương đùi, gãy đốt sống mất vững hoặc chèn ép thần kinh. Sau phẫu thuật vẫn phải điều trị loãng xương để phòng gãy xương tiếp theo."
+      ]
+    },
+    {
+      "type": "warning",
+      "content": "Hãy đi khám chuyên khoa sớm nếu bạn có: đau lưng đột ngột, dữ dội sau một cú ngã nhẹ, một lần bê đồ hay thậm chí một cơn ho; chiều cao giảm rõ so với thời trẻ hoặc lưng ngày càng gù; từng gãy xương cổ tay, cổ xương đùi, đốt sống sau chấn thương nhẹ; đau lưng kèm tê yếu chân, rối loạn tiểu tiện; đang dùng thuốc corticoid kéo dài; phụ nữ sau mãn kinh hoặc người trên 65 tuổi chưa từng đo mật độ xương."
+    },
+    {
+      "type": "heading",
+      "content": "Những hiểu lầm hay gặp ở phòng khám"
+    },
+    {
+      "type": "list",
+      "items": [
+        "“Uống sữa nhiều là không cần uống thuốc loãng xương”: chưa đúng. Sữa không có tác dụng như thuốc điều trị loãng xương. Người có chỉ định dùng thuốc vẫn cần dùng thuốc.",
+        "“Uống sữa càng nhiều xương càng chắc”: chưa có bằng chứng. Đủ canxi là đủ, thừa không giúp xương chắc thêm, lại có thể gây đầy bụng, thừa năng lượng, thừa đường.",
+        "“Uống sữa làm gãy xương nhiều hơn”: một vài nghiên cứu quan sát có ghi nhận như vậy ở người uống rất nhiều, nhưng chưa chứng minh được quan hệ nhân quả. Một đến hai ly mỗi ngày với người dung nạp được vẫn là lựa chọn hợp lý.",
+        "“Không uống được sữa thì chắc chắn loãng xương”: không đúng. Có nhiều nguồn canxi khác trong bữa cơm Việt, và loãng xương do nhiều nguyên nhân chứ không riêng gì thiếu sữa.",
+        "“Sữa xương khớp đắt tiền tốt hơn sữa thường”: lượng canxi trên nhãn mới là điều quan trọng; hãy đọc nhãn và để ý lượng đường, đừng trả tiền cho lời quảng cáo."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Vận động và phòng ngã: thứ mà sữa không thay được"
+    },
+    {
+      "type": "para",
+      "content": "Xương chắc lên khi nó phải chịu lực. Vì vậy, song song với ăn uống, người loãng xương nên duy trì vận động phù hợp: đi bộ hằng ngày, tập sức cơ chân với các động tác ngồi xuống đứng lên khỏi ghế, đứng nhón gót có vịn, tập thăng bằng như đứng một chân có vịn tay, đi theo đường thẳng. Tránh các động tác cúi gập lưng mạnh, vặn xoắn cột sống, bê vật nặng từ dưới đất. Ở nhà, nên chiếu sáng đủ, dọn dây điện, thảm trơn, gắn tay vịn nhà tắm, đi dép chống trơn. Phần lớn gãy cổ xương đùi xảy ra sau một cú ngã, nên phòng ngã cũng quan trọng như làm xương chắc. Nếu bạn đã từng gãy xẹp đốt sống hoặc đau lưng nhiều, hãy hỏi bác sĩ hoặc kỹ thuật viên phục hồi chức năng để được hướng dẫn bài tập an toàn riêng."
+    },
+    {
+      "type": "heading",
+      "content": "Lời kết"
+    },
+    {
+      "type": "para",
+      "content": "Sữa là một thực phẩm tốt, tiện lợi, giàu canxi và chất đạm. Nếu bạn uống được, một đến hai ly sữa hoặc hộp sữa chua mỗi ngày, cùng bữa cơm có đậu phụ, tôm tép, cá nhỏ, rau xanh, là cách đơn giản để xương không thiếu nguyên liệu. Nhưng xin đừng xem sữa là thuốc chữa loãng xương, cũng đừng ép mình uống thật nhiều. Với người đã được chẩn đoán loãng xương hoặc từng gãy xương sau chấn thương nhẹ, điều quan trọng nhất là đi khám chuyên khoa, đo mật độ xương và điều trị đúng, đủ, kiên trì. Chăm xương là việc lâu dài, và bạn không phải làm một mình."
+    },
+    {
+      "type": "note",
+      "content": "Bài viết mang tính giáo dục sức khỏe, không thay thế cho việc thăm khám. Mỗi người có tình trạng xương, bệnh kèm theo và thuốc đang dùng khác nhau; hãy trao đổi với bác sĩ chuyên khoa cơ xương khớp, cột sống để có kế hoạch phù hợp cho riêng mình."
+    }
+  ],
   "dau-lung-co-nen-dan-cao-mieng-dan-giam-dau-khong": [
     {
       "type": "para",
