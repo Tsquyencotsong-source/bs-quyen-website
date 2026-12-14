@@ -30,6 +30,180 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "dau-lung-te-bi-co-nen-uong-vitamin-b-khong": [
+    {
+      "type": "para",
+      "content": "“Bác sĩ ơi, tôi đau lưng lan xuống chân, tay chân lại hay tê bì, người nhà bảo cứ uống vitamin 3B cho bổ thần kinh. Tôi uống liền mấy tháng rồi mà vẫn tê, có nên uống tiếp không?” Đây là câu hỏi tôi nghe rất thường xuyên ở phòng khám. Ở nước ta, vitamin nhóm B, nhất là loại viên “3B” gồm B1, B6 và B12, gần như là thứ thuốc “quốc dân” cho người đau lưng, đau thần kinh tọa, tê tay tê chân. Nhiều người tự mua uống hàng tháng, hàng năm, vì nghĩ vitamin thì “bổ”, uống nhiều cũng không sao. Thực tế phức tạp hơn thế: vitamin B có chỗ dùng đúng, có chỗ dùng không cần thiết, và có cả trường hợp chính vitamin B6 dùng quá liều lại gây ra tê bì. Trong bài này, tôi muốn cùng bạn nhìn lại những gì các nghiên cứu đã cho thấy, để bạn dùng cho đúng, không tốn tiền vô ích và không tự gây hại."
+    },
+    {
+      "type": "highlight",
+      "content": "Tóm tắt nhanh: (1) Vitamin B1, B6, B12 có vai trò thật trong hoạt động của dây thần kinh, nhưng bổ sung khi cơ thể không thiếu thì lợi ích chỉ ở mức khiêm tốn. (2) Trong đau lưng cấp, một số thử nghiệm cho thấy phối hợp vitamin B với thuốc kháng viêm giúp giảm đau nhanh hơn một chút, nhưng chất lượng bằng chứng chưa cao. (3) Vitamin B không làm co đĩa đệm thoát vị, không nới rộng ống sống hẹp, không thay được tập luyện và điều trị nguyên nhân. (4) Vitamin B6 liều cao, uống kéo dài, có thể gây tổn thương thần kinh ngoại biên, tức là gây ra chính cảm giác tê bì mà bạn đang muốn chữa. Ngược lại, người thực sự thiếu B12 (người cao tuổi, ăn chay, dùng metformin hoặc thuốc giảm tiết axit dạ dày lâu ngày) thì rất cần được phát hiện và bù đủ."
+    },
+    {
+      "type": "heading",
+      "content": "Vitamin nhóm B làm gì cho dây thần kinh?"
+    },
+    {
+      "type": "para",
+      "content": "Dây thần kinh của chúng ta cần năng lượng và nguyên liệu để dẫn truyền tín hiệu và tự sửa chữa. Vitamin B1 (thiamin) tham gia chuyển hóa đường thành năng lượng cho tế bào thần kinh. Vitamin B6 (pyridoxin) cần cho việc tạo ra các chất dẫn truyền thần kinh. Vitamin B12 (cobalamin) cần cho việc tạo và duy trì lớp vỏ myelin bao quanh sợi thần kinh, giống như lớp vỏ nhựa bọc dây điện. Khi cơ thể thiếu thật sự các vitamin này, dây thần kinh có thể bị tổn thương, gây tê bì, kiến bò, nóng rát, yếu cơ, mất thăng bằng."
+    },
+    {
+      "type": "para",
+      "content": "Chính vì vậy mà nhiều người suy luận: tê bì là do “thần kinh yếu”, uống vitamin B sẽ “bổ thần kinh”. Suy luận này chỉ đúng khi tê bì là do THIẾU vitamin. Còn đa số người đau lưng, đau thần kinh tọa ở phòng khám của tôi bị tê là vì rễ thần kinh bị chèn ép cơ học ở cột sống (thoát vị đĩa đệm, hẹp ống sống, gai xương), hoặc vì bệnh khác như đái tháo đường, hội chứng ống cổ tay. Khi đó, “bơm thêm” vitamin vào một cơ thể không thiếu sẽ không gỡ được chỗ chèn ép."
+    },
+    {
+      "type": "heading",
+      "content": "Các nghiên cứu nói gì về vitamin B trong đau lưng?"
+    },
+    {
+      "type": "para",
+      "content": "Có một số nghiên cứu đáng chú ý, và tôi muốn bạn hiểu đúng mức độ của chúng:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Thử nghiệm DOLOR (Brazil, công bố năm 2009) trên 372 người đau lưng cấp: một nhóm dùng thuốc kháng viêm diclofenac đơn thuần, nhóm kia dùng diclofenac kèm vitamin B1, B6, B12. Sau 3 ngày, tỷ lệ người đạt mức giảm đau đủ để dừng điều trị ở nhóm có vitamin B là 46,5%, so với 29% ở nhóm chỉ dùng diclofenac.",
+        "Một tổng quan hệ thống và phân tích gộp năm 2020 (Calderon-Ospina và cộng sự, tạp chí Pain Medicine) gom 5 nghiên cứu về đau lưng. Kết luận: phối hợp diclofenac với vitamin B1, B6, B12 có thể rút ngắn thời gian điều trị đau lưng cấp so với dùng diclofenac đơn thuần, không khác biệt về tác dụng phụ. Nhưng chính các tác giả cũng nhấn mạnh số nghiên cứu chất lượng cao còn ít.",
+        "Một thử nghiệm nhỏ ở Ý (năm 2000) trên 60 người đau lưng mạn tính cho thấy tiêm bắp vitamin B12 giảm đau và giảm mức hạn chế vận động tốt hơn giả dược, ở những người không có dấu hiệu thiếu dinh dưỡng. Đây là nghiên cứu cỡ nhỏ, cần thêm bằng chứng để khẳng định.",
+        "Với tổn thương thần kinh ngoại biên nói chung (do rượu, do đái tháo đường), tổng quan Cochrane gồm 13 nghiên cứu với 741 người kết luận rằng dữ liệu còn hạn chế, chưa đủ để khẳng định vitamin B có lợi hay có hại."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Tóm lại, nói vitamin B “vô dụng” là không đúng, nhưng nói vitamin B “chữa” được đau lưng, đau thần kinh tọa cũng không đúng. Bằng chứng tốt nhất hiện nay chỉ ủng hộ vai trò HỖ TRỢ, ngắn ngày, trong đau lưng cấp, khi bác sĩ thấy phù hợp. Đáng chú ý là các hướng dẫn điều trị đau lưng lớn trên thế giới vẫn đặt trọng tâm vào duy trì vận động, tập luyện, vật lý trị liệu và thuốc giảm đau dùng đúng cách, chứ không coi vitamin B là điều trị chính."
+    },
+    {
+      "type": "note",
+      "content": "Một điểm hay bị hiểu lầm: thoát vị đĩa đệm, hẹp ống sống hay gai cột sống là vấn đề cấu trúc. Không có loại vitamin nào làm nhân nhầy đĩa đệm thụt vào, làm ống sống rộng ra hay làm gai xương biến mất. Phần lớn trường hợp thoát vị đĩa đệm cải thiện theo thời gian nhờ quá trình tự nhiên của cơ thể kết hợp với điều trị bảo tồn đúng cách, không phải nhờ vitamin."
+    },
+    {
+      "type": "heading",
+      "content": "Mặt trái ít người biết: vitamin B6 quá liều gây tê bì"
+    },
+    {
+      "type": "para",
+      "content": "Đây là điều tôi muốn bạn nhớ nhất trong bài này. Vitamin B1 và B12 tan trong nước, phần thừa thường được đào thải, nên khá an toàn. Nhưng vitamin B6 thì khác: dùng liều cao, kéo dài, B6 có thể gây độc cho dây thần kinh cảm giác, với biểu hiện rất giống bệnh mà người ta đang muốn chữa: tê bì, kiến bò, nóng rát ở bàn tay bàn chân, đi lại chông chênh."
+    },
+    {
+      "type": "para",
+      "content": "Cơ quan quản lý thuốc của Úc (TGA) đã ghi nhận hơn 30 báo cáo về bệnh lý thần kinh ngoại biên nghi liên quan đến các sản phẩm chứa vitamin B6. Đánh giá của họ cho thấy tổn thương thần kinh có thể xảy ra ngay cả ở liều thấp hơn mức người ta từng nghĩ là an toàn, và đặc biệt khi một người dùng cùng lúc NHIỀU sản phẩm cùng chứa B6. Từ năm 2023, Úc yêu cầu sản phẩm có liều B6 hằng ngày trên 10 mg phải in cảnh báo: nếu thấy tê, kiến bò, nóng rát thì ngừng dùng và đi khám."
+    },
+    {
+      "type": "para",
+      "content": "Ở phòng khám, tôi từng gặp không ít người cùng lúc uống viên 3B, thêm một lọ “bổ thần kinh”, thêm vài loại thực phẩm chức năng “bổ xương khớp”, mà không biết rằng cả ba thứ đều có B6. Tê bì kéo dài không đỡ, họ lại tăng liều, vô tình làm vòng luẩn quẩn nặng thêm. Vì vậy, khi đi khám, bạn hãy mang theo TẤT CẢ vỏ hộp thuốc và thực phẩm chức năng đang dùng để bác sĩ cộng lại tổng liều."
+    },
+    {
+      "type": "heading",
+      "content": "Khi nào thiếu vitamin B12 là thủ phạm thật sự?"
+    },
+    {
+      "type": "para",
+      "content": "Ngược lại với chuyện uống thừa, có những người thực sự THIẾU vitamin B12 mà không biết, và với họ, bù B12 đúng cách là điều trị thật sự chứ không chỉ là “bổ”. Theo Văn phòng Thực phẩm bổ sung thuộc Viện Y tế Quốc gia Hoa Kỳ (NIH), thiếu B12 khá thường gặp ở người cao tuổi, vì dạ dày tiết ít axit hơn nên hấp thu B12 từ thức ăn kém đi. Các nhóm cần để ý:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Người cao tuổi, nhất là người ăn uống kém, ăn ít thịt cá trứng sữa.",
+        "Người ăn chay trường lâu năm, vì B12 có chủ yếu trong thực phẩm nguồn gốc động vật.",
+        "Người bệnh đái tháo đường dùng metformin lâu năm: metformin có thể làm giảm hấp thu và giảm nồng độ B12 trong máu.",
+        "Người dùng thuốc giảm tiết axit dạ dày (như các thuốc ức chế bơm proton) kéo dài.",
+        "Người đã phẫu thuật cắt dạ dày, phẫu thuật giảm béo, hoặc có bệnh lý đường ruột kém hấp thu.",
+        "Người uống nhiều rượu bia, vốn dễ thiếu cả B1 lẫn B12."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Thiếu B12 có thể gây tê bì hai bàn chân, hai bàn tay theo kiểu “đi găng, đi tất”, kèm mệt mỏi, da xanh, thiếu máu, hay quên, đi lại mất thăng bằng. Điều quan trọng là tê bì do thiếu B12 và tê bì do chèn ép rễ thần kinh ở cột sống có thể cùng tồn tại ở một người cao tuổi. Đây là lý do bác sĩ có thể chỉ định xét nghiệm máu (công thức máu, nồng độ B12, đường máu) chứ không chỉ chụp phim cột sống. Nếu đúng là thiếu, bác sĩ sẽ chọn đường dùng (uống hay tiêm) và thời gian bù phù hợp, có theo dõi lại."
+    },
+    {
+      "type": "heading",
+      "content": "Phân biệt nhanh: tê do cột sống và tê do nguyên nhân khác"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tê do chèn ép rễ thần kinh thắt lưng thường ở MỘT bên chân, chạy theo một dải nhất định (mặt sau đùi, mặt ngoài cẳng chân, mu chân hoặc gan chân), hay đi kèm đau lưng, đau tăng khi cúi, ho, hắt hơi.",
+        "Tê do hẹp ống sống thắt lưng hay xuất hiện khi đi bộ một đoạn, phải dừng lại ngồi nghỉ hoặc cúi người thì đỡ.",
+        "Tê do thoái hóa cột sống cổ chèn ép có thể ở tay, kèm đau cổ vai gáy; nặng hơn có thể vụng về bàn tay, đi lại loạng choạng.",
+        "Tê do bệnh thần kinh ngoại biên (đái tháo đường, thiếu B12, rượu, thuốc, hoặc thừa B6) thường ĐỐI XỨNG hai bên, bắt đầu từ đầu ngón chân rồi lan dần lên, kiểu đi tất.",
+        "Tê các ngón tay cái, trỏ, giữa, nặng về đêm thường là hội chứng ống cổ tay, không phải do cột sống."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Những phân biệt này chỉ để bạn hiểu, không thay cho thăm khám. Nhiều người có cùng lúc hai, ba nguyên nhân, và chỉ bác sĩ khám trực tiếp, kết hợp xét nghiệm, chụp phim hoặc đo điện cơ khi cần, mới tách bạch được."
+    },
+    {
+      "type": "warning",
+      "content": "Hãy đi khám NGAY, đừng tự uống vitamin rồi chờ, nếu bạn có: yếu chân rõ rệt, bàn chân rũ, đi lại vấp ngã; tê vùng hậu môn, vùng kín, bí tiểu hoặc són tiểu, đại tiện không tự chủ; tê và yếu lan nhanh trong vài ngày; tay vụng về, cài cúc áo khó, đi loạng choạng như say; đau lưng kèm sốt, sụt cân không rõ lý do, tiền sử ung thư; hoặc đau lưng sau chấn thương, sau ngã ở người loãng xương. Đây có thể là dấu hiệu chèn ép thần kinh nặng, chèn ép tủy hoặc bệnh lý nguy hiểm cần xử trí sớm."
+    },
+    {
+      "type": "heading",
+      "content": "Điều trị đau lưng, tê bì theo bậc thang: vitamin B đứng ở đâu?"
+    },
+    {
+      "type": "para",
+      "content": "Để bạn hình dung đúng vị trí của vitamin B, tôi tóm tắt cách điều trị đau lưng, đau thần kinh tọa theo từng bậc:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bậc 1 – Điều trị bảo tồn: giải thích cho người bệnh hiểu bệnh, duy trì vận động nhẹ nhàng thay vì nằm bất động, chườm ấm, tập luyện và vật lý trị liệu, điều chỉnh tư thế làm việc. Thuốc giảm đau, kháng viêm, giãn cơ hoặc thuốc giảm đau thần kinh dùng theo đơn, đúng thời gian. Vitamin nhóm B, nếu được bác sĩ kê, nằm ở bậc này với vai trò hỗ trợ ngắn ngày, hoặc là điều trị chính khi có thiếu hụt được xác định.",
+        "Bậc 2 – Can thiệp ít xâm lấn: khi đau rễ thần kinh kéo dài, không đỡ với điều trị bảo tồn, bác sĩ có thể cân nhắc tiêm ngoài màng cứng, phong bế rễ thần kinh dưới hướng dẫn hình ảnh.",
+        "Bậc 3 – Phẫu thuật: khi có yếu liệt tiến triển, hội chứng chùm đuôi ngựa, chèn ép tủy, hoặc đau rễ dữ dội kéo dài nhiều tuần đến nhiều tháng không đáp ứng điều trị, ảnh hưởng nặng đến cuộc sống. Ngày nay có nhiều kỹ thuật ít xâm lấn như mổ nội soi, vi phẫu."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Như vậy, vitamin B chỉ là một mảnh nhỏ ở bậc đầu tiên. Nếu bạn đã uống vitamin B nhiều tháng mà vẫn đau, vẫn tê, điều đó không có nghĩa là cần uống “mạnh hơn” hay đổi sang loại đắt tiền hơn, mà là tín hiệu cần được khám lại để tìm đúng nguyên nhân."
+    },
+    {
+      "type": "heading",
+      "content": "Dùng vitamin B thế nào cho đúng?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Không tự ý uống liều cao kéo dài nhiều tháng. Nếu bác sĩ kê để hỗ trợ đau cấp, hãy dùng đúng thời gian được dặn, hết đợt thì tái khám chứ không tự mua uống tiếp.",
+        "Đọc kỹ thành phần: cộng tổng lượng B6 từ tất cả các sản phẩm bạn đang dùng, kể cả thực phẩm chức năng, sữa bổ sung, nước tăng lực có vitamin.",
+        "Thấy tê bì mới xuất hiện hoặc nặng thêm trong lúc đang uống vitamin B: ngừng lại và báo bác sĩ.",
+        "Người cao tuổi, người ăn chay, người dùng metformin hoặc thuốc dạ dày lâu năm: hỏi bác sĩ về xét nghiệm B12 định kỳ thay vì tự uống mò.",
+        "Ưu tiên ăn uống đa dạng: thịt, cá, trứng, sữa, đậu đỗ, ngũ cốc nguyên hạt, rau xanh. Bữa ăn đủ chất cung cấp phần lớn vitamin nhóm B cho người khỏe mạnh.",
+        "Không thay thuốc điều trị bằng vitamin, và không bỏ tập luyện vì nghĩ đã có vitamin “lo” cho thần kinh."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Điều thực sự giúp thần kinh và cột sống hồi phục"
+    },
+    {
+      "type": "para",
+      "content": "Với đa số người đau lưng, đau thần kinh tọa, những việc sau đây có bằng chứng tốt hơn nhiều so với bất kỳ viên vitamin nào:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Giữ vận động: đi bộ nhẹ nhàng mỗi ngày, tăng dần quãng đường theo sức. Nằm nghỉ hoàn toàn nhiều ngày thường làm hồi phục chậm hơn.",
+        "Tập các bài tăng sức mạnh cơ lưng, cơ bụng, cơ mông theo hướng dẫn của bác sĩ hoặc kỹ thuật viên phục hồi chức năng.",
+        "Bài tập trượt dây thần kinh (nerve gliding) nhẹ nhàng khi đau rễ đã qua giai đoạn cấp, tập đúng kỹ thuật và không gây đau tăng.",
+        "Kiểm soát cân nặng, đường máu (với người đái tháo đường, kiểm soát đường máu tốt là cách bảo vệ dây thần kinh quan trọng nhất), bỏ thuốc lá, hạn chế rượu bia.",
+        "Ngồi làm việc đúng tư thế, đứng dậy đi lại sau mỗi 30–45 phút, tránh cúi bê vật nặng sai cách.",
+        "Ngủ đủ giấc, giữ tinh thần thoải mái: lo âu, mất ngủ làm cảm giác đau và tê nặng thêm."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Lời kết"
+    },
+    {
+      "type": "para",
+      "content": "Vitamin nhóm B không phải “thần dược” cho đau lưng và tê bì, nhưng cũng không phải thứ vô dụng. Nó có chỗ đứng khiêm tốn: hỗ trợ ngắn ngày trong đau lưng cấp khi bác sĩ thấy phù hợp, và là điều trị thật sự khi cơ thể thiếu hụt. Điều quan trọng nhất là tìm đúng nguyên nhân gây đau và tê: chèn ép rễ thần kinh, hẹp ống sống, thiếu B12, đái tháo đường hay chính vitamin B6 uống quá liều. Mỗi nguyên nhân có cách xử trí riêng."
+    },
+    {
+      "type": "para",
+      "content": "Nếu bạn đã uống vitamin B nhiều tuần mà vẫn đau, vẫn tê, hoặc đang dùng cùng lúc nhiều loại thuốc bổ, hãy mang theo toàn bộ vỏ thuốc và đến khám bác sĩ chuyên khoa cột sống hoặc thần kinh. Một lần khám kỹ thường tiết kiệm cho bạn nhiều tháng uống thuốc không đúng chỗ."
+    }
+  ],
   "loang-xuong-co-nen-uong-sua-khong": [
     {
       "type": "para",
