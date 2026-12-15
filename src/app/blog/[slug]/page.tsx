@@ -30,6 +30,151 @@ type Block =
   | { type: "warning"; content: string };
 
 const ARTICLES: Record<string, Block[]> = {
+  "thoat-vi-dia-dem-co-nen-tap-gym-nang-ta-khong": [
+    {
+      "type": "para",
+      "content": "“Bác sĩ ơi, em đang tập gym đều, giờ đi chụp phim thấy thoát vị đĩa đệm. Em có phải bỏ tập luôn không? Người ta bảo bị thoát vị mà còn nâng tạ là có ngày liệt.” Ở phòng khám, tôi gặp câu hỏi này ngày càng nhiều, nhất là từ các bạn trẻ, dân văn phòng và cả các anh chị trung niên mới bắt đầu tập thể hình. Nỗi sợ là có thật và dễ hiểu: lưng đang đau, trên phim lại có chữ “thoát vị”, ai cũng nghĩ tốt nhất là nằm yên, tránh xa tạ. Nhưng y học hiện nay nhìn vấn đề khác đi khá nhiều. Với phần lớn người bệnh, vận động và tăng sức mạnh cơ lại là một phần quan trọng của quá trình hồi phục. Vấn đề không nằm ở chỗ “tập hay không tập”, mà là tập lúc nào, tập bài gì, nặng bao nhiêu và tăng dần ra sao. Trong bài này, tôi muốn chia sẻ với bạn những gì nghiên cứu đã cho thấy và những nguyên tắc tôi vẫn dặn người bệnh của mình."
+    },
+    {
+      "type": "highlight",
+      "content": "Tóm tắt nhanh: (1) Thoát vị đĩa đệm không có nghĩa là phải bỏ tập suốt đời; với đa số người bệnh, tập luyện có hướng dẫn giúp giảm đau và giảm nguy cơ tái phát. (2) Giai đoạn đau cấp, đau lan xuống chân dữ dội thì chưa nên nâng tạ nặng, nhưng vẫn nên đi lại, vận động nhẹ. (3) Khi đã đỡ, có thể quay lại tập kháng lực theo lộ trình: bắt đầu nhẹ, ưu tiên kỹ thuật, tăng tải từ từ, dùng mức đau làm “đèn tín hiệu”. (4) Yếu chân, tê vùng kín, rối loạn tiểu tiện là dấu hiệu phải đi khám ngay, tuyệt đối không “tập cho qua”."
+    },
+    {
+      "type": "heading",
+      "content": "Thoát vị đĩa đệm là gì, vì sao người ta sợ nâng tạ?"
+    },
+    {
+      "type": "para",
+      "content": "Giữa các đốt sống có đĩa đệm, giống như một chiếc “gối đệm” gồm vòng sợi chắc bên ngoài và nhân nhầy mềm bên trong. Khi vòng sợi bị rách, một phần nhân nhầy có thể lồi ra phía sau, gọi là thoát vị. Nếu khối thoát vị chạm hoặc gây viêm quanh rễ thần kinh, người bệnh sẽ đau lưng lan xuống mông, xuống chân (đau thần kinh tọa), có thể kèm tê bì."
+    },
+    {
+      "type": "para",
+      "content": "Người ta sợ nâng tạ vì khi nâng vật nặng, nhất là ở tư thế cúi gập, áp lực lên đĩa đệm thắt lưng tăng lên. Suy luận “tăng áp lực thì đĩa càng lòi ra” nghe rất hợp lý. Tuy nhiên, đĩa đệm và cột sống là mô sống: giống như xương và cơ, chúng thích nghi với tải trọng được tăng dần đều đặn. Thứ gây hại thường không phải là “có tải”, mà là tải quá nặng so với sức chịu đựng hiện tại, tăng quá nhanh, kỹ thuật sai, hoặc tập khi cơ thể đang mệt mỏi."
+    },
+    {
+      "type": "note",
+      "content": "Một điều đáng yên tâm: phần lớn trường hợp thoát vị đĩa đệm thắt lưng cải thiện dần theo thời gian với điều trị bảo tồn, và khối thoát vị trên phim có thể nhỏ lại. Thoát vị đĩa đệm vì vậy không phải là “án chung thân” cấm vận động."
+    },
+    {
+      "type": "heading",
+      "content": "Nghiên cứu nói gì về tập luyện và tập kháng lực ở người đau lưng?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tổng quan Cochrane năm 2021 của Hayden và cộng sự gộp 249 thử nghiệm về tập luyện cho người đau thắt lưng mạn tính. Kết luận với độ tin cậy trung bình: tập luyện có lẽ giúp giảm đau rõ rệt so với không điều trị, chăm sóc thông thường hoặc giả dược. Tác dụng phụ ghi nhận chủ yếu là nhẹ, như đau mỏi cơ.",
+        "Một phân tích gộp năm 2015 (Searle và cộng sự, tạp chí Clinical Rehabilitation) gồm 39 thử nghiệm cho thấy các chương trình tập sức mạnh, kháng lực và tập phối hợp, ổn định cột sống là những nhóm bài tập có lợi rõ nhất trong giảm đau lưng mạn tính.",
+        "Một thử nghiệm ngẫu nhiên ở Thụy Điển (Aasa và cộng sự, 2015) trên 70 người đau lưng tái diễn: một nhóm tập bài nâng tạ từ sàn (deadlift) có hướng dẫn, nhóm kia tập kiểm soát vận động tải nhẹ, cả hai đều kèm giáo dục về cơ chế đau. Sau 8 tuần, cả hai nhóm đều giảm đau, tăng sức mạnh và sức bền, mức giảm đau không khác nhau. Nhóm tập kiểm soát vận động cải thiện hoạt động hằng ngày tốt hơn.",
+        "Một tổng quan về chấn thương trong các môn thể thao nâng tạ (Keogh và Winwood, tạp chí Sports Medicine 2017) cho thấy tỷ lệ chấn thương ở các môn này tương đối thấp so với nhiều môn thể thao đồng đội phổ biến; tuy vậy, thắt lưng vẫn nằm trong nhóm vị trí hay bị chấn thương nhất, cùng với vai, gối, khuỷu và cổ tay."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Cần nói rõ: phần lớn các nghiên cứu này thực hiện trên người đau lưng mạn tính nói chung, không riêng người có thoát vị đĩa đệm chèn ép rễ thần kinh. Vì vậy tôi không nói “cứ thoát vị là đi nâng tạ”. Điều các bằng chứng cho phép nói là: tập kháng lực, khi được chọn bài phù hợp và tăng dần hợp lý, là một hình thức tập có lợi và có thể an toàn cho nhiều người đau lưng, thay vì là thứ phải kiêng tuyệt đối."
+    },
+    {
+      "type": "heading",
+      "content": "Khi nào CHƯA nên quay lại phòng gym?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Đang trong đợt đau cấp: đau nhiều đến mức đi lại, ngồi dậy khó khăn, phải dùng thuốc giảm đau thường xuyên.",
+        "Đau lan xuống chân rõ, đau chân nhiều hơn đau lưng, đau tăng khi ho, hắt hơi, rặn.",
+        "Đau tăng rõ khi cúi người, khi ngồi lâu, kèm cảm giác tê bì lan dọc chân.",
+        "Có dấu hiệu yếu cơ: khó nhón gót, khó đi bằng gót chân, bàn chân rũ.",
+        "Vừa mới phẫu thuật cột sống và chưa được bác sĩ phẫu thuật cho phép tập lại."
+      ]
+    },
+    {
+      "type": "para",
+      "content": "Trong giai đoạn này, “không nâng tạ” không có nghĩa là “nằm im”. Bạn vẫn nên đi bộ nhẹ nhàng nhiều lần trong ngày, thay đổi tư thế thường xuyên, tập các động tác nhẹ không gây đau tăng. Nằm bất động nhiều ngày thường khiến cơ yếu đi và hồi phục chậm hơn."
+    },
+    {
+      "type": "warning",
+      "content": "Dừng tập và đi khám NGAY nếu bạn có: tê vùng hậu môn, vùng kín, mặt trong đùi (vùng “yên ngựa”); bí tiểu, tiểu không tự chủ, đại tiện không tự chủ; yếu chân tăng dần, bàn chân rũ, đi vấp ngã; đau dữ dội đột ngột kèm tê cả hai chân; đau lưng kèm sốt, sụt cân không rõ lý do, tiền sử ung thư; hoặc đau lưng sau chấn thương, té ngã. Đây có thể là dấu hiệu chèn ép thần kinh nặng như hội chứng chùm đuôi ngựa, cần được xử trí cấp cứu."
+    },
+    {
+      "type": "heading",
+      "content": "Những bài và thói quen tập cần thận trọng"
+    },
+    {
+      "type": "para",
+      "content": "Không có bài tập nào “cấm tuyệt đối” cho mọi người, nhưng có những bài đặt tải lớn lên cột sống thắt lưng và cần để sau, khi lưng đã ổn định, sức cơ và kỹ thuật đã tốt:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Deadlift (nâng tạ từ sàn), good morning, các bài cúi gập người với tạ nặng: nên bắt đầu rất nhẹ, có người hướng dẫn kỹ thuật, và chỉ tăng tải khi không đau tăng.",
+        "Squat với tạ đòn đặt trên vai ở mức tạ nặng: tải dồn trực tiếp lên cột sống; có thể thay bằng squat ôm tạ trước ngực (goblet squat) hoặc máy đạp đùi với mức tạ vừa phải.",
+        "Gập bụng kiểu sit-up liên tục, gập người tối đa nhiều lần: thường gây khó chịu cho người đang đau rễ; có thể thay bằng các bài giữ thân ổn định như plank, bird dog, dead bug.",
+        "Các động tác vặn xoắn thân người nhanh và mạnh khi đang cầm tạ.",
+        "Gồng hết sức, nín thở, cố “phá kỷ lục” khi lưng mới hồi phục: đây là lúc dễ tái phát nhất.",
+        "Tập khi quá mệt, thiếu ngủ, bỏ khởi động, hoặc tăng khối lượng tập đột ngột sau thời gian nghỉ dài."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Lộ trình quay lại tập tạ an toàn"
+    },
+    {
+      "type": "para",
+      "content": "Mỗi người một khác, nên lộ trình dưới đây chỉ là khung tham khảo. Tốt nhất bạn nên được bác sĩ chuyên khoa cột sống hoặc kỹ thuật viên phục hồi chức năng đánh giá trước khi bắt đầu."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Giai đoạn 1 – Vận động lại: đi bộ hằng ngày, tăng dần thời gian; các bài nhẹ như nằm co duỗi gối, cầu mông (bridge), bird dog, plank ngắn. Mục tiêu là đi lại, ngồi, đứng thoải mái hơn.",
+        "Giai đoạn 2 – Tạ nhẹ, máy tập: tập các nhóm cơ lớn với tạ nhẹ hoặc máy có tựa lưng, ưu tiên kỹ thuật đúng, chậm, có kiểm soát. Tập thân dưới bằng các bài ít đè lên cột sống như đạp đùi, bước lên bục, cầu mông với tạ.",
+        "Giai đoạn 3 – Tăng tải từ từ: mỗi tuần chỉ tăng một chút về mức tạ hoặc số hiệp, không tăng cả hai cùng lúc. Chỉ đưa lại các bài nặng như deadlift, squat với tạ đòn khi đã tập ổn định nhiều tuần mà không đau tăng.",
+        "Giai đoạn 4 – Duy trì: giữ thói quen tập đều 2–3 buổi kháng lực mỗi tuần, kết hợp đi bộ hoặc bơi, khởi động kỹ, và không quay lại kiểu tập “được ăn cả, ngã về không”."
+      ]
+    },
+    {
+      "type": "highlight",
+      "content": "Quy tắc “đèn tín hiệu” khi tập: Đau nhẹ, chỉ ở lưng, hết trong vòng 24 giờ và không lan xuống chân là có thể chấp nhận (đèn xanh, tiếp tục). Đau tăng rõ, kéo dài sang hôm sau, hoặc bắt đầu lan xuống mông, xuống chân là đèn vàng: giảm tải, quay lại mức trước đó. Tê bì tăng, yếu chân, rối loạn tiểu tiện là đèn đỏ: dừng tập và đi khám."
+    },
+    {
+      "type": "heading",
+      "content": "Điều trị thoát vị đĩa đệm theo bậc thang: tập luyện đứng ở đâu?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bậc 1 – Điều trị bảo tồn: giải thích để người bệnh hiểu và bớt sợ hãi, duy trì vận động, tập luyện và vật lý trị liệu, điều chỉnh công việc, thuốc giảm đau theo đơn trong thời gian ngắn. Tập luyện, trong đó có tập sức mạnh, là nền tảng của bậc này.",
+        "Bậc 2 – Can thiệp ít xâm lấn: khi đau rễ thần kinh kéo dài, không đỡ với điều trị bảo tồn, bác sĩ có thể cân nhắc tiêm ngoài màng cứng hoặc phong bế rễ dưới hướng dẫn hình ảnh để giảm đau, giúp người bệnh có “cửa sổ” để tập luyện.",
+        "Bậc 3 – Phẫu thuật: khi có hội chứng chùm đuôi ngựa, yếu liệt tiến triển, hoặc đau rễ dữ dội kéo dài không đáp ứng điều trị, ảnh hưởng nặng đến cuộc sống. Ngay cả sau mổ, tập luyện phục hồi theo lộ trình vẫn là phần không thể thiếu để quay lại sinh hoạt và thể thao."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Những lời khuyên thực tế khi đến phòng gym"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Nói rõ với huấn luyện viên rằng bạn bị thoát vị đĩa đệm, mang theo hướng dẫn của bác sĩ nếu có.",
+        "Khởi động 5–10 phút trước khi tập, làm vài hiệp nhẹ trước hiệp chính.",
+        "Ưu tiên kỹ thuật hơn mức tạ: giữ lưng ở tư thế trung tính, đưa vật nặng sát người, dùng sức của hông và chân.",
+        "Thở đều, không nín thở gồng quá mức khi đang hồi phục.",
+        "Đai lưng tập tạ không thay được cơ thân; nếu dùng, chỉ dùng cho hiệp nặng, không đeo suốt buổi.",
+        "Ngủ đủ, kiểm soát cân nặng, không hút thuốc lá: đây đều là những yếu tố liên quan đến sức khỏe đĩa đệm và khả năng hồi phục.",
+        "Ghi lại buổi tập và mức đau, để dễ nhận ra bài nào, mức tạ nào làm đau tăng."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Lời kết"
+    },
+    {
+      "type": "para",
+      "content": "Thoát vị đĩa đệm không phải là lý do để bạn rời xa phòng gym mãi mãi. Với đa số người bệnh, cơ lưng, cơ bụng, cơ mông khỏe hơn chính là “chiếc đai lưng tự nhiên” bảo vệ cột sống. Điều quan trọng là tôn trọng giai đoạn của bệnh: đau cấp thì vận động nhẹ, đỡ đau thì tập lại từ nhẹ đến nặng, luôn ưu tiên kỹ thuật và lắng nghe cơ thể."
+    },
+    {
+      "type": "para",
+      "content": "Nếu bạn đau lan xuống chân kéo dài, có tê bì hay yếu chân, hoặc chưa biết nên bắt đầu từ đâu, hãy đi khám bác sĩ chuyên khoa cột sống để được đánh giá cụ thể. Một kế hoạch tập phù hợp với tình trạng của chính bạn luôn an toàn và hiệu quả hơn mọi giáo án sao chép trên mạng."
+    }
+  ],
   "dau-lung-te-bi-co-nen-uong-vitamin-b-khong": [
     {
       "type": "para",
