@@ -183,6 +183,7 @@ export type Post = {
 };
 
 export const POSTS: Post[] = [
+  { slug: "dau-lung-thoai-hoa-cot-song-co-nen-uong-glucosamine-khong", title: "Đau Lưng Do Thoái Hóa Cột Sống Có Nên Uống Glucosamine Không? Điều Nghiên Cứu Nói Và Cách Dùng Tiền Cho Đáng", excerpt: "“Bác sĩ ơi, tôi bị thoái hóa cột sống, có nên uống glucosamine cho đỡ đau lưng không?”. Đây là một trong những câu hỏi tôi nghe nhiều nhất ở phòng khám, nhất là từ người trung niên và cao tuổi. Câu trả lời thẳng thắn: với đau thắt lưng mạn tính do thoái hóa, nghiên cứu tốt nhất hiện có chưa cho thấy glucosamine giúp giảm đau hay cải thiện vận động hơn viên giả dược. Một thử nghiệm ngẫu nhiên đăng trên JAMA năm 2010 theo dõi 250 người bệnh trong 1 năm cho kết quả như vậy. Bài viết giúp bạn hiểu vì sao, ai cần thận trọng khi dùng, và những cách thực sự có ích cho cái lưng thoái hóa.", audience: "Cho bệnh nhân", category: "Giáo dục sức khỏe", date: "2026-12-21" },
   {
     slug: "uong-ca-phe-tra-co-gay-loang-xuong-khong",
     title: "Uống Cà Phê, Uống Trà Có Gây Loãng Xương Không? Mỗi Ngày Mấy Ly Thì Vừa",
